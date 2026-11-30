@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -58,16 +59,18 @@ const faqs = [
       </header>
       <div class="mt-12 max-w-4xl">
         <TldrBox picks={[
-          { label: 'SMS-led operations', tool: 'Postscript', reason: 'Shortlist when your launch and recovery fixtures pass on the intended sender.' },
-          { label: 'Email lifecycle', tool: 'AfterShip Email', reason: 'Shortlist for capture and lifecycle automation when integration and purchase exits pass.' },
-          { label: 'Combined channels', tool: 'Verify account scope', reason: 'Confirm Postscript Email access or the separate AfterShip SMS product before migration.' },
-        ]} />
+{ label: 'SMS-led operations', tool: 'Postscript', reason: 'Shortlist when your launch and recovery fixtures pass on the intended sender.' },
+{ label: 'Email lifecycle', tool: 'AfterShip Email', reason: 'Shortlist for capture and lifecycle automation when integration and purchase exits pass.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy for marketing communication about the purchased item while shipment and service work remain separate."},
+{ label: 'Combined channels', tool: 'Verify account scope', reason: 'Confirm Postscript Email access or the separate AfterShip SMS product before migration.' }
+]} />
       </div>
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Current product scope, checked November 25, 2026</h2>
         <p><a class="link" href="https://postscript.io/launch">Postscript product releases</a> include Email. The <a class="link" href="https://postscript.io/email">Email page</a> describes combined channel flows, but its FAQ still describes a waitlist and cohort onboarding. That supports evaluating email alongside SMS, subject to actual store access; it does not prove an existing account can replace its email sender today.</p>
         <p><a class="link" href="https://www.aftership.com/email">AfterShip Email</a> describes capture connections and lifecycle email, including welcome and browse abandonment, plus integration with other AfterShip products. <a class="link" href="https://www.aftership.com/sms">AfterShip SMS</a> is marketed separately with promotional and lifecycle messaging. Verify products, permissions, integration scope and billing in your account. Tracking notifications and marketing are separate jobs even when they share order events.</p>
         <h2>Conditional supplier fits</h2>
+<SequenzyMessagingFit route="compare/postscript-vs-aftership-email" />
         <table class="data-table">
           <thead><tr><th>Need</th><th>Postscript candidate</th><th>AfterShip candidate</th></tr></thead>
           <tbody>

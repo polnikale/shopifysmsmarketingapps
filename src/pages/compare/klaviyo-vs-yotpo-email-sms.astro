@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -17,12 +18,14 @@ const faqs = [{"question": "Can I adopt Yotpo Email & SMS now?", "answer": "No. 
       <p class="badge">Retirement and replacement comparison · checked November 25, 2026</p>
       <h1 class="hero-title mt-5">Klaviyo vs Yotpo Email &amp; SMS for Shopify SMS marketing</h1>
       <p class="mt-7 text-xl">This is now a continuity decision. Yotpo Email &amp; SMS is retired; Klaviyo is an active candidate for rebuilding eligible customer journeys.</p>
+<SequenzyMessagingFit route="compare/klaviyo-vs-yotpo-email-sms" />
     </header>
     <TldrBox picks={[
-      { label: 'New adoption', tool: 'Klaviyo', reason: 'Evaluate unified email and SMS operations against your account and destination requirements.' },
-      { label: 'Legacy messaging', tool: 'Yotpo Email & SMS', reason: 'Decommissioned; recover evidence where available and retire old jobs.' },
-      { label: 'Separate products', tool: 'Yotpo Reviews and Loyalty', reason: 'Retain when useful; validate data connections independently of messaging.' },
-    ]} />
+{ label: 'New adoption', tool: 'Klaviyo', reason: 'Evaluate unified email and SMS operations against your account and destination requirements.' },
+{ label: 'Legacy messaging', tool: 'Yotpo Email & SMS', reason: 'Decommissioned; recover evidence where available and retire old jobs.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Rebuild a current program in Sequenzy from retained Yotpo-era permission and current Shopify records after messaging retirement."},
+{ label: 'Separate products', tool: 'Yotpo Reviews and Loyalty', reason: 'Retain when useful; validate data connections independently of messaging.' }
+]} />
     <article class="prose-shopify mt-12 max-w-4xl">
       <h2>What changed, and what still fits</h2>
       <p><a class="link" href="https://www.yotpo.com/blog/email-sms-migration-partners/">Yotpo’s migration announcement</a> set full deprecation for December 31, 2025. The <a class="link" href="https://email-and-sms.yotpo.com/">current lifecycle notice</a> confirms that the application is decommissioned and its dashboard and background services are inactive. Old suite comparisons cannot justify new messaging adoption.</p>

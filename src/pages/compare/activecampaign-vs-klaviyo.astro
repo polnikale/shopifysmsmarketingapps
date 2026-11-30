@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
@@ -15,6 +16,7 @@ const faqs = [{"question": "Does ActiveCampaign need an external integration for
     <a href="/compare">← All comparisons</a>
     <h1>ActiveCampaign vs Klaviyo: who owns the customer decision?</h1>
     <p>A wholesale buyer may belong to an account with a rep, approval stage and negotiated terms. A retail shopper may qualify because of a product event and an individual permission record. Start this comparison with the decision your campaign must make: account and sales ownership, or commerce profile and event ownership. Neither model earns a universal campaign winner.</p>
+<SequenzyMessagingFit route="compare/activecampaign-vs-klaviyo" addPairSummary />
     <h2>What the documented capabilities establish</h2>
     <p>ActiveCampaign is not limited to external SMS integrations. Its <a href="https://help.activecampaign.com/hc/en-us/articles/14251311251356-Overview-of-ActiveCampaign-plans">plan overview</a> lists an SMS add-on for broadcasts and automation messages on Plus, Professional and Enterprise, and separate enhanced CRM add-ons. Its <a href="https://help.activecampaign.com/hc/en-us/articles/20317088889372-Automation-triggers-explained">trigger documentation</a> describes deal-stage automation with those CRM entitlements. Check the quote for both the messaging and sales workflow you need.</p>
     <p>Nor is Shopify data exclusive to Klaviyo: ActiveCampaign lists Shopify among its <a href="https://help.activecampaign.com/hc/en-us/articles/115001165770-Which-ecommerce-solutions-have-Deep-Data-Integrations">Deep Data integrations</a>. The useful distinction is how your implementation combines sales state with store events, not an unsupported claim that one platform has no commerce data.</p>

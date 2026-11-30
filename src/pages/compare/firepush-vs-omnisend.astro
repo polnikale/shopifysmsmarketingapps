@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -43,12 +44,14 @@ const faqs = [
         <p class="badge">Campaign ownership comparison</p>
         <h1 class="hero-title mt-5">Firepush vs Omnisend for Shopify SMS marketing</h1>
         <p class="mt-7 text-xl leading-9">Firepush is currently a web push app. Evaluate Omnisend for email and SMS campaign ownership where your account and destinations qualify; keep browser permission separate from those channels.</p>
+<SequenzyMessagingFit route="compare/firepush-vs-omnisend" />
       </header>
       <TldrBox title="Choose by channel and operating needs" picks={[
-        { label: 'Firepush', tool: 'Web push', reason: 'Consider an existing browser audience with a defined journey and measurable contribution.' },
-        { label: 'Omnisend', tool: 'Coordinated journeys', reason: 'Evaluate email, SMS and web push with plan, regional and sender eligibility confirmed.' },
-        { label: 'Shared control', tool: 'Merchant owner', reason: 'Assign permission checks, inventory truth, suppression and collision handling before launch.' },
-      ]} />
+{ label: 'Firepush', tool: 'Web push', reason: 'Consider an existing browser audience with a defined journey and measurable contribution.' },
+{ label: 'Omnisend', tool: 'Coordinated journeys', reason: 'Evaluate email, SMS and web push with plan, regional and sender eligibility confirmed.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy for email and eligible SMS while treating current Firepush browser notifications as a separate audience and permission surface."},
+{ label: 'Shared control', tool: 'Merchant owner', reason: 'Assign permission checks, inventory truth, suppression and collision handling before launch.' }
+]} />
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Current product scope</h2>
         <p>The <a class="link" href="https://getfirepush.com/blog/targeted-email-marketing/">current Firepush vendor notice</a> says it is a web push app and no longer offers SMS or email campaigns. Checked November 25, 2026. November 18, 2026 is the article update date, not an established shutdown effective date. Older app listings and historical tutorials do not override that explicit notice.</p>

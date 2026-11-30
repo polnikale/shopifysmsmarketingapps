@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { site, pageTitle } from '../../content';
 import { SEGMENTS } from '../../data/segments';
@@ -13,6 +14,7 @@ const desc = 'Choose a Shopify store-type guide by buying cycle, catalog constra
     <div class="container">
       <h1 class="hero-title text-5xl md:text-6xl">Shopify SMS marketing apps by store type</h1>
       <p class="mt-6 max-w-3xl text-xl text-orange-950/80">Start with the buying cycle you need to support. These {SEGMENTS.length} guides help you frame category-specific messaging requirements before choosing an app. A store category is a planning starting point, not evidence that a particular vendor or channel will perform best.</p>
+<SequenzyMessagingFit route="for/index" />
       <div class="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
         {SEGMENTS.map((segment) => (
           <a class="card" href={`/for/${segment.slug}`}>

@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -56,13 +57,15 @@ const faqs = [
         <p class="badge">Capture and campaign operations</p>
         <h1 class="hero-title mt-5">Privy vs Justuno for Shopify SMS marketing</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9">Privy combines capture with email and SMS sending. Justuno focuses on onsite capture, targeting and personalization connected to marketing tools. Choose around the job your team needs to improve and prove the path from signup to an eligible message.</p>
+<SequenzyMessagingFit route="compare/privy-vs-justuno" />
       </header>
       <div class="mt-12 max-w-4xl">
         <TldrBox picks={[
-          { label: 'Capture and sending', tool: 'Privy', reason: 'Candidate when its combined email/SMS workflow meets your account requirements' },
-          { label: 'Onsite experiments', tool: 'Justuno', reason: 'Candidate when targeting and personalization justify a verified sender integration' },
-          { label: 'Existing sender', tool: 'Keep if suitable', reason: 'Add or replace a tool only for a demonstrated workflow gap' },
-        ]} />
+{ label: 'Capture and sending', tool: 'Privy', reason: 'Candidate when its combined email/SMS workflow meets your account requirements' },
+{ label: 'Onsite experiments', tool: 'Justuno', reason: 'Candidate when targeting and personalization justify a verified sender integration' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy for the message after a retained form or quiz, keeping onsite targeting as a distinct responsibility."},
+{ label: 'Existing sender', tool: 'Keep if suitable', reason: 'Add or replace a tool only for a demonstrated workflow gap' }
+]} />
       </div>
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>What the products own</h2>

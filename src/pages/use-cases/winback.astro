@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site } from '../../content';
@@ -15,6 +16,7 @@ const desc = 'Plan a restrained winback journey around buying cycles, permission
       <p class="badge mt-6">Winback campaigns</p>
       <h1 class="hero-title mt-5 max-w-5xl">Invite a customer back when the buying context supports it</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-orange-950/80">A gap between orders is a question, not proof that a customer has left. Define what inactivity means for the product, confirm who bought it and whether you may contact them, then offer a relevant reason to return. A customer who returns naturally should not need a discount to do so.</p>
+<SequenzyMessagingFit route="use-cases/winback" />
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Explore app evaluations</a>
         <a class="btn btn-secondary" href="/guides/campaign-restraint">Plan campaign restraint</a>

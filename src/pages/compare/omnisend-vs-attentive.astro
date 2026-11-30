@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -55,12 +56,14 @@ const faqs = [
         <p class="badge">Shopify campaign operations</p>
         <h1 class="hero-title mt-5">Omnisend vs Attentive for Shopify SMS marketing</h1>
         <p class="mt-7 text-xl leading-9">Choose by the campaign your team can operate reliably: Omnisend combines email, SMS and eligible web push; Attentive offers email and SMS with a configurable commercial and support scope. Neither requires a second email tool by default.</p>
+<SequenzyMessagingFit route="compare/omnisend-vs-attentive" />
       </header>
       <div class="mt-12 max-w-4xl"><TldrBox picks={[
-        { label: 'Omnisend', tool: 'Omnisend', reason: 'Test shared email/SMS/push workflow ownership and reachable devices' },
-        { label: 'Attentive', tool: 'Attentive', reason: 'Test email/SMS journeys, operator access and the quoted service handoff' },
-        { label: 'Decision gate', tool: 'Matched pilot', reason: 'Permission, order exits, inventory truth and contribution before expansion' },
-      ]} /></div>
+{ label: 'Omnisend', tool: 'Omnisend', reason: 'Test shared email/SMS/push workflow ownership and reachable devices' },
+{ label: 'Attentive', tool: 'Attentive', reason: 'Test email/SMS journeys, operator access and the quoted service handoff' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy for the email and eligible phone pieces of a release plan whose acquisition and service needs are separately owned."},
+{ label: 'Decision gate', tool: 'Matched pilot', reason: 'Permission, order exits, inventory truth and contribution before expansion' }
+]} /></div>
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>What actually separates these options</h2>
         <p>Omnisend is a useful candidate when one team wants to edit several channels in one workflow. Its documentation separates channel subscription settings and warns that enabling an automation does not retire the corresponding Shopify workflow. Test publication, activation and replacement as separate operator actions. <a href="https://support.omnisend.com/en/articles/3954813-set-up-automation-workflow-settings">Omnisend workflow settings</a> describe these controls.</p>

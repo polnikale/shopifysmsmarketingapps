@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site } from '../../content';
@@ -16,6 +17,7 @@ const desc = 'Design a welcome series around signup purpose, channel permission,
       <p class="badge mt-6">Welcome series</p>
       <h1 class="hero-title mt-5 max-w-5xl">Welcome the subscriber you actually have</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-orange-950/80">A new signup is a request with a source and a purpose. Build the welcome journey around that request, then stop first-purchase persuasion when the customer buys. A new address in a database is not enough to decide what to send.</p>
+<SequenzyMessagingFit route="use-cases/welcome-series" />
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Explore app options</a>
         <a class="btn btn-secondary" href="/guides/list-growth">Review capture promises</a>

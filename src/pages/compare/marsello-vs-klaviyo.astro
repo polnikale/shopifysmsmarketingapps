@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -52,10 +53,12 @@ const faqs = [
     <nav class="mb-8 text-sm"><a class="link" href="/compare">Comparisons</a> / Marsello vs Klaviyo</nav>
     <h1 class="hero-title">Marsello vs Klaviyo for Shopify SMS marketing</h1>
     <p class="mt-7 text-xl">Choose around the customer record and the work your team needs to own. A retailer reconciling store and online rewards has a different bottleneck from a brand building behavior-driven email and SMS flows.</p>
+<SequenzyMessagingFit route="compare/marsello-vs-klaviyo" />
     <TldrBox picks={[
-      { label: 'POS and online loyalty', tool: 'Marsello', reason: 'Evaluate connected sites, rewards and marketing add-ons together.' },
-      { label: 'Shopify lifecycle messaging', tool: 'Klaviyo', reason: 'Evaluate event-driven segments and email/SMS flows together.' },
-    ]} />
+{ label: 'POS and online loyalty', tool: 'Marsello', reason: 'Evaluate connected sites, rewards and marketing add-ons together.' },
+{ label: 'Shopify lifecycle messaging', tool: 'Klaviyo', reason: 'Evaluate event-driven segments and email/SMS flows together.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy for product campaigns while POS identity and reward eligibility remain with their authoritative sources."}
+]} />
     <article class="prose-shopify mt-12 max-w-4xl">
       <h2>What each option needs to prove</h2>
       <p><a href="https://www.marsello.com/shopify">Marsello’s Shopify integration</a> connects Shopify eCommerce and connected POS sites for loyalty and marketing. Its <a href="https://www.marsello.com/pricing">pricing page</a> distinguishes loyalty scope, sites/connections, Marketing and SMS add-ons. This makes it a useful candidate for a retailer whose campaign audience depends on reward activity across stores and online. Verify the exact connector, locations and account configuration; an integration description is not a guarantee of latency or identity accuracy.</p>

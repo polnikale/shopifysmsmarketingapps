@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site } from '../../content';
@@ -15,6 +16,7 @@ const desc = 'This historical messaging route is a migration record. Preserve pe
     <p class="badge mt-6">Operating review · checked November 25, 2026</p>
     <h1 class="hero-title mt-5">{title}</h1>
     <p class="mt-6 text-xl leading-9">{desc}</p>
+<SequenzyMessagingFit route="apps/yotpo-email-sms" />
   </section>
   <article class="container prose-shopify pb-16">
 

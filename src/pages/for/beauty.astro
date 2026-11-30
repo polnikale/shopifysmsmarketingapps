@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -15,10 +16,17 @@ const faqs = [{"question": "Can purchase history determine a refill date?", "ans
     <a href="/for" class="link">← All store types</a>
     <h1 class="hero-title mt-5 max-w-5xl">{title}</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9">A shade restock, a routine reminder and a review request have different purposes. Choose tools that can keep those purposes separate rather than treating every purchase as permission for a generic replenishment text.</p>
+<SequenzyMessagingFit route="for/beauty" />
     <p class="mt-5">A workflow guide, not a tested ranking. Product scope checked November 25, 2026; confirm account availability and current terms before purchase.</p>
   </section>
   <section class="container pb-12">
-    <TldrBox title="Candidates by evaluation task" picks={[{"label": "Shade audiences", "tool": "Klaviyo", "reason": "Evaluate purchase segments and separate email and SMS permission."}, {"label": "Campaign operations", "tool": "Postscript", "reason": "Compare Shopify campaigns and its current Email offering with your approval process."}, {"label": "Regional coordination", "tool": "Attentive", "reason": "Evaluate email and SMS availability for your subscriber destinations."}, {"label": "Combined workflows", "tool": "Omnisend", "reason": "Consider email and SMS with optional web push where the audience wants it."}]} />
+    <TldrBox title="Candidates by evaluation task" picks={[
+{"label": "Shade audiences", "tool": "Klaviyo", "reason": "Evaluate purchase segments and separate email and SMS permission."},
+{"label": "Campaign operations", "tool": "Postscript", "reason": "Compare Shopify campaigns and its current Email offering with your approval process."},
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy for product-routine email and an eligible restock text based on the shopper's declared shade or formulation preference."},
+{"label": "Regional coordination", "tool": "Attentive", "reason": "Evaluate email and SMS availability for your subscriber destinations."},
+{"label": "Combined workflows", "tool": "Omnisend", "reason": "Consider email and SMS with optional web push where the audience wants it."}
+]} />
     <div class="prose-shopify card mt-8">
       <h2>Build the routine from shopper preferences</h2>
       <p>A purchase date does not reveal how quickly someone uses a product or whether they bought a gift. Ask for optional reminder preferences without assuming a universal refill interval. Keep product, pack size, shade, subscription state and last fulfilled order distinct. Use email for detailed approved product information when appropriate; send a promotional text only when its purpose matches the subscriber’s permission.</p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -21,10 +22,12 @@ const faqs = [
     <nav><a href="/compare">Comparisons</a> / Klaviyo vs Mailchimp</nav>
     <h1>Klaviyo vs Mailchimp: is replacing the existing workflow worthwhile?</h1>
     <p>Start with a Shopify segment and triggered journey that your team actually uses. Recreate the audience, exclusions and queued-message exits before comparing operator effort and migration cost. The merchant scenarios below are proposed fixtures, not performed tests or reported results.</p>
+<SequenzyMessagingFit route="compare/klaviyo-vs-mailchimp" />
     <TldrBox title="Conditional fits" picks={[
-      { label: 'Event-led journeys', tool: 'Klaviyo', reason: 'Consider when the team can maintain Shopify event and catalog mappings and coordinate eligible email and SMS.' },
-      { label: 'Established operation', tool: 'Mailchimp', reason: 'Consider when audience CRM, ecommerce email and existing automations cover the required jobs with manageable effort.' },
-    ]} />
+{ label: 'Event-led journeys', tool: 'Klaviyo', reason: 'Consider when the team can maintain Shopify event and catalog mappings and coordinate eligible email and SMS.' },
+{ label: 'Established operation', tool: 'Mailchimp', reason: 'Consider when audience CRM, ecommerce email and existing automations cover the required jobs with manageable effort.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy for campaign production that recognizes current ownership, returns and already fulfilled acquisition promises."}
+]} />
     <h2>Compare the purchased setup</h2>
     <table class="data-table">
       <thead><tr><th>Decision</th><th>Klaviyo</th><th>Mailchimp</th></tr></thead>

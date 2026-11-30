@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site, pageTitle } from '../../content';
@@ -15,6 +16,7 @@ const desc = 'Plan back-in-stock SMS around exact variants, sellable inventory, 
       <p class="badge mt-6">Back-in-stock alerts</p>
       <h1 class="hero-title mt-5 max-w-5xl">Send a restock alert only while the requested variant is buyable</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-orange-950/80">A restock waitlist records a specific request. Connect that request to current sellable inventory, then release messages in controlled waves. An alert is an invitation to check availability; it is not a reservation unless checkout actually enforces one.</p>
+<SequenzyMessagingFit route="use-cases/back-in-stock" />
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Explore app reviews</a>
         <a class="btn btn-secondary" href="/guides/email-sms-coordination">Coordinate channels</a>

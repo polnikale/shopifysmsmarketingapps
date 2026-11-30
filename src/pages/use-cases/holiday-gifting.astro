@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site, description, pageTitle } from '../../content';
@@ -16,6 +17,7 @@ const desc = description(site, 'use-cases/holiday-gifting');
       <p class="badge mt-6">Holiday gifting</p>
       <h1 class="hero-title mt-5 max-w-5xl">SMS marketing apps for holiday gifting</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-orange-950/80">A gift has a payer, a recipient, and a reveal date. Plan messages around those separate roles so a useful reminder does not expose a surprise, promise an arrival you cannot support, or turn a delivery address into a marketing audience.</p>
+<SequenzyMessagingFit route="use-cases/holiday-gifting" />
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Compare app workflows</a>
         <a class="btn btn-secondary" href="/guides/email-sms-coordination">Coordinate email and SMS</a>

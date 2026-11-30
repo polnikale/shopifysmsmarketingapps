@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -43,12 +44,14 @@ const faqs = [
         <p class="badge">Campaign marketing comparison</p>
         <h1 class="hero-title mt-5">Drip vs Attentive for Shopify SMS marketing</h1>
         <p class="mt-7 text-xl leading-9">Start with the journeys your Shopify team needs to own. Drip offers email-led workflows with staged SMS access; Attentive offers email and SMS programs with Shopify integration. Account eligibility, event quality and permission controls determine which setup can support your calendar.</p>
+<SequenzyMessagingFit route="compare/drip-vs-attentive" />
       </header>
       <div class="mt-12 max-w-4xl">
         <TldrBox title="Conditional fits" picks={[
-          { label: 'Email-led coordination', tool: 'Drip', reason: 'Consider when existing workflows fit and your account qualifies for the required SMS scope.' },
-          { label: 'Store-connected messaging', tool: 'Attentive', reason: 'Consider when the purchased email and SMS capabilities and Shopify settings support your journeys.' },
-        ]} />
+{ label: 'Email-led coordination', tool: 'Drip', reason: 'Consider when existing workflows fit and your account qualifies for the required SMS scope.' },
+{ label: 'Store-connected messaging', tool: 'Attentive', reason: 'Consider when the purchased email and SMS capabilities and Shopify settings support your journeys.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy for the store-owned email sequence and a region-eligible phone step while managed services are compared separately."}
+]} />
       </div>
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Confirm the actual sending scope</h2>

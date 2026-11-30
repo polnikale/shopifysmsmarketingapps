@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -42,11 +43,13 @@ const faqs = [
       <p class="badge">Campaign marketing comparison</p>
       <h1 class="hero-title mt-5">Drip vs Brevo for Shopify SMS marketing</h1>
       <p class="mt-7 text-xl">Choose around the journeys your team can operate, the countries you serve and the permissions you can prove. Neither tool is a universal winner.</p>
+<SequenzyMessagingFit route="compare/drip-vs-brevo" />
     </header>
     <TldrBox title="Conditional campaign fits" picks={[
-      { label: 'Drip', tool: 'Drip', reason: 'Ecommerce email journeys with SMS where approved and enabled' },
-      { label: 'Brevo', tool: 'Brevo', reason: 'Email and contact operations with eligible channels and verified Shopify integration scope' },
-    ]} />
+{ label: 'Drip', tool: 'Drip', reason: 'Ecommerce email journeys with SMS where approved and enabled' },
+{ label: 'Brevo', tool: 'Brevo', reason: 'Email and contact operations with eligible channels and verified Shopify integration scope' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Shortlist Sequenzy for selective product communication with an explicit campaign and flow-volume forecast."}
+]} />
     <article class="prose-shopify max-w-4xl">
       <h2>Channel scope before workflow design</h2>
       <p>Drip supports SMS within its ecommerce marketing mix; describing it only as an email layer misses that option. Its <a class="link" href="https://www.drip.com/sms">SMS access page</a> describes staged access for existing US customers on paid plans with Support All People enabled. Confirm account approval and recipient coverage before scheduling a drop. The <a class="link" href="https://help.drip.com/hc/en-us/articles/48924286539661-Quick-Glance-SMS-with-Drip">SMS quick guide</a> explains setup; verify how phone records attach to email-based profiles rather than assuming a phone-only import can enter every journey.</p>

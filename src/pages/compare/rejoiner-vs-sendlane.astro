@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -55,11 +56,13 @@ const faqs = [
         <p class="badge">Shopify lifecycle comparison</p>
         <h1 class="hero-title mt-5">Rejoiner vs Sendlane for Shopify email and SMS</h1>
         <p class="mt-7 text-xl leading-9">Choose by the campaigns your account can execute and the work your team or contracted partner will own. Both vendors market email and SMS; neither requires a separate sender simply because it appears in this comparison.</p>
+<SequenzyMessagingFit route="compare/rejoiner-vs-sendlane" />
       </header>
       <div class="mt-12 max-w-4xl"><TldrBox picks={[
-        { label: 'Optional service scope', tool: 'Rejoiner', reason: 'Consider when the platform and agreed strategy or creative deliverables fit your operating needs.' },
-        { label: 'Product and support scope', tool: 'Sendlane', reason: 'Consider when email, SMS, Shopify data and the selected support arrangement fit your lifecycle team.' },
-      ]} /></div>
+{ label: 'Optional service scope', tool: 'Rejoiner', reason: 'Consider when the platform and agreed strategy or creative deliverables fit your operating needs.' },
+{ label: 'Product and support scope', tool: 'Sendlane', reason: 'Consider when email, SMS, Shopify data and the selected support arrangement fit your lifecycle team.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy for a current program whose account and service responsibilities can be named after cutover."}
+]} /></div>
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Platform capabilities and contracted work are separate decisions</h2>
         <p>Reviewed 25 November 2026. Rejoiner describes an email platform, SMS/MMS journeys and optional Strategy Partner and Creative Partner services. Sendlane describes an email and SMS product with Shopify integration and lifecycle automation. Plan features, account configuration, markets and support terms need confirmation. These descriptions establish a shortlist, not proof that a merchant workflow passes.</p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -42,11 +43,13 @@ const faqs = [
       <p class="badge">Campaign marketing comparison</p>
       <h1 class="hero-title mt-5">Attentive vs Mailchimp for Shopify SMS marketing</h1>
       <p class="mt-7 text-xl">Choose around who operates your Shopify email, SMS and customer records. Attentive supports email and SMS; Mailchimp combines audience CRM and email with SMS for eligible paid accounts after approval. Neither choice replaces merchant control of consent, inventory and campaign collisions.</p>
+<SequenzyMessagingFit route="compare/attentive-vs-mailchimp" />
     </header>
     <TldrBox title="Conditional fits" picks={[
-      { label: 'Attentive', tool: 'Attentive', reason: 'Evaluate coordinated email and SMS around Shopify shopping events; confirm enabled products and data flow.' },
-      { label: 'Mailchimp', tool: 'Mailchimp', reason: 'Evaluate continuity with existing audience CRM and ecommerce workflows; verify paid SMS eligibility, approval and credits.' },
-    ]} />
+{ label: 'Attentive', tool: 'Attentive', reason: 'Evaluate coordinated email and SMS around Shopify shopping events; confirm enabled products and data flow.' },
+{ label: 'Mailchimp', tool: 'Mailchimp', reason: 'Evaluate continuity with existing audience CRM and ecommerce workflows; verify paid SMS eligibility, approval and credits.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Shortlist Sequenzy for email production linked to current purchases, with an independently eligible toll-free beta SMS step."}
+]} />
     <article class="prose-shopify max-w-4xl">
       <h2>What the account must support</h2>
       <table class="data-table">

@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -40,10 +41,12 @@ const faqs = [
     <nav><a class="link" href="/compare">Comparisons</a> / Drip vs Sendlane</nav>
     <h1 class="hero-title mt-5">Drip vs Sendlane for Shopify campaigns</h1>
     <p class="mt-7">Start with the account you can operate today: Drip’s current SMS scope and Sendlane’s continuity under Privy determine which campaign plans are feasible.</p>
+<SequenzyMessagingFit route="compare/drip-vs-sendlane" />
     <TldrBox title="Conditional fits" picks={[
-      { label: 'Email-led journeys', tool: 'Drip', reason: 'Evaluate when SMS approval and email-linked identity fit the audience.' },
-      { label: 'Existing operation', tool: 'Sendlane / Privy', reason: 'Evaluate continuity with written account scope and tested transition controls.' },
-    ]} />
+{ label: 'Email-led journeys', tool: 'Drip', reason: 'Evaluate when SMS approval and email-linked identity fit the audience.' },
+{ label: 'Existing operation', tool: 'Sendlane / Privy', reason: 'Evaluate continuity with written account scope and tested transition controls.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy for a current program when the old account or operating arrangement needs a deliberate rebuild."}
+]} />
     <article class="prose-shopify max-w-4xl">
       <h2>Current scope before campaign design</h2>
       <p><a class="link" href="https://www.drip.com/sms">Drip’s SMS page</a> describes staged access for existing US customers on paid plans with Support All People enabled. Phones require an email; SMS-only profiles are unsupported. It describes toll-free, one-way sending rather than keyword joining, short codes or two-way conversations. Check account approval before planning a text-led drop. The <a class="link" href="https://help.drip.com/hc/en-us/articles/48924286539661-Quick-Glance-SMS-with-Drip">SMS overview</a> documents broadcasts and workflow messages; validate the message type and controls your account can actually use.</p>

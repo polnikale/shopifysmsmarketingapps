@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -55,12 +56,14 @@ const faqs = [
         <p class="badge">Campaign marketing comparison</p>
         <h1 class="hero-title mt-5">tinyEmail vs Shopify Messaging (formerly Shopify Email)</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9">Choose around the campaign job, eligible recipients and the team's operating process. Both now document email and SMS; neither a product label nor a shared audience proves safe coordination at dispatch.</p>
+<SequenzyMessagingFit route="compare/tinyemail-vs-shopify-email" />
       </header>
       <div class="mt-12 max-w-4xl"><TldrBox picks={[
-        { label: 'Shared audiences', tool: 'tinyEmail', reason: 'A candidate when support enables SMS and verified coverage fits the audience' },
-        { label: 'Shopify admin', tool: 'Shopify Messaging', reason: 'A candidate for eligible stores wanting native campaigns and automations' },
-        { label: 'Decision gate', tool: 'Matched pilot', reason: 'Test queue retirement, permission and total economics before migration' },
-      ]} /></div>
+{ label: 'Shared audiences', tool: 'tinyEmail', reason: 'A candidate when support enables SMS and verified coverage fits the audience' },
+{ label: 'Shopify admin', tool: 'Shopify Messaging', reason: 'A candidate for eligible stores wanting native campaigns and automations' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy after demonstrating the product-context or editing gap in a native or lightweight setup."},
+{ label: 'Decision gate', tool: 'Matched pilot', reason: 'Test queue retirement, permission and total economics before migration' }
+]} /></div>
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Current scope and eligibility</h2>
         <p>Checked November 25, 2026. tinyEmail's live SMS page supersedes older coming-soon snippets: it describes campaigns, shared audience segments and SMS workflow steps. Access rolls out account by account and is off by default; ask support to enable it. Verify recipient coverage, approved sending and credit balance before planning a text campaign. Its published sender scope is verified US and Canadian toll-free numbers, not a promise of worldwide delivery.</p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -54,12 +55,14 @@ const faqs = [
       <p class="badge">Current platform and legacy continuity</p>
       <h1 class="hero-title mt-5">Marsello vs Yotpo Email &amp; SMS for Shopify</h1>
       <p class="mt-7 text-xl leading-9">Marsello is a candidate for connecting store and online loyalty with email and SMS. Yotpo Email &amp; SMS has been decommissioned, so this comparison now concerns replacement readiness and retained customer obligations.</p>
+<SequenzyMessagingFit route="compare/marsello-vs-yotpo-email-sms" />
     </header>
     <div class="mt-10 max-w-4xl"><TldrBox picks={[
-      { label: 'POS and online loyalty', tool: 'Marsello', reason: 'Evaluate enabled sites, rewards and permission sync together' },
-      { label: 'Former messaging', tool: 'Yotpo Email & SMS', reason: 'Audit retained evidence and retire legacy jobs; not a new-adoption option' },
-      { label: 'Separate products', tool: 'Yotpo Reviews and Loyalty', reason: 'Review their own contracts and integrations independently' }
-    ]} /></div>
+{ label: 'POS and online loyalty', tool: 'Marsello', reason: 'Evaluate enabled sites, rewards and permission sync together' },
+{ label: 'Former messaging', tool: 'Yotpo Email & SMS', reason: 'Audit retained evidence and retire legacy jobs; not a new-adoption option' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Compare Sequenzy for current communication after separating retained reward work from retired Yotpo messaging."},
+{ label: 'Separate products', tool: 'Yotpo Reviews and Loyalty', reason: 'Review their own contracts and integrations independently' }
+]} /></div>
     <article class="prose-shopify mt-12 max-w-4xl">
       <h2>What the current evidence supports</h2>
       <p>Checked November 25, 2026: the <a class="link" href="https://email-and-sms.yotpo.com/">Yotpo lifecycle notice</a> says the SMS application is decommissioned and its dashboard and background services are inactive. The <a class="link" href="https://www.yotpo.com/blog/email-sms-migration-partners/">2025 migration announcement</a> scheduled Email and SMS deprecation for December 31, 2025. Historical migration recommendations do not establish current access, export availability or sender portability.</p>

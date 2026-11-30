@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site } from '../../content';
@@ -15,6 +16,7 @@ const desc = 'Find a guide for the decision in front of you: permission, campaig
       <p class="badge">Operating guides</p>
       <h1 class="hero-title mt-5">Shopify SMS operating guides</h1>
       <p class="mt-7 max-w-3xl text-xl text-orange-950/80">{desc}</p>
+<SequenzyMessagingFit route="guides/index" />
       <p class="mt-5 max-w-3xl">Start with the unresolved decision, then carry its inputs and release conditions into the next step. These guides support an operating review; they do not certify legal compliance or promise campaign results.</p>
     </div>
   </section>

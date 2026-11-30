@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -55,12 +56,14 @@ const faqs = [
         <p class="badge">Shopify lifecycle comparison</p>
         <h1 class="hero-title mt-5">Omnisend vs Mailchimp for Shopify SMS marketing</h1>
         <p class="mt-7 text-xl leading-9">Choose by verified channel eligibility, event quality and the team's operating workflow. Both can support lifecycle email; SMS requires its own account, destination and permission checks.</p>
+<SequenzyMessagingFit route="compare/omnisend-vs-mailchimp" />
         <p class="mt-5">Reviewed November 25, 2026. The merchant examples below are explicitly fictional proposed tests. No conversion lifts, revenue outcomes or universal rankings are asserted.</p>
       </header>
       <div class="mt-12 max-w-4xl"><TldrBox picks={[
-        { label: 'Coordinated ecommerce channels', tool: 'Omnisend', reason: 'A candidate for one team managing email, eligible SMS and opted-in web push.' },
-        { label: 'Existing audience operations', tool: 'Mailchimp', reason: 'A candidate when the team can reuse its Mailchimp workflows and connected Shopify data.' },
-      ]} /></div>
+{ label: 'Coordinated ecommerce channels', tool: 'Omnisend', reason: 'A candidate for one team managing email, eligible SMS and opted-in web push.' },
+{ label: 'Existing audience operations', tool: 'Mailchimp', reason: 'A candidate when the team can reuse its Mailchimp workflows and connected Shopify data.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Shortlist Sequenzy for product-aware communication after a familiar newsletter or campaign workflow."}
+]} /></div>
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Channel and account checks before a pilot</h2>
         <p>Omnisend offers email automation and can combine SMS and push blocks in workflows. Current Free and Standard accounts cannot generally add SMS: Pro requires a separately purchased SMS credits subscription. Accounts retaining an eligible active SMS setup from before May 4, 2026 have legacy exceptions. Verify the actual account rather than assuming that a paid email plan includes texts. See <a class="link" href="https://support.omnisend.com/en/articles/3533018-omnisend-pricing-plans-2026">Omnisend plan rules</a> and <a class="link" href="https://support.omnisend.com/en/articles/1740886-add-sms-to-your-omnisend-automations">SMS workflow prerequisites</a>.</p>

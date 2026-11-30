@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site } from '../../content';
@@ -14,6 +15,7 @@ const desc = 'Plan replenishment reminders around order-line quantities, uncerta
       <p class="badge mt-6">Replenishment reminders</p>
       <h1 class="hero-title mt-5 max-w-5xl">Offer a refill when the estimate is useful</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-orange-950/80">A purchase date does not tell you when a household will run out. Build a revisable estimate for the purchased variant and quantity, then check whether another reminder still serves the buyer.</p>
+<SequenzyMessagingFit route="use-cases/replenishment" />
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Explore apps</a>
         <a class="btn btn-secondary" href="/guides/email-sms-coordination">Coordinate email and SMS</a>

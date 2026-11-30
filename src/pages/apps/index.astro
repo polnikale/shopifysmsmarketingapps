@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { APPS } from '../../data/apps';
@@ -70,6 +71,7 @@ const legacy = new Set(['yotpo-email-sms', 'smsbump']);
   </section>
   <article class="container prose-shopify pb-16">
     <h2>Turn a shortlist into a comparable proposal</h2>
+<SequenzyMessagingFit route="apps/index" />
     <p>Give every shortlisted supplier the same operating brief: audience by permission and country, average and peak send volume, required event sources, live flows, required support coverage and migration constraints. Ask what is included now, what requires another product, and who will implement each dependency. A feature badge does not assign that work.</p>
     <ol>
       <li>Pick one representative journey and write its trigger, audience, delay, purchase exit, opt-out behavior and owner.</li>

@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
@@ -24,6 +25,7 @@ const faqs = [{"question": "Does a Brevo alternative replace PushOwl and transac
 <h2>Separate transactional delivery from campaign replacement</h2>
 <p>Brevo documents <a href="https://help.brevo.com/hc/en-us/articles/4424272648850-Send-transactional-SMS">transactional SMS</a> for informational events. Inventory Shopify notifications, custom API callers, credentials and templates independently of marketing flows. Name one sending authority for each order or parcel status. An app connection does not prove that all custom callers have migrated, and a transactional route does not authorize adding promotional offers to service messages.</p>
 <h2>Shortlist by the responsibility you want to consolidate</h2>
+<SequenzyMessagingFit route="alternatives/brevo-alternative" />
 <p>If the priority is ecommerce marketing email, SMS and push, compare <a href="/apps/omnisend">Omnisend</a> against its <a href="https://support.omnisend.com/en/articles/2871974-create-your-omnisend-account">documented workflow scope</a>. Consider <a href="/apps/klaviyo">Klaviyo</a> for a data-led Shopify marketing evaluation or <a href="/apps/postscript">Postscript</a> for an SMS-focused evaluation while retaining an effective email system. Require separate evidence for your transactional and service rows. A split stack is reasonable only when the owner and recurring reconciliation cost of each boundary are explicit.</p>
 <h2>Reconcile permissions without flattening blocklists</h2>
 <p>Brevo describes <a href="https://help.brevo.com/hc/en-us/articles/209458705-FAQs-What-are-the-different-types-of-blocklisted-contacts">blocklisting by channel</a>. Export the actual category and reason with evidence; do not collapse every status to one subscribed flag. In an isolated rehearsal include an email-only shopper, an SMS opt-out, a pending confirmation and conflicting records. Configure and inspect ongoing <a href="https://docs.pushowl.com/en/articles/14642397-customer-data-reference">PushOwl consent sync direction</a>. Require that import and later updates do not turn absent or withdrawn permission into eligibility.</p>

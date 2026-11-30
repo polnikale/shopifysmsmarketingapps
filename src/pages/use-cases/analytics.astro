@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site, description, pageTitle } from '../../content';
@@ -15,6 +16,7 @@ const desc = description(site, 'use-cases/analytics');
       <p class="badge mt-6">Revenue analytics</p>
       <h1 class="hero-title mt-5 max-w-5xl">Measure what SMS changes</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-orange-950/80">A delivered message, a tracked click, an attributed purchase and an incremental purchase answer different questions. Build a report that explains each step before using revenue to expand the send calendar.</p>
+<SequenzyMessagingFit route="use-cases/analytics" />
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Compare app capabilities</a>
         <a class="btn btn-secondary" href="/guides/pricing">Model channel costs</a>

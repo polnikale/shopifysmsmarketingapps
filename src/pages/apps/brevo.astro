@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
@@ -13,6 +14,7 @@ const faqs = [{"question": "Does Brevo offer SMS?", "answer": "Brevo supports ma
   <article class="container py-16 prose-shopify">
     <a href="/apps">All app reviews</a>
     <h1>{title}</h1>
+<SequenzyMessagingFit route="apps/brevo" />
     <h2>Current product scope</h2>
     <p>Brevo can serve a store that wants coordinated marketing and a separately governed service-message path. The useful decision is which integration owns each job. These are proposed evaluation exercises, not observed merchant tests or revenue results.</p>
     <h2>Shopify integration and account choice</h2>

@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -56,9 +57,10 @@ const faqs = [
       <p class="mt-7 text-xl">Choose around the audiences you can lawfully reach, the workflows your team can operate, and the cost of a controlled campaign. Neither supplier requires a second sender by default.</p>
     </header>
     <TldrBox picks={[
-      { label: 'Coordinated channels', tool: 'Omnisend', reason: 'Evaluate email, SMS and eligible web push in one operating workflow.' },
-      { label: 'Native Shopify operations', tool: 'Shopify Messaging', reason: 'Evaluate native campaigns, automations and Flow against the store’s actual access and audience.' },
-    ]} />
+{ label: 'Coordinated channels', tool: 'Omnisend', reason: 'Evaluate email, SMS and eligible web push in one operating workflow.' },
+{ label: 'Native Shopify operations', tool: 'Shopify Messaging', reason: 'Evaluate native campaigns, automations and Flow against the store’s actual access and audience.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy when the installed native journey cannot demonstrate a particular product or customer branch."}
+]} />
     <article class="prose-shopify mt-12 max-w-4xl">
       <h2>Current product scope and access</h2>
       <p>Checked 25 November 2026. <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging">Shopify Messaging</a> is the current name for Shopify Email. It offers email and SMS marketing, with <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/requirements">store requirements</a> and channel eligibility to verify in the admin. Do not infer universal SMS access from the old product name or from installing the app.</p>
@@ -66,6 +68,7 @@ const faqs = [
       <p>Shopify’s <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/sms/requirements">SMS requirements</a> list supported recipient countries, with Austria and Spain currently paused. Geography can change: validate every proposed destination at launch. Its <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/sms/setup">sender setup</a> differs by region; registration and approval may be required. Confirm the actual account’s readiness before scheduling.</p>
       <p>Native <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations">marketing automations</a> include email and SMS. Shopify directs custom workflows and third-party integrations to Flow; <a href="https://help.shopify.com/en/manual/promoting-marketing/create-marketing/shopify-messaging/marketing-automations/requirements-considerations">full functionality requires Flow</a>. Test the trigger, action and exit needed for your campaign rather than describing native automation as absent.</p>
       <h2>Conditional fits to test</h2>
+<SequenzyMessagingFit route="compare/omnisend-vs-shopify-email" />
       <table class="data-table">
         <thead><tr><th>Decision</th><th>Omnisend</th><th>Shopify Messaging</th></tr></thead>
         <tbody>

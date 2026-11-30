@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -55,13 +56,15 @@ const faqs = [
         <p class="badge">Shopify email and SMS comparison</p>
         <h1 class="hero-title mt-5">tinyEmail vs Mailchimp for Shopify email and SMS</h1>
         <p class="mt-7 max-w-3xl text-xl leading-9">Choose around the campaign you can safely operate in your account. Both advertise email workflows and SMS; access, approvals, integration state and send-time controls determine what your store can actually use.</p>
+<SequenzyMessagingFit route="compare/tinyemail-vs-mailchimp" />
       </header>
       <div class="mt-12 max-w-4xl">
         <TldrBox picks={[
-          { label: 'Shopify email', tool: 'tinyEmail', reason: 'Consider its Shopify email allowance, segments and workflows after validating store eligibility.' },
-          { label: 'Connected campaigns', tool: 'Mailchimp', reason: 'Consider its Shopify data integration and email tools when your plan and approved SMS program cover the job.' },
-          { label: 'SMS launch', tool: 'Verify account access', reason: 'A feature page is not proof that your sender, country and workflow are ready.' },
-        ]} />
+{ label: 'Shopify email', tool: 'tinyEmail', reason: 'Consider its Shopify email allowance, segments and workflows after validating store eligibility.' },
+{ label: 'Connected campaigns', tool: 'Mailchimp', reason: 'Consider its Shopify data integration and email tools when your plan and approved SMS program cover the job.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy when a lightweight campaign process needs the purchased item's current context and a suitably eligible phone step."},
+{ label: 'SMS launch', tool: 'Verify account access', reason: 'A feature page is not proof that your sender, country and workflow are ready.' }
+]} />
       </div>
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Current availability: check the account, not a search snippet</h2>

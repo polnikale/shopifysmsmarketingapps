@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
@@ -58,6 +59,7 @@ const faqs = [
       <h2>Supplier scope and positive conditional fits</h2>
       <p>Postscript is a candidate for a Shopify SMS program that needs list capture, segmentation and campaign automation. Its <a class="link" href="https://postscript.io/launch">launch page</a> announces Email, and its <a class="link" href="https://postscript.io/email">Email page</a> describes shared profiles and email/SMS flows. The access FAQ still describes a waitlist with cohort onboarding. Verify activation, migration support and the exact flow controls in your account before assigning email ownership. An announcement is not an entitlement.</p>
       <p>Brevo is a candidate when one team wants email and SMS campaigns alongside separately configured transactional messaging. Its <a class="link" href="https://help.brevo.com/hc/en-us/articles/360014912879-Brevo-PushOwl-app-for-Shopify-Connect-your-Shopify-store-with-Brevo-PushOwl">Shopify connection documentation</a> names Brevo PushOwl as the supported connection and describes customer, product and order sync. Critically, importing Shopify data can overwrite contact attributes, including subscription status. Reconcile permission records before enabling sends.</p>
+<SequenzyMessagingFit route="compare/postscript-vs-brevo" addPairSummary />
       <p>Confirm the Brevo account being linked, channel activation, plan limits, destination coverage, sender registration and credits. <a class="link" href="https://help.brevo.com/hc/en-us/articles/4424272648850-Send-transactional-SMS">Transactional SMS documentation</a> lists automation, supported plugins and API routes; it also describes country-specific sender registration for newer accounts. That does not establish automatic ownership of Shopify receipts. Verify each notification path and prevent duplicates with Shopify or an existing service sender.</p>
       <p>Supplier documentation reviewed November 25, 2026. These are product descriptions, not account tests. Evaluate each provider positively where its activated features meet your requirements; keep an existing email sender or consider another provider only for a demonstrated gap. No additional stack is mandatory.</p>
       <h2>Use the same acceptance contract</h2>

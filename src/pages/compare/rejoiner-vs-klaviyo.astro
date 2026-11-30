@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -55,12 +56,14 @@ const faqs = [
         <p class="badge">Campaign marketing comparison</p>
         <h1 class="hero-title mt-5">Rejoiner vs Klaviyo for Shopify SMS marketing</h1>
         <p class="mt-7 text-xl leading-9">Choose the operating model that can execute your email and text calendar with reliable customer data and clear approval ownership. Both products support these channels; neither requires a second sender by default.</p>
+<SequenzyMessagingFit route="compare/rejoiner-vs-klaviyo" />
       </header>
       <div class="mt-12 max-w-4xl">
         <TldrBox title="Conditional fits" picks={[
-          { label: 'Platform and services', tool: 'Rejoiner', reason: 'A fit when tested workflows and the agreed service scope cover your calendar and creative capacity.' },
-          { label: 'Connected lifecycle', tool: 'Klaviyo', reason: 'A fit when required events and channels work in your account and an accountable team owns daily operation.' },
-        ]} />
+{ label: 'Platform and services', tool: 'Rejoiner', reason: 'A fit when tested workflows and the agreed service scope cover your calendar and creative capacity.' },
+{ label: 'Connected lifecycle', tool: 'Klaviyo', reason: 'A fit when required events and channels work in your account and an accountable team owns daily operation.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy when the merchant is willing to own campaign drafts and the product journey instead of buying the corresponding managed work."}
+]} />
       </div>
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Product scope and operating responsibility</h2>

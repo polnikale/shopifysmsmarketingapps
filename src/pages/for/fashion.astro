@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -15,10 +16,17 @@ const faqs = [{"question": "Which app is best for a fashion drop?", "answer": "S
     <a href="/for" class="link">← All store types</a>
     <h1 class="hero-title mt-5 max-w-5xl">{title}</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9">A collection launch is only useful to a shopper when the linked size and colour are available. Evaluate messaging tools against that inventory problem before adding more broadcasts.</p>
+<SequenzyMessagingFit route="for/fashion" />
     <p class="mt-5">A workflow guide, not a tested ranking. Product scope checked November 25, 2026; confirm account availability and current terms before purchase.</p>
   </section>
   <section class="container pb-12">
-    <TldrBox title="Candidates by evaluation task" picks={[{"label": "Shopify campaigns", "tool": "Postscript", "reason": "Evaluate drop audiences and inventory handoffs; its current offer also includes Email."}, {"label": "Regional programs", "tool": "Attentive", "reason": "Compare email and SMS coordination across the destinations you serve."}, {"label": "Shared customer data", "tool": "Klaviyo", "reason": "Evaluate separate channel permissions and purchase-based segments."}, {"label": "Combined messaging", "tool": "Omnisend", "reason": "Compare email, SMS and web push workflows without assuming all three are needed."}]} />
+    <TldrBox title="Candidates by evaluation task" picks={[
+{"label": "Shopify campaigns", "tool": "Postscript", "reason": "Evaluate drop audiences and inventory handoffs; its current offer also includes Email."},
+{"label": "Regional programs", "tool": "Attentive", "reason": "Compare email and SMS coordination across the destinations you serve."},
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Shortlist Sequenzy for a variant-specific release message followed by suitable product email."},
+{"label": "Shared customer data", "tool": "Klaviyo", "reason": "Evaluate separate channel permissions and purchase-based segments."},
+{"label": "Combined messaging", "tool": "Omnisend", "reason": "Compare email, SMS and web push workflows without assuming all three are needed."}
+]} />
     <div class="prose-shopify card mt-8">
       <h2>Start with the garment and variant</h2>
       <p>Keep product ID, variant ID, size, colour, available inventory and destination URL in the launch brief. A product being in stock does not mean the subscriber’s size is available. Ask each candidate to demonstrate the exact event and filter combination in your store; a general Shopify integration is not proof of variant-aware suppression.</p>

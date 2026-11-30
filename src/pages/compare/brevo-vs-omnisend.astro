@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -42,13 +43,15 @@ const faqs = [
       <p class="badge">Campaign marketing comparison</p>
       <h1 class="hero-title mt-5">Brevo vs Omnisend for Shopify SMS marketing</h1>
       <p class="mt-7 text-xl">Choose around your store connection, eligible destinations and the team responsible for each journey. Neither platform earns a blanket win on price or drop execution.</p>
+<SequenzyMessagingFit route="compare/brevo-vs-omnisend" />
       <p class="mt-5">The named merchant scenarios below are planning examples retained from this comparison, not documented customers, measured outcomes or completed tests.</p>
     </header>
     <div class="mt-12 max-w-4xl">
       <TldrBox title="Conditional platform fits" picks={[
-        { label: 'Brevo', tool: 'Brevo', reason: 'Consider for coordinated email and contact operations; verify the Shopify PushOwl product and account scope.' },
-        { label: 'Omnisend', tool: 'Omnisend', reason: 'Consider for store-connected email, SMS and push journeys; validate event coverage and country eligibility.' },
-      ]} />
+{ label: 'Brevo', tool: 'Brevo', reason: 'Consider for coordinated email and contact operations; verify the Shopify PushOwl product and account scope.' },
+{ label: 'Omnisend', tool: 'Omnisend', reason: 'Consider for store-connected email, SMS and push journeys; validate event coverage and country eligibility.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy for an eligible product-release journey with distinct email education and a restrained text deadline."}
+]} />
     </div>
     <article class="prose-shopify mt-12 max-w-4xl">
       <h2>Integration and channel scope before campaign design</h2>

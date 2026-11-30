@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site } from '../../content';
@@ -12,6 +13,7 @@ const desc = 'Separate permission exclusions, provider queues, carrier rejection
     <a href="/guides">← All SMS guides</a>
     <h1>Shopify SMS deliverability: diagnose the path to delivery</h1>
     <p>A customer missing a text does not identify the failed step. Establish whether the message was eligible, released, accepted by the provider, passed to a carrier, or reported delivered. Changing apps before locating the break can move the same problem into another dashboard.</p>
+<SequenzyMessagingFit route="guides/deliverability" />
     <h2>Keep permission separate from transport</h2>
     <p>A phone field, an order or email subscription does not establish promotional SMS permission. Start with the channel record and capture evidence. A correctly excluded recipient is a successful permission control, not a carrier failure. Use the <a href="/guides/consent">consent guide</a> to investigate evidence and the <a href="/guides/list-growth">list-growth guide</a> to trace capture sources. This page starts where those records become a send decision.</p>
     <p><a href="https://help.klaviyo.com/hc/en-us/articles/1260806260849">Klaviyo distinguishes recipients skipped for missing SMS consent from delivery failures</a>. Its documentation also warns that delivery reports can be delayed or absent. Treat dashboard labels as provider-specific evidence, rather than assuming every sender uses the same state model.</p>

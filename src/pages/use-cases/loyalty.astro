@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site } from '../../content';
@@ -15,6 +16,7 @@ const desc = 'Plan loyalty messages around verified member identity, available r
       <p class="badge mt-6">Loyalty messaging</p>
       <h1 class="hero-title mt-5 max-w-5xl">Send loyalty messages that match the member’s real rewards</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-orange-950/80">A purchase, a points award and an available reward are different events. Build SMS around the reward a member can actually use, with a clear account destination and a reason to stop sending once the situation changes.</p>
+<SequenzyMessagingFit route="use-cases/loyalty" />
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Explore messaging apps</a>
         <a class="btn btn-secondary" href="/guides/email-sms-coordination">Coordinate email and SMS</a>

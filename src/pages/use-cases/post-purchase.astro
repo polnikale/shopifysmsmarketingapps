@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site, pageTitle } from '../../content';
@@ -15,6 +16,7 @@ const desc = 'Plan post-purchase SMS around payment, delivery, recipient permiss
       <p class="badge mt-6">Post-purchase education</p>
       <h1 class="hero-title mt-5 max-w-5xl">Post-purchase SMS starts with the order, not a timer</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-orange-950/80">Help a customer use what arrived, resolve what did not, and choose whether another message is useful. A purchase is the beginning of several possible journeys, not permission to start every promotional flow.</p>
+<SequenzyMessagingFit route="use-cases/post-purchase" />
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Compare app options</a>
         <a class="btn btn-secondary" href="/guides/email-sms-coordination">Coordinate email and SMS</a>

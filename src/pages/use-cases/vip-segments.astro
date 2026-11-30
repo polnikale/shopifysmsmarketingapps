@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site, description, pageTitle } from '../../content';
@@ -13,6 +14,7 @@ const desc = description(site, 'use-cases/vip-segments');
     <p class="badge mt-6">VIP customer campaigns</p>
     <h1 class="hero-title mt-5 max-w-5xl">VIP messaging: qualify the member, honor the benefit</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9">A VIP program needs a defensible membership rule, a benefit the store can deliver, and a separate decision about whether a message may be sent. A high spend total alone settles none of those decisions.</p>
+<SequenzyMessagingFit route="use-cases/vip-segments" />
     <div class="prose-shopify mt-12">
       <h2>Define what the VIP promise buys</h2>
       <p>Write the customer promise first: priority access, a service appointment, a reward, or recognition. Specify who owns fulfillment, which products and markets qualify, whether membership guarantees anything, and how a member can see the terms. Distinguish a guaranteed allocation from an invitation to shop while stock lasts. Do not advertise reserved stock when a link merely opens a public product page.</p><p>The <a class="link" href="/guides/segment-by-value">value-segmentation guide</a> covers grouping customers by economics; the <a class="link" href="/use-cases/segmentation">segmentation playbook</a> covers audience mechanics. Here the job is to turn a qualified membership into a deliverable benefit without creating an unwanted message or an unfulfillable promise.</p>

@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site } from '../../content';
@@ -15,6 +16,7 @@ const desc = 'Plan neutral review requests around delivered items, customer iden
       <p class="badge mt-6">Reviews and UGC</p>
       <h1 class="hero-title mt-5 max-w-5xl">Ask about the product experience, then ask separately about reuse</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-orange-950/80">A delivered parcel creates a possible review moment. It does not establish who used every item, permission to text a gift recipient, or permission to turn a photo into an advertisement. Build those decisions into the request queue before choosing an SMS app.</p>
+<SequenzyMessagingFit route="use-cases/reviews-and-ugc" />
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Explore app options</a>
         <a class="btn btn-secondary" href="/use-cases/post-purchase">Post-purchase messages</a>

@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site, pageTitle } from '../../content';
@@ -16,6 +17,7 @@ const desc = 'Build Shopify SMS audiences with explicit identity, event windows,
       <p class="badge mt-6">Shopify segmentation</p>
       <h1 class="hero-title mt-5 max-w-5xl">Build Shopify SMS segments that stay relevant</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-orange-950/80">A segment answers who matches a rule. A send decision also needs a known recipient, current permission, fresh data, and a reason this message should take priority. Define those decisions before turning an audience into a campaign.</p>
+<SequenzyMessagingFit route="use-cases/segmentation" />
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Compare app options</a>
         <a class="btn btn-secondary" href="/guides/segment-by-value">Value-based targeting</a>

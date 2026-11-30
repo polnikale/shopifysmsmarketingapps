@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site } from '../../content';
@@ -11,6 +12,7 @@ const desc = "Choose with a traceable Shopify subscriber journey, including perm
   <article class="container py-16 prose-shopify">
     <h1>Klaviyo vs Omnisend: compare the capture-to-send workflow</h1>
     <p>Choose with a traceable Shopify subscriber journey, including permission sync, pending messages and operating effort.</p>
+<SequenzyMessagingFit route="compare/klaviyo-vs-omnisend" addPairSummary />
     <h2>The decision is one maintainable journey</h2>
     <p>Both candidates cover email and SMS workflows. Their sibling evaluations focus on <a href="/apps/klaviyo">Klaviyo profile and event contracts</a> and <a href="/apps/omnisend">Omnisend capture-to-order operation</a>. This comparison asks which implementation your team can maintain for a checkout subscriber who buys before a delayed reminder. It reports no conversion benchmark and assigns no universal winner.</p>
     <h2>A concrete difference to investigate: capture sync</h2>

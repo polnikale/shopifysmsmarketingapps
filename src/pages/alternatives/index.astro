@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site } from '../../content';
@@ -12,6 +13,7 @@ const desc = "Route a capture, email, SMS or event-ownership problem to the righ
     <p class="badge">Replacement planning · November 25, 2026</p>
     <h1 class="hero-title mt-5">{title}</h1>
     <p class="mt-6 text-xl leading-9">{desc}</p>
+<SequenzyMessagingFit route="alternatives/index" />
   </section>
   <article class="container prose-shopify pb-16">
     <h2>Name the broken job before choosing a replacement</h2>

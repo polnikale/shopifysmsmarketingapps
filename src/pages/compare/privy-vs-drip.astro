@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
@@ -58,6 +59,7 @@ const faqs = [
       <h2>Current scope and conditional fit</h2>
       <p>Reviewed November 25, 2026. <a class="link" href="https://www.privy.com/">Privy</a> describes popups, targeted capture, email and SMS campaigns and automated journeys. Its <a class="link" href="https://www.privy.com/pricing">pricing page</a> separates email, an SMS add-on and a displays-only option. Test Privy when a Shopify team wants those jobs together; verify the exact automation steps, audience conditions and account access before treating a template as a complete solution.</p>
       <p><a class="link" href="https://www.drip.com/sms">Drip now offers email and SMS</a>. Its current SMS rollout is phased: the published eligibility is existing US-based paid accounts with Support All People enabled. Phone profiles require an email; SMS-only subscribers are not supported. Request access in the account and confirm recipient countries, registration and approval before planning a launch. Current documentation describes toll-free one-way sending, without keyword-to-join, short codes or two-way texting at launch. Do not assume that an email account already has SMS enabled.</p>
+<SequenzyMessagingFit route="compare/privy-vs-drip" addPairSummary />
       <p><a class="link" href="https://help.drip.com/hc/en-us/articles/4424695491725-Connect-Your-Shopify-Store">Drip’s Shopify connection</a> synchronizes customers, orders and products and supports commerce-triggered automation. Drip is a positive candidate when behavior-driven email workflows and, where approved, SMS suit the operating team. Test event mapping, identity and purchase exits in the actual account; connection alone does not prove a campaign is ready to send.</p>
       <p>Confirm Privy’s plan, sending and recipient countries, sender registration and automation controls as well. Request current usage quotes from both suppliers, including separate SMS billing, contacts, segments and peak volume. No fixed price or universal geographic availability is assumed here.</p>
       <div class="overflow-x-auto">

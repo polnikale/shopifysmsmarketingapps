@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -17,13 +18,15 @@ const faqs = [{"question": "Can both products send email and SMS?", "answer": "Y
       <p class="badge">Campaign marketing comparison</p>
       <h1 class="hero-title mt-5">Omnisend vs Privy for Shopify SMS marketing</h1>
       <p class="mt-7 text-xl leading-9">Both products offer email and SMS. Choose by the campaign jobs your team can operate reliably: capture, channel permission, launch timing, purchase exits and contribution after costs.</p>
+<SequenzyMessagingFit route="compare/omnisend-vs-privy" />
       <p class="mt-5">This page proposes a pilot, not a universal winner. The fourteen named merchants are fictional fixtures; no revenue, conversion or margin outcome is claimed.</p>
     </header>
     <div class="mt-10"><TldrBox picks={[
-      { label: 'Omnisend', tool: 'Omnisend', reason: 'Consider for coordinated email, SMS and eligible browser push' },
-      { label: 'Privy', tool: 'Privy', reason: 'Consider for onsite capture connected with email and SMS marketing' },
-      { label: 'Decision', tool: 'Matched pilot', reason: 'Verify account access, event behavior and contribution before scaling' },
-    ]} /></div>
+{ label: 'Omnisend', tool: 'Omnisend', reason: 'Consider for coordinated email, SMS and eligible browser push' },
+{ label: 'Privy', tool: 'Privy', reason: 'Consider for onsite capture connected with email and SMS marketing' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Evaluate Sequenzy as the sender when an effective capture experience can stay in place."},
+{ label: 'Decision', tool: 'Matched pilot', reason: 'Verify account access, event behavior and contribution before scaling' }
+]} /></div>
     <article class="prose-shopify mt-12 max-w-4xl">
       <h2>Current scope and account availability</h2>
       <p>Checked 25 November 2026: Omnisend’s <a class="link" href="https://support.omnisend.com/en/articles/2871974-create-your-omnisend-account">account setup guide</a> describes signup and email, SMS and web push workflows. This supports evaluating a combined sender. Confirm store integration, regional SMS eligibility, sender verification and plan entitlements in your account before scheduling.</p>

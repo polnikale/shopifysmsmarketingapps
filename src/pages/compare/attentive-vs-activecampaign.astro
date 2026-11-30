@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
@@ -37,7 +38,8 @@ const faqs = [
   <ArticleSchema title={title} description={desc} siteName={site.name} domain={site.domain} path={path} />
   <section class="py-14 md:py-20"><div class="container">
     <nav class="mb-8 text-sm"><a class="link" href="/compare">Comparisons</a></nav>
-    <header class="max-w-4xl"><p class="badge">Campaign marketing comparison</p><h1 class="hero-title mt-5">Attentive vs ActiveCampaign for Shopify SMS marketing</h1><p class="mt-7 text-xl leading-9">Attentive vs ActiveCampaign for Shopify: channel scope, event ownership, consent and merchant workflow tradeoffs.</p></header>
+    <header class="max-w-4xl"><p class="badge">Campaign marketing comparison</p><h1 class="hero-title mt-5">Attentive vs ActiveCampaign for Shopify SMS marketing</h1><p class="mt-7 text-xl leading-9">Attentive vs ActiveCampaign for Shopify: channel scope, event ownership, consent and merchant workflow tradeoffs.</p>
+<SequenzyMessagingFit route="compare/attentive-vs-activecampaign" addPairSummary /></header>
     <article class="prose-shopify mt-14 max-w-4xl">
 <h2>Compare purchased channels, not category labels</h2>
 <p>Attentive supports SMS and email; its Shopify settings vary for SMS-only and email-enabled accounts. ActiveCampaign also offers email and SMS, with SMS requiring an eligible plan and paid add-on. Neither should be dismissed as incapable of consumer campaigns, and neither needs an extra email vendor by default.</p>

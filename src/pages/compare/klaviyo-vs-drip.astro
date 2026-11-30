@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -21,10 +22,12 @@ const faqs = [
     <nav><a href="/compare">Comparisons</a> / Klaviyo vs Drip</nav>
     <h1>Klaviyo vs Drip: compare the event-to-send workflow</h1>
     <p>Choose with a Shopify order that contains products with different replenishment needs, then changes before a reminder leaves the queue. This comparison proposes acceptance checks; it reports no merchant results or universal winner.</p>
+<SequenzyMessagingFit route="compare/klaviyo-vs-drip" />
     <TldrBox title="Conditional fits" picks={[
-      { label: 'Klaviyo', tool: 'Event-led coordination', reason: 'Consider when the team can maintain profile, catalog and flow contracts and its required channels are enabled.' },
-      { label: 'Drip', tool: 'Email-led workflow continuity', reason: 'Consider when existing journeys remain maintainable and any required SMS access is confirmed.' },
-    ]} />
+{ label: 'Klaviyo', tool: 'Event-led coordination', reason: 'Consider when the team can maintain profile, catalog and flow contracts and its required channels are enabled.' },
+{ label: 'Drip', tool: 'Email-led workflow continuity', reason: 'Consider when existing journeys remain maintainable and any required SMS access is confirmed.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Shortlist Sequenzy for product journeys whose next communication can be explained from current Shopify context."}
+]} />
     <h2>Start with actual channel access</h2>
     <p><a href="https://www.drip.com/sms">Drip’s SMS rollout page</a>, checked November 25, 2026, limits requests to existing US-based paid customers with Support All People enabled. Phone records require email; SMS-only subscribers are unsupported. It describes staged access, toll-free one-way sending and no keyword-to-join, short codes, two-way replies or RCS at launch. Confirm activation in your account before planning around native SMS. Older help pages still describe SMS as unavailable to new users; a phone field does not prove sending access.</p>
     <p><a href="https://help.klaviyo.com/hc/en-us/articles/4402914866843">Klaviyo’s country guide</a> makes SMS availability destination-dependent. Check recipient country, sender type, registration and your account’s rates separately. Email availability does not establish SMS coverage, and a broader channel menu does not establish entitlement to every feature. Verify purchased plans, usage limits and data eligibility for predictive or catalog-dependent features instead of buying on a feature label.</p>

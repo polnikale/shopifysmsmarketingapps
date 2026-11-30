@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
@@ -15,6 +16,7 @@ const faqs = [{"question": "Does a sent status prove delivery?", "answer": "Use 
     <a href="/use-cases">← All use cases</a>
     <h1>Shopify SMS deliverability: work the incident before retrying</h1>
     <p>A customer reports a missing restock text just as inventory runs down. The next action depends on whether the message was excluded, deferred, queued, rejected or handed to a carrier without a final receipt. This playbook turns that report into an evidence packet, a safe queue decision and a controlled recovery. It contains no merchant performance results or deliverability ranking.</p>
+<SequenzyMessagingFit route="use-cases/deliverability" />
     <h2>Open an incident with a latest useful delivery time</h2>
     <p>Assign an incident owner and record the campaign, sender, destination market, offer deadline and stock dependency. Pause expansion of the affected campaign while investigating a material unexplained failure pattern. Set the decision time for cancellation before the offer expires; avoid letting a delayed restock invitation become tomorrow’s unavailable-stock complaint.</p>
     <p>Separate permission from transport. A correctly suppressed number should remain suppressed. Preserve the channel status and capture evidence before anyone changes a segment or reimports a recipient. Use the <a href="/guides/consent">consent guide</a> for the permission record and the <a href="/guides/deliverability">deliverability guide</a> for state definitions. This use case owns the incident handoff, recovery rehearsal and closeout.</p>

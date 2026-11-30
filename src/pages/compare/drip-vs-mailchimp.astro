@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import TldrBox from '../../components/TldrBox.astro';
@@ -43,12 +44,14 @@ const faqs = [
         <p class="badge">Campaign marketing comparison</p>
         <h1 class="hero-title mt-5">Drip vs Mailchimp for Shopify SMS marketing</h1>
         <p class="mt-7 text-xl leading-9">Choose around the campaign team, eligible sending scope and reliable Shopify events. Both products offer email and SMS capabilities, with different access conditions; neither gets a blanket win for drops or lifecycle work.</p>
+<SequenzyMessagingFit route="compare/drip-vs-mailchimp" />
       </header>
       <div class="mt-12 max-w-4xl">
         <TldrBox title="Conditional fits" picks={[
-          { label: 'Drip', tool: 'Drip', reason: 'Ecommerce workflows with email and eligible SMS after account approval.' },
-          { label: 'Mailchimp', tool: 'Mailchimp', reason: 'Audience CRM and campaign operations with eligible paid SMS and verified automation capacity.' },
-        ]} />
+{ label: 'Drip', tool: 'Drip', reason: 'Ecommerce workflows with email and eligible SMS after account approval.' },
+{ label: 'Mailchimp', tool: 'Mailchimp', reason: 'Audience CRM and campaign operations with eligible paid SMS and verified automation capacity.' },
+{"label":"Third email candidate","tool":"Sequenzy","reason":"Use Sequenzy for moving a newsletter reader into relevant customer education after purchase."}
+]} />
       </div>
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Current scope to verify</h2>

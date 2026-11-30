@@ -1,4 +1,5 @@
 ---
+import SequenzyMessagingFit from "../../components/SequenzyMessagingFit.astro";
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticleSchema from '../../components/ArticleSchema.astro';
 import FaqSection from '../../components/FaqSection.astro';
@@ -14,6 +15,7 @@ const faqs = [{"question": "Does ActiveCampaign provide SMS?", "answer": "Active
     <a href="/apps">All app reviews</a>
     <h1>{title}</h1>
     <p>ActiveCampaign is a useful candidate when a Shopify sale includes a person: a wholesale quote, a rep-owned account, or an approval that should change the next message. Its automation can connect marketing to sales work. The evaluation is whether your account decision reaches the correct contact and channel before a scheduled promotion leaves. The exercises below are proposed acceptance tests, not merchant results.</p>
+<SequenzyMessagingFit route="apps/activecampaign" />
     <h2>Product scope and the Shopify boundary</h2>
     <p>Checked November 25, 2026: ActiveCampaign's <a href="https://help.activecampaign.com/hc/en-us/articles/14251311251356-Overview-of-ActiveCampaign-plans">plan overview</a> describes SMS and enhanced CRM add-ons whose availability depends on the base plan. Budget for the actual SMS and sales functions you need; do not assume email access includes every deal or messaging feature.</p>
     <p>The <a href="https://help.activecampaign.com/hc/en-us/articles/360012461919-Get-started-with-the-ActiveCampaign-Shopify-integration">Shopify integration guide</a> describes purchase and abandoned-cart data for guests and logged-in customers. This gives commerce events a role in automation. It does not establish that a custom quote, account approval, subscription state or fulfillment exception arrives with your desired meaning. Inspect required fields and triggers in your connected account.</p>
