@@ -137,7 +137,7 @@ const GUIDES: GuideContent[] = [
         "title": "Contribution comparison",
         "paragraphs": [
           "Calculate net sales after incentives and refunds, then subtract relevant product, fulfillment, payment, messaging and support costs without double-counting discounts.",
-          "Attribution windows assign credit; they do not establish causal lift. Use a suitable withheld comparison where feasible and include implementation labor in stack cost."
+          "Attribution windows assign credit; they do not prove incremental lift. Use a randomized holdout group where feasible and include implementation labor in stack cost."
         ]
       }
     ],
@@ -185,7 +185,7 @@ const GUIDES: GuideContent[] = [
       {
         "title": "Evidence and scope",
         "paragraphs": [
-          "Keep capture source, timestamp, wording version, channel and subsequent changes in a record that can be retrieved. This is an operational record design, not a claim of legal completeness.",
+          "Keep capture source, timestamp, wording version, channel, and subsequent opt-out changes in a retrievable log.",
           "Interpret an opt-out according to its actual scope and applicable requirements. Do not assume every channel has the same permission state."
         ]
       },

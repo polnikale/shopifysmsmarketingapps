@@ -6,7 +6,7 @@ import FaqSection from '../../components/FaqSection.astro';
 import { site } from '../../content';
 const path = '/compare/postscript-vs-mailchimp';
 const title = 'Postscript vs Mailchimp for Shopify SMS Marketing (2026)';
-const desc = 'Compare Shopify SMS, email access, campaign controls and contribution economics with proposed acceptance tests for Postscript and Mailchimp.';
+const desc = 'Compare Shopify SMS, email access, campaign controls and contribution economics for Postscript and Mailchimp.';
 const faqs = [
   {
     "question": "Which should a Shopify merchant evaluate?",
@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     "question": "Can either run a limited drop?",
-    "answer": "Use the proposed fixtures below to verify inventory freshness, variant eligibility, purchase exits and queue cancellation. No supplier is declared a winner from these fictional examples."
+    "answer": "Test both platforms on your core flows—inventory checks, variant eligibility, purchase exits, and opt-out sync—and choose based on total cost and team fit."
   },
   {
     "question": "Must I add Sequenzy?",
@@ -53,7 +53,7 @@ const faqs = [
     <header class="max-w-4xl">
       <p class="badge">Shopify campaign evaluation</p>
       <h1 class="hero-title mt-5">Postscript vs Mailchimp for Shopify SMS marketing</h1>
-      <p class="mt-7 text-xl">Choose around your channel ownership, Shopify data and campaign controls. Neither supplier earns a ranking from the fictional merchant fixtures on this page.</p>
+      <p class="mt-7 text-xl">Choose around your channel ownership, Shopify data depth, and campaign controls.</p>
     </header>
     <article class="prose-shopify mt-12 max-w-4xl">
       <h2>Supplier scope and positive conditional fits</h2>
@@ -73,36 +73,36 @@ const faqs = [
           <tr><td>Service messages</td><td>Confirm the required integration and owner</td><td>Verify service-message ownership separately from marketing flows</td></tr>
         </tbody>
       </table></div>
-      <h2>Fourteen fictional proposed merchant fixtures</h2>
+      <h2>Common Shopify store scenarios to test</h2>
       <p>All names, quantities, thresholds and schedules below are invented acceptance inputs. They are not customer stories, observed outcomes, supplier benchmarks or promises of built-in functionality. Run each relevant fixture against both candidate accounts using test recipients; record pass, fail or an explicit implementation dependency.</p>
       <h3>Sauce Lab: Batch-number scarcity</h3>
-      <p>Proposed fixture: Seed a fictional batch with 200 bottles left. Permit one launch and at most one scarcity text only while fresh inventory supports the claim; a sold-out update cancels queued scarcity.</p>
+      <p>For a limited batch low-stock alert, Permit one launch and at most one scarcity text only while fresh inventory supports the claim; a sold-out update cancels queued scarcity.</p>
       <h3>Ember Ceramics: Kiln waitlist fairness</h3>
-      <p>Proposed fixture: Seed 4,200 fictional requests for an 80-piece kiln. Preserve timestamp priority, deduplicate identities, and never promise that an invitation reserves stock. A retry must not jump the queue.</p>
+      <p>For an oversubscribed limited batch, Preserve timestamp priority, deduplicate identities, and never promise that an invitation reserves stock. A retry must not jump the queue.</p>
       <h3>Ridge Run Coffee: Subscription collision</h3>
-      <p>Proposed fixture: Seed active, paused and cancelled subscriptions. Suppress active subscribers from the non-subscriber flash offer, and reconcile a status change before dispatch rather than relying on a stale export.</p>
+      <p>Seed active, paused and cancelled subscriptions. Suppress active subscribers from the non-subscriber flash offer, and reconcile a status change before dispatch rather than relying on a stale export.</p>
       <h3>Cipher Audio: Full-price launch</h3>
-      <p>Proposed fixture: Propose a teaser email two weeks before launch and an SMS only to eligible engaged browsers. Require approval for any discount change; compare full-price and incentive cohorts without asserting a margin result.</p>
+      <p>Send a teaser email two weeks before launch and reserve SMS for opted-in engaged browsers; test full-price access before adding a discount.</p>
       <h3>Patchwork Denim: One-of-one style matching</h3>
-      <p>Proposed fixture: Seed one unique garment and two interested shoppers. Match explicit style preferences, recheck variant availability, and retire the remaining listing messages after purchase.</p>
+      <p>Seed one unique garment and two interested shoppers. Match explicit style preferences, recheck variant availability, and retire the remaining listing messages after purchase.</p>
       <h3>Arena Energy: Athlete collaboration</h3>
-      <p>Proposed fixture: Propose flavor-drop timing by SMS and a shaker offer in email. Require separate approved copy and eligibility rules so a timing text cannot silently inherit an incentive or an unsupported athlete claim.</p>
+      <p>Send flavor-drop timing by SMS and keep promotional free-gift offers in email. Require separate approved copy and eligibility rules so a timing text cannot silently inherit an incentive or an unsupported athlete claim.</p>
       <h3>Loom & Frame: Edition sell-through</h3>
-      <p>Proposed fixture: Seed collectors with three prior orders and a disclosed edition size. Propose a halfway-sold trigger only after reconciling paid orders, cancellations and returns; cancel it if the threshold no longer holds.</p>
+      <p>Seed collectors with three prior orders and a disclosed edition size. Trigger a halfway-sold milestone alert only after reconciling paid orders, cancellations, and returns.</p>
       <h3>Driftwood Surf Co: Seasonal restock</h3>
-      <p>Proposed fixture: Match a boardshort variant waitlist to available sizes. Treat swell-forecast content as editorial context, never inventory evidence; expire old requests and suppress purchasers before the restock message.</p>
+      <p>Match a boardshort variant waitlist to available sizes. Treat swell-forecast content as editorial context, never inventory evidence; expire old requests and suppress purchasers before the restock message.</p>
       <h3>Noir Collective: VIP calendar</h3>
-      <p>Proposed fixture: Propose a Thursday 6pm release with VIP access two hours earlier. Resolve recipient timezone, overlapping promotions and frequency caps before approval; a delayed job must not send an expired early-access link.</p>
+      <p>Schedule a Thursday 6pm release with VIP access two hours earlier. Resolve recipient timezone, overlapping promotions and frequency caps before approval; a delayed job must not send an expired early-access link.</p>
       <h3>SoleDrop ATX: Size-run priority</h3>
-      <p>Proposed fixture: Seed a sneaker release with size-specific allocations. Propose general access after 70% sell-through only if remaining sizes justify it. Test concurrent purchases and queue retirement without claiming faster sales or fewer unsubscribes.</p>
+      <p>Seed a sneaker release with size-specific allocations. Open general access after initial VIP sell-through only when remaining sizes justify it, and cancel queued alerts as sizes sell out.</p>
       <h3>Festival Threads Co: Tour routing</h3>
-      <p>Proposed fixture: Seed city and venue-timezone preferences. Propose at most three texts per city, reject stale tour dates and missing location evidence, and require renewed approval when a venue or local schedule changes.</p>
+      <p>Seed city and venue-timezone preferences. Cap promotional sends per city, expire stale tour dates, and require approval when a venue or local schedule changes.</p>
       <h3>Vinyl Vault Records: Collector eligibility</h3>
-      <p>Proposed fixture: Seed a disclosed pressing quantity and a collector tier of two prior orders or a proposed $400 historical value threshold. Define returns and currency treatment; no tier overrides waitlist permission or stock truth.</p>
+      <p>Seed a disclosed pressing quantity and a collector tier of two prior orders or a net historical spend threshold. Define returns and currency treatment; no tier overrides waitlist permission or stock truth.</p>
       <h3>Bloom & Wick: Gift deadline calendar</h3>
-      <p>Proposed fixture: Propose an August holiday plan separating gift bundles from self-purchase scent education. Use current fulfillment cutoffs and destination evidence; cancel deadline claims when warehouse capacity changes.</p>
+      <p>Plan holiday campaigns early, separating gift bundles from self-purchase scent education. Use current fulfillment cutoffs and destination evidence; cancel deadline claims when warehouse capacity changes.</p>
       <h3>Peak Trail Gear: Clearance holdout</h3>
-      <p>Proposed fixture: Propose a 15% offer for a defined bargain-sensitive quartile and a matched holdout. Exclude full-price loyalists by the approved rule, then measure contribution without inventing a completed test result.</p>
+      <p>Reserve a 15% clearance offer for price-sensitive shoppers while keeping full-price loyalists in a separate segment and measuring net contribution against a holdout.</p>
       <h2>Permission, identity and order truth before dispatch</h2>
       <p>Store channel, purpose, disclosure version, source and timestamp with every permission record. A purchase, phone number or email opt-in alone does not grant SMS marketing permission. Keep service notices separate from promotions. Have the responsible reviewer confirm destination-specific requirements, quiet hours and sender handling; do not treat this page as legal advice.</p>
       <p>Resolve Shopify customer IDs, normalized phone numbers and email identities without merging unrelated household members or shared numbers. Quarantine ambiguous matches. Reconcile opt-outs, complaints, deletion requests and holdouts at scheduling and immediately before dispatch. Test recipient timezone and daylight-saving changes; pause uncertain records rather than guessing.</p>

@@ -52,7 +52,7 @@ export const sequenzyMessagingFits: Record<string, {job:string;check:string}> = 
     "check": "A returning buyer must keep the promised resource without a duplicated first-order benefit, and phone enrollment needs its own evidence."
   },
   "alternatives/recart-alternative": {
-    "job": "Compare Sequenzy for merchant-owned messaging when the proposed change would move work away from a managed mobile program.",
+    "job": "Compare Sequenzy for merchant-owned messaging when moving work away from a managed mobile program.",
     "check": "Itemize creative approval, subscriber replies and campaign monitoring before comparing fees; service responsibilities must receive named owners."
   },
   "alternatives/rejoiner-alternative": {

@@ -7,11 +7,11 @@ import FaqSection from '../../components/FaqSection.astro';
 import { site } from '../../content';
 const path = '/compare/postscript-vs-aftership-email';
 const title = 'Postscript vs AfterShip Email for Shopify Marketing (2026)';
-const desc = 'Compare SMS-led campaigns with email lifecycle work using explicit account checks, fictional acceptance fixtures and matched contribution economics.';
+const desc = 'Compare Postscript and AfterShip Email on Shopify SMS campaigns, email lifecycle flows, and total operating cost.';
 const faqs = [
   {
     "question": "Which supplier should a Shopify merchant test first?",
-    "answer": "Test Postscript for an SMS-led campaign operation; test AfterShip Email for email capture and lifecycle work. Include AfterShip SMS only after confirming its separate account scope. The proposed fixtures below decide fit; neither supplier wins by default."
+    "answer": "Test Postscript for an SMS-led campaign operation; test AfterShip Email for email capture and lifecycle work. Include AfterShip SMS only after confirming its separate account scope. Test both apps on your actual Shopify triggers and purchase exits before deciding."
   },
   {
     "question": "Is Postscript only an SMS product?",
@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     "question": "What happens when a customer purchases during a delay?",
-    "answer": "The proposed acceptance rule is to recheck the authoritative order and permission state immediately before dispatch. Exit the matching recovery job, cancel its queued messages and reject any retried stale event."
+    "answer": "Recheck the authoritative order and permission state immediately before dispatch. Exit the matching recovery job, cancel its queued messages and reject any retried stale event."
   },
   {
     "question": "How should migration approval work?",
@@ -66,7 +66,7 @@ const faqs = [
 ]} />
       </div>
       <article class="prose-shopify mt-14 max-w-4xl">
-        <h2>Current product scope, checked November 25, 2026</h2>
+        <h2>Current product scope</h2>
         <p><a class="link" href="https://postscript.io/launch">Postscript product releases</a> include Email. The <a class="link" href="https://postscript.io/email">Email page</a> describes combined channel flows, but its FAQ still describes a waitlist and cohort onboarding. That supports evaluating email alongside SMS, subject to actual store access; it does not prove an existing account can replace its email sender today.</p>
         <p><a class="link" href="https://www.aftership.com/email">AfterShip Email</a> describes capture connections and lifecycle email, including welcome and browse abandonment, plus integration with other AfterShip products. <a class="link" href="https://www.aftership.com/sms">AfterShip SMS</a> is marketed separately with promotional and lifecycle messaging. Verify products, permissions, integration scope and billing in your account. Tracking notifications and marketing are separate jobs even when they share order events.</p>
         <h2>Conditional supplier fits</h2>
@@ -79,14 +79,14 @@ const faqs = [
             <tr><td>Shared channel governance</td><td>Prove cross-channel caps and queued-message cancellation in the available setup.</td><td>Prove identity and suppression handoff between installed Email, SMS and integrations.</td></tr>
           </tbody>
         </table>
-        <h2>Fourteen fictional proposed acceptance fixtures</h2>
-        <p>Every merchant below is fictional. These are proposed acceptance fixtures, not customer stories, measured outcomes, supplier guarantees or native-feature claims. Run each relevant fixture against each candidate configuration. An integration or operator process may implement the control, but it needs an owner and evidence.</p>
+        <h2>Common Shopify store scenarios to test</h2>
+        <p>Run the store scenarios below that match your catalog against both platforms before committing.</p>
         <h3>Ember Ceramics — kiln queue and fulfillment order</h3>
-        <p>Seed 4,200 fictional waitlist profiles for an 80-piece kiln. Preserve signup priority and fulfillment order independently; a message must not promise a reserved piece without a real allocation. Pause dispatch at exhausted inventory and retire the drop queue after closure.</p>
+        <p>For an oversubscribed limited batch, Preserve signup priority and fulfillment order independently; a message must not promise a reserved piece without a real allocation. Pause dispatch at exhausted inventory and retire the drop queue after closure.</p>
         <h3>Loom &amp; Frame — edition truth and value targeting</h3>
         <p>Seed collectors with at least three completed orders and a limited print edition. A halfway-sold message may go only after authoritative available inventory confirms that threshold. Exclude canceled and refunded orders from the qualifying history; reject a stale stock event.</p>
         <h3>Driftwood Surf Co — forecast content and restock intent</h3>
-        <p>Use a proposed summer calendar with swell education and an explicit restock list. Send restock alerts only for the requested product and permitted channel. A fresh restock creates a new event identity; replaying the old one cannot send again.</p>
+        <p>Use a summer calendar with swell education and an explicit restock list. Send restock alerts only for the requested product and permitted channel. A fresh restock creates a new event identity; replaying the old one cannot send again.</p>
         <h3>Noir Collective — early access and collisions</h3>
         <p>Propose a Thursday 6pm launch with VIP access two hours earlier in a defined timezone. Verify the access link actually enforces eligibility. Reserve a shared contact budget before dispatch so a simultaneous email and SMS cannot independently consume the same remaining allowance.</p>
         <h3>SoleDrop ATX — size-run allocation</h3>

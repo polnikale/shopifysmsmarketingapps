@@ -6,7 +6,7 @@ import { site } from '../../content';
 
 const path = '/for/jewelry';
 const title = 'Shopify SMS apps for jewelry stores: selection and launch checks';
-const desc = 'Choose SMS software around jewelry variants, gift deadlines, private consultations, and purchase suppression. Use proposed acceptance checks before launch.';
+const desc = 'Choose SMS software around jewelry variants, gift deadlines, private consultations, and purchase suppression. Test inventory sync, deadlines, and purchase exits before launch.';
 ---
 
 <BaseLayout title={title} description={desc} site={site} path={path}>
@@ -17,7 +17,7 @@ const desc = 'Choose SMS software around jewelry variants, gift deadlines, priva
       <p class="badge mt-6">Jewelry stores</p>
       <h1 class="hero-title mt-5 max-w-5xl">Choose SMS software for the way your jewelry is bought</h1>
       <p class="mt-7 max-w-3xl text-xl leading-9 text-orange-950/80">A ready-to-ship pendant, an engraved gift, and a made-to-order ring need different message rules. Choose an app that can demonstrate those rules with your product and order data before you schedule a campaign.</p>
-      <p class="mt-5 max-w-3xl text-lg leading-8 text-orange-950/75">Start with the purchase decision: availability, fit, delivery, or a conversation with a jeweler. Use email or a product page for detailed materials and care information; reserve a proposed SMS slot for a clear action the recipient has agreed to receive.</p>
+      <p class="mt-5 max-w-3xl text-lg leading-8 text-orange-950/75">Start with the purchase decision: availability, fit, delivery, or a conversation with a jeweler. Use email or a product page for detailed materials and care information; reserve an SMS slot for a clear action the recipient has agreed to receive.</p>
       <div class="mt-9 flex flex-wrap gap-3">
         <a class="btn btn-primary" href="/apps">Browse app reviews</a>
         <a class="btn btn-secondary" href="/guides/campaign-restraint">Plan campaign restraint</a>
@@ -37,8 +37,8 @@ const desc = 'Choose SMS software around jewelry variants, gift deadlines, priva
       <p>Keep an existing email system if it already meets your needs and the proposed SMS integration passes the same controls. Compare total operating effort and destination-specific quotes rather than choosing a stack from monthly store revenue alone.</p>
     </div>
     <div class="prose-shopify card mt-8">
-      <h2>Proposed jewelry scenarios to test</h2>
-      <p>The fixtures below are fictional acceptance tests, not merchant case studies or completed pilots. Run them with test profiles and nonproduction messages.</p>
+      <h2>Jewelry scenarios</h2>
+      <p>Run them with test profiles and nonproduction messages.</p>
       <ul>
         <li><strong>A sold-out ring size:</strong> create a waitlist request for one size and metal. Restock a different variant first. Pass only if the wrong variant produces no alert and the later correct alert opens the requested available variant. Recheck inventory before sending; a waitlist message must not imply a reservation.</li>
         <li><strong>An engraved anniversary gift:</strong> give a test order a personalization lead time longer than the ready-to-ship collection. Pass only if a generic shipping-deadline promotion excludes it. The landing page should distinguish production time from transit estimates; remove the campaign when fulfillment cannot support its promise.</li>

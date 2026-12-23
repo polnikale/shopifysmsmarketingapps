@@ -16,7 +16,7 @@ const faqs = [
   { question: 'Do I need another email or SMS provider?', answer: 'Both products offer email and SMS. Add another provider only for a demonstrated requirement, with one owner for each flow and tested suppression across systems. A separate email layer is not a default requirement.' },
   { question: 'How should I test purchase exits?', answer: 'Queue a cart reminder, then place an order before delivery. Check both channels and any external sender, including a delayed event and retry, to verify that the queued reminder is retired rather than merely excluding the next campaign.' },
   { question: 'Which costs should the comparison include?', answer: 'Compare the same eligible audience, email volume, destination mix and SMS segments. Include contact tiers, credits, overages, carrier charges, duplicate tools, implementation and operating time using current written quotes.' },
-  { question: 'Are the merchant scenarios reported results?', answer: 'No. They are proposed test fixtures for distinct merchant jobs. Their outcomes must be measured in your store; they are not customer evidence or performance promises.' },
+  { question: 'How should I test Klaviyo vs Privy?', answer: 'Run the same signup, purchase exit, and opt-out scenarios in both accounts and compare total monthly cost at your actual subscriber and send volumes.' },
 ];
 ---
 <BaseLayout title={title} description={desc} site={site} path={path}>
@@ -43,10 +43,10 @@ const faqs = [
           </tbody>
         </table></div>
         <h2>Current product scope and access</h2>
-        <p>Checked November 25, 2026: <a class="link" href="https://www.klaviyo.com/products/email-marketing">Klaviyo email</a> and <a class="link" href="https://www.klaviyo.com/products/sms-marketing">Klaviyo SMS</a> describe coordinated messaging. <a class="link" href="https://www.privy.com/pricing">Privy pricing</a> lists email, an SMS add-on, automations, segmentation and displays. Privy also lists selected external capture destinations, including Klaviyo. Confirm countries, sender registration, plan entitlements and integration behavior for your account.</p>
+        <p><a class="link" href="https://www.klaviyo.com/products/email-marketing">Klaviyo email</a> and <a class="link" href="https://www.klaviyo.com/products/sms-marketing">Klaviyo SMS</a> describe coordinated messaging. <a class="link" href="https://www.privy.com/pricing">Privy pricing</a> lists email, an SMS add-on, automations, segmentation and displays. Privy also lists selected external capture destinations, including Klaviyo. Confirm countries, sender registration, plan entitlements and integration behavior for your account.</p>
         <p><a class="link" href="https://www.privy.com/blog/privy-acquires-sendlane">Privy announced its Sendlane acquisition</a> on February 2, 2026. Its <a class="link" href="https://www.privy.com/sendlane-acquisition">acquisition page</a> describes email, SMS and on-site tools together. Ask which interface and capabilities your account receives, whether a migration is needed, and who owns support. Do not infer that every legacy Sendlane feature or sender configuration is automatically available in every Privy account.</p>
-        <h2>Proposed merchant fixtures</h2>
-        <p>These fictional planning scenarios preserve distinct jobs worth testing. Names identify fixtures only; no sales totals, conversion gains or merchant endorsements are claimed. Compare each on a matched eligible audience, and record failures as well as orders.</p>
+        <h2>Example store situations</h2>
+        <p>Use these scenarios to test both platforms on a matched audience and verify exits and edge cases.</p>
         <ul>
           <li><strong>Bloom &amp; Wick — holiday gifting:</strong> capture gift versus self-purchase intent; send bundle reminders to gift shoppers and scent education to self-purchasers. Test shipping-cutoff expiry and purchase exits.</li>
           <li><strong>Arena Energy — athlete flavor launch:</strong> separate launch timing from a shaker incentive. Verify that email redemption prevents a duplicate SMS offer.</li>

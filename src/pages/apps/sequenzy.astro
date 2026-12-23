@@ -4,39 +4,40 @@ import ArticleSchema from '../../components/ArticleSchema.astro';
 import { site } from '../../content';
 const path = '/apps/sequenzy';
 const title = "Sequenzy for Shopify lifecycle messaging";
-const desc = "Assess agent-assisted email and event-driven messaging, with a separate check of how Shopify data and SMS operations reach the workflow.";
+const desc = "Review of Sequenzy for Shopify stores: email-volume pricing, event-driven automations, transactional API/SMTP, and US/Canada SMS beta scope.";
 ---
 <BaseLayout title={title} description={desc} site={site} path={path}>
-  <ArticleSchema title={title} description={desc} siteName={site.name} domain={site.domain} path={path} dateModified="2026-11-25" />
+  <ArticleSchema title={title} description={desc} siteName={site.name} domain={site.domain} path={path} />
   <section class="container py-16">
     <a class="link" href="/apps">All app reviews</a>
     <h1 class="hero-title mt-5">Sequenzy for Shopify lifecycle messaging</h1>
-    <p class="mt-7 text-xl">Assess agent-assisted email and event-driven messaging, with a separate check of how Shopify data and SMS operations reach the workflow.</p>
+    <p class="mt-7 text-xl">Volume-priced email campaigns, event-driven sequences, transactional API/SMTP, and an optional US/Canada SMS beta add-on in one account.</p>
     <div class="prose-shopify mt-10">
-      <h2>What the current product describes</h2>
-      <p>Sequenzy's <a href="https://www.sequenzy.com/">official product page</a>, checked November 25, 2026, describes AI-assisted email drafting, campaigns, event-triggered flows, transactional email through API or SMTP, and agent access through MCP. It also advertises SMS/MMS as a paid add-on and SMS and push steps in flows. Calling it an email-only layer that always requires a separate SMS sender would misdescribe that advertised scope.</p>
-      <p>For a Shopify merchant, the useful question is how the store's order, catalog, permission and subscription data reaches those flows. The product page's examples emphasize app and billing events. Those examples do not establish a native Shopify connector, complete catalog synchronization or supported SMS coverage for your destination countries.</p>
-      <h2>Where agent-assisted work can help</h2>
-      <p>A team that already manages lifecycle work through an agent may value drafting sequences, editing audiences and inspecting campaigns through the same interface. Marketing and transactional email in one account may also reduce operational handoffs. These are workflow benefits to evaluate; they are not evidence of superior Shopify conversion or lower total cost.</p>
-      <p>Write a narrow first task: draft product-care email for a known purchase category, with a review step before activation. Inspect the selected audience, subject, links, sender identity and trigger. Treat an agent's summary as a starting point for inspecting the saved configuration, especially after a request changes timing or targeting.</p>
-      <h2>Proposed Shopify event contract</h2>
-      <p>Before replacing an existing flow, define a small contract between Shopify and the destination system. A useful proposed record includes event ID, customer identity, order ID, event time, product identifiers and the permission state needed for the intended channel. Do not send unnecessary personal data merely because an integration accepts it.</p>
+      <h2>What Sequenzy includes</h2>
+      <p><a class="link" href="https://www.sequenzy.com/pricing">Sequenzy</a> combines broadcast campaigns, automated sequences, dynamic segments, A/B testing, goal tracking, revenue attribution, forms, popups, landing pages, unlimited push and in-app messages, and a transactional API and SMTP relay in one platform. API, MCP server, and CLI access are included on every plan.</p>
+      <p>Pricing is based on emails sent rather than contact count, with unlimited contacts, sending domains, and team members. The free tier includes 2,500 emails/month (with a small Sequenzy footer), and paid plans start at $19/mo for 15k emails, scaling to $29 (30k), $49 (60k), $99 (120k), and $199 (300k), with roughly 10% off yearly billing.</p>
+      <h2>Where SMS/MMS fits—and where it falls short</h2>
+      <p>Sequenzy offers SMS/MMS as a paid beta add-on at $16/month with 1,000 credits (available on paid plans only) using US/Canada toll-free numbers. That covers basic North American text alerts inside your email workflows without maintaining a second vendor.</p>
+      <p>Real limits to keep in mind:</p>
+      <ul>
+        <li><strong>Regional scope:</strong> the SMS beta is limited to US/Canada toll-free numbers, so international Shopify stores need another SMS provider.</li>
+        <li><strong>Free-plan branding:</strong> emails sent on the free tier carry a small Sequenzy footer.</li>
+        <li><strong>Shopify-native depth:</strong> Sequenzy integrates natively with payment tools like Stripe, Paddle, Lemon Squeezy, Polar, Creem, and Dodo, while store events connect via API/webhooks. If you want deep prebuilt Shopify catalog widgets or high-volume two-way conversational SMS, <a class="link" href="/apps/postscript">Postscript</a>, <a class="link" href="/apps/klaviyo">Klaviyo</a>, or <a class="link" href="/apps/omnisend">Omnisend</a> is a more direct fit.</li>
+        <li><strong>Transactional-only needs:</strong> if you only send receipts and password resets with no marketing sequences, a narrower sending API is simpler.</li>
+      </ul>
+      <h2>Testing your Shopify event flow before launch</h2>
+      <p>Before moving live journeys, define a clean event payload carrying event ID, customer identity, order ID, product identifiers, and explicit channel permission:</p>
       <ol>
-        <li>Send a controlled purchase event and inspect the resulting profile and flow entry.</li>
-        <li>Replay the same event. Verify how the integration prevents duplicate messages rather than assuming deduplication.</li>
-        <li>Deliver a cancellation or refund after the purchase. Confirm whether the intended follow-up is canceled, changed or still appropriate.</li>
-        <li>Test an unknown customer, changed email address and mismatched phone identity. Resolve the ownership rule before enabling real customers.</li>
+        <li>Send a test order event and inspect the resulting profile and flow entry.</li>
+        <li>Replay the same event to verify duplicate events do not send twice.</li>
+        <li>Trigger a refund or cancellation to confirm follow-up reminders cancel cleanly.</li>
+        <li>Test email-only and SMS-only opt-ins separately so email consent never triggers a text.</li>
       </ol>
-      <p>This is an implementation rehearsal, not a report of tests we ran. Save the event payload, resulting profile and queued action so the team can reproduce any mismatch. If a connector cannot expose these states, a custom integration adds maintenance work that belongs in the cost comparison.</p>
-      <h2>SMS capability needs its own acceptance check</h2>
-      <p>An advertised SMS step does not answer sender registration, destination coverage, quiet-hour handling, opt-out processing or billing questions. Ask Sequenzy to demonstrate the exact country and sender arrangement you need. Confirm how a suppression update affects a queued step and what happens when a send is deferred beyond an offer deadline.</p>
-      <p>If you retain a separate SMS provider, give one system authority for each message job. Share purchase exits and the relevant suppression state across systems. If you consolidate, perform the same checks inside the combined workflow. Neither arrangement automatically prevents duplicate offers.</p>
-      <h2>Evaluate attribution and cost separately</h2>
-      <p>The official page describes payment attribution to the last email opened or clicked within a chosen window. That can help compare activity under one reporting rule; it does not isolate purchases caused by messaging. For Shopify, confirm which order and refund data actually enters the report before using it to decide spend.</p>
-      <p>Compare current email allowances, SMS add-on charges, integration work and ongoing monitoring against the existing stack. An email subscription price is not a quote for the complete Shopify program. For a causal question, design a suitable comparison group and track contribution after incentives and delivery costs.</p>
-      <h2>Who should investigate further?</h2>
-      <p>Sequenzy merits investigation when agent access and event-driven lifecycle work match the team's operating style and someone owns the Shopify data contract. A merchant seeking a demonstrated Shopify capture-to-checkout workflow should compare that implementation effort with the <a href="/apps/omnisend">Omnisend workflow evaluation</a>. Choose from demonstrated requirements rather than a fixed rank.</p>
-      <p>Use the <a href="/guides/consent">consent guide</a> for permission records, <a href="/guides/email-sms-coordination">coordination guide</a> for cross-channel ownership and <a href="/guides/pricing">pricing guide</a> for the comparison worksheet.</p>
+      <h2>Coordinating with a separate SMS provider</h2>
+      <p>If you sell outside North America or rely heavily on two-way SMS replies, a clean architecture is pairing Sequenzy for volume-priced email campaigns and transactional sending with <a class="link" href="/apps/postscript">Postscript</a> or <a class="link" href="/apps/attentive">Attentive</a> for SMS. Keep one clear owner per message job and sync purchase exits and opt-outs across both tools.</p>
+      <h2>Who should pick Sequenzy?</h2>
+      <p>Sequenzy is a strong pick when your store wants predictable send-based email pricing with unlimited contacts, developer/agent access via API, CLI, and MCP, and marketing + transactional email under one roof. For stores centered on international SMS or no-code Shopify catalog automation, compare <a class="link" href="/apps/omnisend">Omnisend</a> and <a class="link" href="/apps/klaviyo">Klaviyo</a>.</p>
+      <p>Continue with the <a class="link" href="/guides/consent">consent guide</a>, <a class="link" href="/guides/email-sms-coordination">email-SMS coordination guide</a>, and <a class="link" href="/guides/pricing">pricing guide</a>.</p>
     </div>
   </section>
 </BaseLayout>

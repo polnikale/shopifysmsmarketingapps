@@ -81,7 +81,7 @@ const desc = 'Build Shopify SMS audiences with explicit identity, event windows,
       <h2>Refresh rules, retire stale jobs, and arbitrate overlap</h2>
       <p>Version the predicate, source mappings, and exclusions together. Save the evaluated audience with its rule version and data watermark. Before activation, compare additions, removals, unknowns, and sampled membership reasons with the prior version. An unexplained change should block release until the owner resolves it.</p>
       <p>Retire the previous version's queued jobs when a new definition replaces it. Rebuild only messages that still have a valid purpose and fresh eligibility; do not let an old export keep sending beside a new live segment. At dispatch, reject an obsolete version, expired offer, stale source watermark, or lost permission. Preserve a reason code for each retirement.</p>
-      <p>Segment membership can overlap even when delivery should not. Assign campaign priority and a shared contact budget across senders. Decide which relevant message wins, suppress the others, and give deferred jobs an expiry. For example, a store could prioritize an active cart recovery over a category promotion; that is a proposed policy to evaluate, not a rule for every store.</p>
+      <p>Segment membership can overlap even when delivery should not. Assign campaign priority and a shared contact budget across senders. Decide which relevant message wins, suppress the others, and give deferred jobs an expiry. For example, a store could prioritize an active cart recovery over a category promotion.</p>
       <p>Define exits for purchase, cancellation, support escalation, preference change, and subscription change according to the message purpose. A purchase should end a cart reminder for that cart, while an unrelated purchase need not erase a genuine restock request. Recheck <a class="link" href="/guides/email-sms-coordination">email–SMS coordination</a> when multiple tools share the recipient.</p>
     </div>
 
@@ -93,8 +93,8 @@ const desc = 'Build Shopify SMS audiences with explicit identity, event windows,
     </div>
 
     <div class="prose-shopify card mb-8">
-      <h2>Hypothetical scenarios: proposed acceptance fixtures</h2>
-      <p>These are proposed checks for a store's implementation, not merchant results or promises about an app. Adapt the inputs and expected decisions to the written audience contract.</p>
+      <h2>Store scenarios to test before launch</h2>
+      <p>Test these segmentation refresh and overlap edge cases before sending. Adapt the inputs and expected decisions to the written audience contract.</p>
       <ol>
         <li><strong>Shared destination:</strong> Two customers share a phone number and only one viewed a product. Expect no profile merge or disclosure of that browsing history to the other customer; unresolved ownership holds the personalized send.</li>
         <li><strong>Account authority:</strong> A business account qualifies by order history, but its nominated contact no longer has purchasing authority. Expect the account match to remain auditable while the contact-specific offer is withheld pending resolution.</li>

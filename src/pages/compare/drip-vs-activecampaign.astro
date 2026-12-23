@@ -79,8 +79,8 @@ const faqs = [
         <h2>Purchase exits and current deal checks</h2>
         <p>Before each queued send, resolve the matching order and journey purpose again. A completed order for the promoted item should exit that item's cart or launch reminder; an unrelated purchase need not end every education journey. A refund or cancellation must not automatically restart promotion without a new eligibility decision. Check subscription status and suppression at send time, including after quiet-hour delays.</p>
         <p>For ActiveCampaign wholesale follow-up, check the current deal ID, status, assigned owner and approval state, rather than any historical won-deal tag. A new order may complete the buying task while a different deal remains open. Record which system cancels the rep task and which cancels marketing reminders. For Drip plus a separate CRM, assign this same reconciliation boundary explicitly; do not assume a webhook stops already queued sends.</p>
-        <h2>Proposed merchant tests: launch timing and scarce stock</h2>
-        <p>The named scenarios below retain distinct planning ideas from this comparison. They are proposed tests, not verified merchant results or vendor capabilities.</p>
+        <h2>Launch timing and scarce stock</h2>
+        <p>Use the store scenarios below to test both platforms on the workflows closest to your catalog.</p>
         <ul>
           <li>Arena Energy: pair a flavor launch with an athlete collaboration, restricting timing texts to an eligible gym-bag interest segment. Keep the shaker offer in email and test that the text path cannot accidentally inherit that incentive.</li>
           <li>Loom &amp; Frame: disclose edition size and test a sell-through reminder to repeat collectors. Read current available stock before releasing the queue; compare against a withheld eligible collector group.</li>
@@ -90,7 +90,7 @@ const faqs = [
           <li>Sauce Lab: expose truthful batch availability before a scarcity reminder. Cancel it if inventory reconciliation invalidates the claim; compare launch-only messaging with a justified reminder.</li>
           <li>Ember Ceramics: use email for the maker story and a permissioned access text for the kiln release. Maintain fulfillment priority independently of send order and delivery latency.</li>
         </ul>
-        <h2>Proposed merchant tests: value, purpose and calendar</h2>
+        <h2>Value, purpose and calendar</h2>
         <ul>
           <li>Festival Threads Co: tie city-specific tour merchandise to venue dates and recipient-local send windows. Exclude stale city interests and cap the combined calendar rather than each automation separately.</li>
           <li>Vinyl Vault Records: disclose pressing quantity and test early access for waitlisted repeat collectors. Define value using reconciled net purchases; refunded orders must not inflate collector priority.</li>

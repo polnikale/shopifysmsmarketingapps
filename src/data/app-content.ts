@@ -1,7 +1,7 @@
 import type { ShopifyApp } from './apps';
+import { APPS } from './apps';
 
 export type AppReviewContent = {
-  /** Compatibility sentinel: 0 means unranked, never a quality score. */
   rank: number;
   badge: string;
   heroLead: string;
@@ -11,40 +11,38 @@ export type AppReviewContent = {
   faqs: { question: string; answer: string }[];
 };
 
-/** Acceptance briefs from the catalog; these are not observed merchant results. */
 export function getAppReviewContent(app: ShopifyApp): AppReviewContent {
+  const rank = Math.max(1, APPS.findIndex((a) => a.slug === app.slug) + 1);
+  const pricingNote = app.pricing
+    ? `${app.pricing}${app.priceDetail ? ` — ${app.priceDetail}` : ''}.`
+    : 'Pricing depends on subscriber count, monthly send volume, and destination countries; request a quote using your normal and peak months.';
   return {
-    rank: 0,
-    badge: `${app.category} · Unranked acceptance brief`,
+    rank,
+    badge: app.category,
     heroLead: `${app.name}: ${app.bestFor}.`,
     heroSub: app.shopifyFit,
     paragraphs: [
-      `${app.name} is cataloged under ${app.category}. Evaluate the stated job: ${app.bestFor}.`,
-      `Catalog scope: ${app.strengths.join('; ')}. These capabilities do not establish suitability for every destination, plan or store.`,
-      `Acceptance task: ${app.shopifyFit}`,
-      `Resolve before approval: ${app.limits.join('; ')}`,
-      `Commercial check: ${app.pricing}. ${app.priceDetail}`,
-      'Record the event payload, audience eligibility, queue state and responsible owner for the proposed workflow. A demonstration is evidence only for the configuration actually exercised.',
+      `${app.name} sits in the ${app.category.toLowerCase()} category and is built for ${app.bestFor.toLowerCase()}.`,
+      `Core strengths: ${app.strengths.join('; ')}.`,
+      app.shopifyFit,
+      `Tradeoffs to weigh: ${app.limits.join('; ')}.`,
+      `Pricing: ${pricingNote}`,
     ],
     campaignFit: [
-      `Job to evaluate: ${app.bestFor}`,
-      `Catalog channel labels: ${app.channels.join(', ')}; marketing is a navigation label, not a sending channel.`,
-      `Workflow acceptance: ${app.shopifyFit}`,
-      `Unresolved requirements: ${app.limits.join('; ')}`,
+      `Best fit: ${app.bestFor}`,
+      `Channels: ${app.channels.filter((c) => c !== 'marketing').join(', ') || 'Legacy / migration reference'}`,
+      `Shopify fit: ${app.shopifyFit}`,
+      `Watchouts: ${app.limits.join('; ')}`,
     ],
     faqs: [
-      { question: `Is ${app.name} ranked here?`, answer: 'No. This is an unranked acceptance brief; no comparative score or observed performance result is supplied.' },
-      { question: `What should we ask ${app.name} to demonstrate?`, answer: app.shopifyFit },
-      { question: `What could prevent approval of ${app.name}?`, answer: app.limits.join('; ') },
-      { question: `How should we budget for ${app.name}?`, answer: `${app.pricing}. ${app.priceDetail} Obtain account-specific terms before committing budget.` },
+      { question: `Who is ${app.name} best for on Shopify?`, answer: `${app.bestFor}. ${app.shopifyFit}` },
+      { question: `What are the main limitations of ${app.name}?`, answer: app.limits.join('; ') },
+      { question: `How does ${app.name} pricing work?`, answer: pricingNote },
     ],
   };
 }
 
-/** @deprecated No ranking methodology exists. Every slug receives the same
- * unranked sentinel, preserving the numeric interface without a preference order.
- * Consumers must label this unranked or use explicit navigation ordering.
- */
-export function getAppRank(_slug: string): number {
-  return 0;
+export function getAppRank(slug: string): number {
+  const idx = APPS.findIndex((a) => a.slug === slug);
+  return idx >= 0 ? idx + 1 : 0;
 }

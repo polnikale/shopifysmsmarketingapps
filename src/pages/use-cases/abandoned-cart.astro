@@ -42,7 +42,7 @@ const desc = 'Plan Shopify cart recovery around channel eligibility, current che
         <li><strong>Cart validity:</strong> recheck the exact variant, stock, current price, shipping eligibility and recovery link. A product-level stock flag cannot establish that the selected size is available.</li>
         <li><strong>Age:</strong> expire attempts against a documented freshness policy suited to the catalog. Do not manufacture urgency or promise a reservation that the checkout does not provide.</li>
       </ul>
-      <p>These are proposed operating rules, not a promise that an app performs them automatically. Confirm which events and send-time checks your integration exposes. If purchase events are delayed or checkout status cannot be read, hold affected sends until the state can be reconciled.</p>
+      <p> Confirm which events and send-time checks your integration exposes. If purchase events are delayed or checkout status cannot be read, hold affected sends until the state can be reconciled.</p>
       <h2>One owner for competing workflows</h2>
       <p>Inventory Shopify recovery messages, app flows, browse abandonment, welcome offers and manual support outreach before enabling a replacement. Assign recovery ownership and a shared contact-pressure policy. Give purchase, payment and support state priority over promotional reminders. Choose delays and frequency limits from observed buying cycles and destination restrictions; there is no universal schedule that makes every cart eligible.</p>
       <p>Maintain a recovery ledger keyed by checkout, customer, workflow version and message step. Deduplicate repeated source events and retries against the same dispatch key. Retain event time and receipt time so a late cart event cannot reopen an attempt already closed by a newer purchase. Define a precedence rule for conflicting states, and recheck it immediately before handing a message to the sender. Reconcile uncertain dispatches with provider records before retrying them.</p>
@@ -55,8 +55,8 @@ const desc = 'Plan Shopify cart recovery around channel eligibility, current che
       <p>Its <a class="link" href="https://help.klaviyo.com/hc/en-us/articles/115005253188">out-of-stock flow guidance</a> also describes configuring dynamic content to skip unavailable items. Check the exact variant behavior in your store. Neither an order filter nor a template condition substitutes for your payment, support, identity and queue controls. Compare <a class="link" href="/apps">other apps</a> against the same requirements if you prefer a separate SMS sender or a simpler recovery setup; confirm current channel, market and integration support before choosing.</p>
     </div>
     <div class="prose-shopify card mt-8">
-      <h2>Hypothetical scenarios: proposed acceptance fixtures</h2>
-      <p>The following are proposed fixtures for a store's recovery setup, not merchant results or claims about a supplier.</p>
+      <h2>Store scenarios to test before launch</h2>
+      <p>Test these edge cases in your recovery setup before enabling live sends.</p>
       <div class="overflow-x-auto">
         <table class="data-table">
           <thead><tr><th>Scenario</th><th>Expected operating decision</th></tr></thead>

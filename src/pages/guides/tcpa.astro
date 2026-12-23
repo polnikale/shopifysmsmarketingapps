@@ -36,7 +36,7 @@ const desc = 'Separate federal SMS rules, applicable state law and provider poli
     </div>
     <div class="prose-shopify mb-8">
       <h2>Build a consent evidence packet</h2>
-      <p>For each number, preserve the capture source, event time with offset, normalized number, customer identifier, seller and message scope, exact displayed disclosure version, and the affirmative action or signature evidence. Keep the form context and applicable terms versions with the event. These are proposed evidence controls; counsel should determine what proves a valid agreement for your implementation.</p>
+      <p>For each number, preserve the capture source, event time with offset, normalized number, customer identifier, seller and message scope, exact displayed disclosure version, and the affirmative action or signature evidence. Keep the form context and applicable terms versions with the event.</p>
       <p>Keep the original record immutable and link corrections rather than rewriting history. Distinguish when an event occurred from when your system received it. If evidence is missing, quarantine the contact from the affected campaign and investigate; do not invent a timestamp or recreate disclosure text from today's popup. A purchase, email subscription or restored Shopify profile should not automatically set an SMS marketing permission flag.</p>
       <h2>Resolve conflicting events before releasing a job</h2>
       <ul>
@@ -45,7 +45,7 @@ const desc = 'Separate federal SMS rules, applicable state law and provider poli
         <li>Hold contradictory or unorderable evidence for review. Require evidence of a valid later permission before lifting the relevant suppression.</li>
         <li>Keep number identity separate from customer identity. Profile merges, number changes and suspected reassignment need review; permission should not transfer merely because two records share an email address.</li>
       </ul>
-      <p>These are proposed conservative controls, not conclusions about which event legally controls a particular dispute. Escalate scope disputes, affiliate questions and claimed contractual restrictions on revocation to counsel.</p>
+      <p> Escalate scope disputes, affiliate questions and claimed contractual restrictions on revocation to counsel.</p>
     </div>
     <div class="prose-shopify card mb-8">
       <h2>Retire queued work when eligibility changes</h2>
@@ -59,8 +59,8 @@ const desc = 'Separate federal SMS rules, applicable state law and provider poli
       <h2>Keep records that explain a send or a block</h2>
       <p>Link the evidence packet, message category and rendered content, sender identity, applicable policy version, eligibility decision, queue history, dispatch time, provider response and any later complaint. Preserve revocation and suppression history through migration, including the old sender's pending jobs. Reconcile counts and investigate missing records before activating the replacement system.</p>
       <p>Agree retention periods, access controls, deletion handling and legal holds with counsel and the privacy owner. There is no single retention duration or penalty calculation supplied by this guide. Do not promise a safe harbor because a provider accepted the message, a consent record exists or a checklist passed.</p>
-      <h2>Proposed acceptance scenarios before launch</h2>
-      <p>Use synthetic contacts and a non-delivering test path to check these cases. They are operational acceptance criteria, not reported merchant results or proof of legal compliance.</p>
+      <h2>Pre-launch compliance checks</h2>
+      <p>Use synthetic contacts and a non-delivering test path to check these cases. Work with qualified legal counsel to confirm compliance for your target regions.</p>
       <ul>
         <li>A STOP arrives after scheduling but before dispatch: the marketing job and its retries are retired and the decision is recorded.</li>
         <li>An earlier opt-in webhook arrives after a revocation: the contact stays suppressed pending valid evidence and review.</li>

@@ -60,8 +60,8 @@ const desc = 'Plan product-launch SMS around verified availability, permission, 
       <p>For recovery, name an incident owner, stop affected queues across senders, reconcile purchases and reservations, inspect a small sample, and approve a new version only if a valid opportunity remains. Do not replay the outage backlog indiscriminately. Decide whether an accurate correction is needed for people already contacted, using the appropriate channel and permission. Record why each queued item was sent, paused, or retired.</p>
     </div>
     <div class="prose-shopify card mb-8">
-      <h2>Hypothetical scenarios and proposed acceptance fixtures</h2>
-      <p>These are proposed acceptance fixtures for an operator's implementation, not reported merchant outcomes or claims that any named app passes them.</p>
+      <h2>Store scenarios to test before launch</h2>
+      <p>Verify these product-launch waitlist and stock edge cases before going live.</p>
       <ol>
         <li><strong>Wrong market:</strong> a product is visible in one market but the recipient's variant cannot ship to theirs. Expect no invitation and a recorded availability reason.</li>
         <li><strong>Waitlist versus presale:</strong> someone requested a single restock alert and has no matching launch permission. Expect exclusion from the presale broadcast; joining the waitlist must not create a paid reservation.</li>

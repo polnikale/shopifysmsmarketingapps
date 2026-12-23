@@ -25,17 +25,17 @@ const faqs = [
   <ArticleSchema title={title} description={desc} siteName={site.name} domain={site.domain} path={path} />
   <section class="container py-16">
     <a class="link" href="/alternatives">← All alternatives</a>
-    <p class="badge mt-6">Replacement planning · checked November 25, 2026</p>
+    <p class="badge mt-6">Migration guide</p>
     <h1 class="hero-title mt-5">{title}</h1>
     <p class="mt-7 text-xl leading-9">{desc}</p>
   </section>
   <article class="container prose-shopify pb-16">
     <h2>Identify the workflow benefit you would give up</h2>
-    <p>The <a class="link" href="https://www.sequenzy.com/">current Sequenzy product page</a>, checked November 25, 2026, advertises AI drafting, MCP access, event-driven email, transactional API/SMTP and a paid SMS/MMS add-on. Its app and billing examples do not establish a complete Shopify connector or your destination's sender coverage.</p>
+    <p>The <a class="link" href="https://www.sequenzy.com/">current Sequenzy product page</a>, advertises AI drafting, MCP access, event-driven email, transactional API/SMTP and a paid SMS/MMS add-on. Its app and billing examples do not establish a complete Shopify connector or your destination's sender coverage.</p>
     <p>An agent-oriented team may benefit from preparing lifecycle work in its existing interface and using one account for marketing and service email. Keep working flows when those benefits matter. Investigate replacement when a demonstrated Shopify data or operating requirement remains unmet, rather than assuming the product is email-only or that a larger feature count will solve it. The <a class="link" href="/apps/sequenzy">Sequenzy app review</a> evaluates initial fit; this replacement plan addresses the dependencies already built around it.</p>
     <h2>Inventory every producer and consumer of customer events</h2>
     <p>List store webhooks, custom scripts, billing integrations, forms and agents that write customer data or start messages. Record credentials by owner and purpose without copying secrets into the handover. Document order/customer IDs, event IDs, timestamps, product variants, subscription state and the meaning of custom fields used in segments.</p>
-    <p>Proposed acceptance case: a purchase arrives twice, a refund arrives late and the buyer changes email. Ask the replacement operator to trace each input to the intended person and remaining actions without creating another lifecycle entry. Preserve whether revenue represents gross order value, paid value or refunded value. Historical billing attribution and Shopify orders are not interchangeable measurements.</p>
+    <p>What to test: a purchase arrives twice, a refund arrives late and the buyer changes email. Ask the replacement operator to trace each input to the intended person and remaining actions without creating another lifecycle entry. Preserve whether revenue represents gross order value, paid value or refunded value. Historical billing attribution and Shopify orders are not interchangeable measurements.</p>
     <h2>Replace saved agent work with inspectable configuration</h2>
     <p>Inventory drafts, templates, approved campaigns, active flows and any scripts that depend on MCP or API operations. A chat transcript is useful context but does not specify the actual saved audience, delay, branch, sender and activation state. Export those states where available and assign an owner to reconstruct what cannot be exported.</p>
     <p>Give the incoming operator a product-care email task and a no-discount collector invitation. Require them to show the draft, segment, links and activation boundary in the destination. Revoke or redirect old automation access only after its replacement responsibilities are accounted for. Compare <a class="link" href="/apps/klaviyo">Klaviyo</a> or <a class="link" href="/apps/omnisend">Omnisend</a> on the actual Shopify workflow; ask about agent access only if staff need it. No candidate is assumed to reproduce every saved agent action.</p>
@@ -52,7 +52,7 @@ const faqs = [
     <p>Retain tailored drops, VIP access without codes, replenishment and gift education where useful. Reassess offer timing and frequency from audience expectations, inventory and overlapping journeys using <a class="link" href="/guides/offer-discipline">offer discipline</a>, <a class="link" href="/guides/campaign-restraint">campaign restraint</a> and <a class="link" href="/guides/segment-by-value">value segments</a>. None of these exercises carries a promised conversion outcome.</p>
     <h2>Hand over integration ownership before ending access</h2>
     <p>Have an incoming maintainer reproduce the event trace, repair a failed input and show which queue can be paused. Assign monitoring of failures, template changes and replies. If an agency or contractor maintains the bridge, confirm repository access, editable assets and support obligations before their service ends. A replacement that needs undocumented custom work may be less useful than retaining the current setup.</p>
-    <p>Keep a dated delta ledger during coexistence. Rollback must retain new permissions and completed actions while avoiding duplicate receipts and repeated offers. Release accepted jobs individually, then confirm cancellation and retention arrangements for the old account. This page proposes acceptance work; it does not report live account tests, automatic export completeness or a universal cutover order.</p>
+    <p>Keep a dated delta ledger during coexistence. Rollback must retain new permissions and completed actions while avoiding duplicate receipts and repeated offers. Release accepted jobs individually, then confirm cancellation and retention arrangements for the old account.</p>
   </article>
   <FaqSection faqs={faqs} />
 </BaseLayout>

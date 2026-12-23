@@ -13,7 +13,7 @@ const desc = 'This historical messaging route is a migration record. Preserve pe
   <ArticleSchema title={title} description={desc} siteName={site.name} domain={site.domain} path={path} />
   <section class="container py-16">
     <a class="link" href="/apps">← App procurement directory</a>
-    <p class="badge mt-6">Operating review · checked November 25, 2026</p>
+    <p class="badge mt-6">Operating review</p>
     <h1 class="hero-title mt-5">{title}</h1>
     <p class="mt-6 text-xl leading-9">{desc}</p>
 <SequenzyMessagingFit route="apps/yotpo-email-sms" />
@@ -38,7 +38,7 @@ const desc = 'This historical messaging route is a migration record. Preserve pe
     <h2>Keep Reviews and Loyalty attached to their jobs</h2>
     <p>List the storefront widgets, review requests, loyalty balances, referral links and rewards used by your store. Assign each to the product or integration that currently owns it. A messaging replacement should not accidentally remove a review widget or interrupt reward redemption merely because the old sender is being disconnected.</p>
     <p>For every message containing loyalty data, map the customer identifier, balance field, reward link and update timing. For review requests, decide which system sends the request and which system records the resulting review. This avoids two request messages for the same order when a replacement ESP and a retained Yotpo product both have a trigger enabled.</p>
-    <h2>Proposed integration rehearsal</h2>
+    <h2>Checking the integration</h2>
     <ol>
       <li>Create a test customer with known email and SMS permissions and a recorded loyalty state.</li>
       <li>Place a test order and inspect the identifiers passed into the replacement sender.</li>
@@ -47,7 +47,7 @@ const desc = 'This historical messaging route is a migration record. Preserve pe
       <li>Opt out of SMS and verify suppression while checking the separately recorded email preference.</li>
       <li>Confirm only the assigned system sends the review request and record the final queue state.</li>
     </ol>
-    <p>This is an acceptance proposal, not a reported integration test. Where a connector does not provide a field or timely event, document the gap and change the journey rather than filling the template with assumed data.</p>
+    <p>Where a connector does not provide a field or timely event, document the gap and change the journey rather than filling the template with assumed data.</p>
     <h2>Cutover or repair an incomplete migration</h2>
     <p>If you already moved, audit the destination rather than restarting the entire project. Compare permission and suppression totals by status, investigate unmatched identities, and inspect a sample of capture records. Check live forms, checkout settings and old links so newly captured permissions reach the system that now sends.</p>
     <p>If the migration is incomplete, separate recovery tasks from new campaign launches. Pause flows with uncertain audience eligibility, obtain the best available source records, and configure a single active sender for each job. Ask the destination provider how queued contacts are handled during import. Do not schedule parallel campaigns merely to compare reported revenue; that can duplicate contact and distort the comparison.</p>
@@ -60,7 +60,7 @@ const desc = 'This historical messaging route is a migration record. Preserve pe
 
     <h2>Catalog acceptance brief</h2>
     <p>{app.shopifyFit}</p>
-    <p>This is a proposed evaluation, not an observed merchant test or a claim that the platform passed it. Save the evidence, unresolved exceptions and responsible owner before approving a change.</p>
+    <p>Save the evidence, unresolved exceptions and responsible owner before approving a change.</p>
     <h2>Continue the decision</h2>
     <p>Return to the <a class="link" href="/apps">procurement directory</a> to compare operating requirements. Use the <a class="link" href="/guides/pricing">pricing worksheet</a> for your actual quote and the <a class="link" href="/guides/email-sms-coordination">channel coordination guide</a> when more than one sender remains active.</p>
   </article>

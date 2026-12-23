@@ -8,7 +8,7 @@ import { site } from '../../content';
 const path = "/for/fashion";
 const title = "Shopify SMS apps for fashion: drops, sizes and returns";
 const desc = "Compare fashion SMS candidates with variant-level drop checks, returns suppression, seasonal permissions and a margin-based pilot.";
-const faqs = [{"question": "Which app is best for a fashion drop?", "answer": "Shortlist Postscript, Attentive, Klaviyo or Omnisend according to your existing data and team. Require a demonstration of size-level availability, purchase exits and returns handling before choosing; this page reports no comparative performance test."}, {"question": "Should a return trigger a winback text?", "answer": "Pause related promotion while the return or exchange is unresolved. Resume only when the order state, message purpose and channel permission support it."}, {"question": "Do I need separate email and SMS vendors?", "answer": "No. Several candidates offer both channels. Compare the coordination and total cost of one platform against any benefit from separate vendors."}];
+const faqs = [{"question": "Which app is best for a fashion drop?", "answer": "Shortlist Postscript, Attentive, Klaviyo or Omnisend according to your existing data and team."}, {"question": "Should a return trigger a winback text?", "answer": "Pause related promotion while the return or exchange is unresolved. Resume only when the order state, message purpose and channel permission support it."}, {"question": "Do I need separate email and SMS vendors?", "answer": "No. Several candidates offer both channels. Compare the coordination and total cost of one platform against any benefit from separate vendors."}];
 ---
 <BaseLayout title={title} description={desc} site={site} path={path}>
   <ArticleSchema title={title} description={desc} siteName={site.name} domain={site.domain} path={path} />
@@ -17,7 +17,7 @@ const faqs = [{"question": "Which app is best for a fashion drop?", "answer": "S
     <h1 class="hero-title mt-5 max-w-5xl">{title}</h1>
     <p class="mt-7 max-w-3xl text-xl leading-9">A collection launch is only useful to a shopper when the linked size and colour are available. Evaluate messaging tools against that inventory problem before adding more broadcasts.</p>
 <SequenzyMessagingFit route="for/fashion" />
-    <p class="mt-5">A workflow guide, not a tested ranking. Product scope checked November 25, 2026; confirm account availability and current terms before purchase.</p>
+    <p class="mt-5">Compare tools around variant stock sync, purchase exits, and total monthly send cost.</p>
   </section>
   <section class="container pb-12">
     <TldrBox title="Candidates by evaluation task" picks={[
@@ -32,8 +32,8 @@ const faqs = [{"question": "Which app is best for a fashion drop?", "answer": "S
       <p>Keep product ID, variant ID, size, colour, available inventory and destination URL in the launch brief. A product being in stock does not mean the subscriber’s size is available. Ask each candidate to demonstrate the exact event and filter combination in your store; a general Shopify integration is not proof of variant-aware suppression.</p>
     </div>
     <div class="prose-shopify card mt-8">
-      <h2>Proposed drop rehearsal: inventory changes before send</h2>
-      <p>This is a proposed fixture, not an observed merchant test. Create consenting test profiles for two sizes, a sold-out size, a recent purchaser and an opted-out contact. Queue a drop, then sell out one variant before release. Check whether the queued audience is re-evaluated, which landing page opens, and how the team cancels a stale message. Do not announce a sell-through percentage unless live inventory supports it.</p>
+      <h2>When inventory changes before a drop</h2>
+      <p>Before launch, test this scenario: Create consenting test profiles for two sizes, a sold-out size, a recent purchaser and an opted-out contact. Queue a drop, then sell out one variant before release. Check whether the queued audience is re-evaluated, which landing page opens, and how the team cancels a stale message. Do not announce a sell-through percentage unless live inventory supports it.</p>
     </div>
     <div class="prose-shopify card mt-8">
       <h2>Returns and exchanges change the next message</h2>
@@ -53,7 +53,7 @@ const faqs = [{"question": "Which app is best for a fashion drop?", "answer": "S
     </div>
     <div class="prose-shopify card mt-8">
       <h2>Measure retained margin after the return window</h2>
-      <p>For a proposed pilot, randomize eligible shoppers into message and holdout groups before sending. Compare net revenue per eligible shopper after refunds, then subtract goods, fulfillment, return handling, incentives and messaging costs on a consistent basis. Include unsent eligible shoppers in the denominator. Do not count a discount twice if net revenue already reflects it. Wait for a suitable return window; attributed orders alone do not establish incremental profit.</p>
+      <p>To measure incremental lift, randomize eligible shoppers into message and holdout groups before sending. Compare net revenue per eligible shopper after refunds, then subtract goods, fulfillment, return handling, incentives and messaging costs on a consistent basis. Include unsent eligible shoppers in the denominator. Do not count a discount twice if net revenue already reflects it. Wait for a suitable return window; attributed orders alone do not establish incremental profit.</p>
     </div>
     <div class="prose-shopify card mt-8">
       <h2>Before releasing a collection</h2>

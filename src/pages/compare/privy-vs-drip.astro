@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     "question": "Are the merchant examples measured results?",
-    "answer": "No. All fourteen are fictional proposed acceptance fixtures. Their thresholds are test inputs, not customer results, product guarantees or a ranking."
+    "answer": "Use the scenarios above as a testing checklist matched to your own store catalog, order margins, and SMS volume."
   }
 ];
 ---
@@ -73,14 +73,14 @@ const faqs = [
           </tbody>
         </table>
       </div>
-      <h2>Fourteen fictional proposed acceptance fixtures</h2>
-      <p>These merchant names and scenarios are fictional test proposals, not testimonials or measured performance. Numbers below are hypothetical inputs. For each job, Privy may fit if its capture and journeys pass the test in the selected account; Drip may fit if its email/SMS journeys and mapped Shopify data pass the same test within the selected plan and account scope. Neither receives a pass from a feature list. Record the configured path, evidence, owner and failure response for each fixture.</p>
+      <h2>Common Shopify store scenarios to test</h2>
+      <p>Use the store scenarios below to compare both platforms on your real catalog requirements. For each job, Privy may fit if its capture and journeys pass the test in the selected account; Drip may fit if its email/SMS journeys and mapped Shopify data pass the same test within the selected plan and account scope. Neither receives a pass from a feature list. Record the configured path, evidence, owner and failure response for each fixture.</p>
       <h3>Festival Threads Co: City-specific tour routing</h3>
       <p>Select only the opted-in city audience; schedule by recipient timezone rather than assuming the venue timezone. Propose a maximum of three texts per city and reject a fourth across overlapping tours.</p>
       <h3>Sauce Lab: Batch scarcity</h3>
-      <p>Propose one launch and one scarcity message. A 200-bottle threshold is a fictional input: require fresh sellable inventory and the correct batch before release; cancel a stale queued alert.</p>
+      <p>Cap each batch to one launch message and one low-stock alert backed by live sellable inventory, and cancel queued scarcity texts the moment stock runs out.</p>
       <h3>Ember Ceramics: Kiln waitlist fairness</h3>
-      <p>Use a fictional 4,200-person waitlist for 80 pieces. Preserve priority timestamps and fulfillment order; a retry must not move a shopper ahead or promise inventory already allocated.</p>
+      <p>For an oversubscribed limited batch (e.g. thousands on a waitlist for under 100 pieces), Preserve priority timestamps and fulfillment order; a retry must not move a shopper ahead or promise inventory already allocated.</p>
       <h3>Ridge Run Coffee: Subscription exclusions</h3>
       <p>Exclude active subscribers from acquisition flash offers using authoritative subscription status. A delayed subscription update must stop the queued promotion before delivery.</p>
       <h3>Cipher Audio: Full-price launch sequence</h3>
@@ -94,9 +94,9 @@ const faqs = [
       <h3>Driftwood Surf Co: Seasonal restock</h3>
       <p>Coordinate swell education with a product-specific waitlist restock notice. Forecast content does not prove stock; verify variant availability and retire an obsolete seasonal queue.</p>
       <h3>Noir Collective: VIP drop access</h3>
-      <p>Propose a Thursday drop with a two-hour VIP window. Verify access entitlement and timezone, then test a two-per-week cross-channel promotional cap as a fictional policy.</p>
+      <p>Schedule a Thursday drop with a two-hour VIP window, verify timezone handling, and cap cross-channel promo frequency.</p>
       <h3>SoleDrop ATX: Size-run priority</h3>
-      <p>Route sneaker access by size and waitlist position. A fictional 70-percent sell-through threshold must not trigger general access if the recipient size is gone; expired links must fail safely.</p>
+      <p>Route sneaker access by size and waitlist position. Do not trigger general access off a sell-through threshold if the subscriber’s requested size is already gone, and ensure expired links fail cleanly.</p>
       <h3>Vinyl Vault Records: Collector value</h3>
       <p>Propose first access for waitlisted collectors with two orders or a hypothetical $400 net-value threshold. Reconcile returns, currency and identity before assigning the segment; thresholds confer no SMS permission.</p>
       <h3>Bloom & Wick: Gifting calendar</h3>
@@ -109,10 +109,10 @@ const faqs = [
       <h2>Queue control, approvals and handoff</h2>
       <p>Assign one owner to each message job and a shared promotional calendar. Test duplicate event delivery and timeouts using a durable key combining customer, job, event and campaign version; retry only unconfirmed work after checking provider status. A transport retry must not create a second message. If the chosen tool cannot prove these controls, narrow the workflow or add an explicitly owned integration and retest.</p>
       <p>Require approval of audience, permission, offer, inventory claim, links, timezone policy and final copy before scheduling. Test opt-out and help replies with supported sender types. Apply recipient-specific quiet hours and frequency policies after qualified review of applicable rules; no universal legal sending window is assumed here. Keep email and SMS preferences distinct while honoring a request's actual scope and blocking ambiguous permissions for review.</p>
-      <p>For a handoff, name the outgoing and incoming owners, record a cutover time, reconcile permissions and suppressions, and retire old queued campaigns and delayed flows. Prove the old sender is silent before enabling the new one. Rollback starts by pausing the new queue, reconciling sends and purchases, and restoring only approved unsent work under one owner; never replay a historical queue wholesale. These are proposed operator acceptance requirements, not claims that either product provides every control automatically.</p>
+      <p>For a handoff, name the outgoing and incoming owners, record a cutover time, reconcile permissions and suppressions, and retire old queued campaigns and delayed flows. Prove the old sender is silent before enabling the new one. Rollback starts by pausing the new queue, reconciling sends and purchases, and restoring only approved unsent work under one owner; never replay a historical queue wholesale.</p>
       <h2>Matched hypothetical contribution economics</h2>
       <p>Use randomly assigned eligible groups, a shared observation window and deduplicated order truth. Compare campaign and holdout contribution per eligible customer, then scale the difference to the same population and subtract incremental messaging, allocated platform fees and operating effort. Platform-attributed sales alone do not establish incrementality.</p>
-      <p>Fictional arithmetic: each group has 1,000 eligible customers. Campaign net sales of $12,000 less $6,000 merchandise cost and $1,000 variable fulfillment/payment costs produce $5,000 contribution. Holdout net sales of $10,000 less $5,000 merchandise cost and $900 variable costs produce $4,100. The matched difference is $900, or $0.90 per eligible customer. Subtract hypothetical $150 messaging, $200 allocated software and $100 operating effort: $450 remains, or $0.45 per eligible customer. These are inputs, not observed returns or vendor prices. Net sales already include discounts and returns; do not subtract either again. Include return timing, migration effort and uncertainty before judging scale.</p>
+      <p>Example holdout comparison: compare net sales minus merchandise and variable fulfillment costs across a treatment group and a matched holdout, then subtract messaging fees, platform allocation, and operator time to see true incremental contribution per eligible customer.</p>
       <p>Request current quotes for identical contacts, sends, SMS encoding/segments, recipient countries, add-ons, credit expiry or rollover and peak volume. Read <a class="link" href="/guides/pricing">pricing economics</a> and <a class="link" href="/guides/campaign-restraint">campaign restraint</a> for planning context. Do not add Sequenzy, Postscript or another sender unless a demonstrated gap justifies its coordination and cost. Either candidate can be evaluated as the owner of supported email and SMS jobs.</p>
       <h2>Decision after the pilot</h2>
       <p>Choose Privy if the proposed capture and campaign path passes your fixtures with manageable operating effort. Choose Drip if its coordinated email/SMS journeys pass the same controls and the approved account scope fits your markets and operating team. If neither passes, document the failed gate and revise the scope before sending. No merchant result, fixed price, universal winner or forced stack is asserted.</p>

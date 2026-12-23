@@ -61,11 +61,11 @@ const desc = 'Plan readable Shopify campaign emails with accessible content, saf
       <p>If a bad version escapes, pause queued campaigns and affected flow steps, identify recipients and versions already sent, and correct controlled destinations where appropriate. Reverting a template does not recall delivered email. Decide whether a correction is useful, authorized and accurate before sending one; avoid duplicate resends to everyone. Resume after the failed fixture passes, with an owner monitoring the next release.</p>
     </div>
     <div class="prose-shopify card">
-      <h2>Proposed acceptance fixtures</h2>
-      <p>These are hypothetical test cases to adapt to a store's messages, not merchant results or claims that every email client behaves alike. Use synthetic recipients, record the sent version and keep the expected result beside the observed result.</p>
+      <h2>Workflow checks before launch</h2>
+      <p>Preview these rendering and link edge cases on internal devices before launching. Use synthetic recipients, record the sent version and keep the expected result beside the observed result.</p>
       <div class="overflow-x-auto">
         <table class="data-table">
-          <thead><tr><th>Fixture</th><th>Proposed acceptance condition</th></tr></thead>
+          <thead><tr><th>Fixture</th><th>Expected behavior</th></tr></thead>
           <tbody>
             <tr><td>Images blocked; linked hero unavailable</td><td>Purpose, terms and main text action remain understandable; the functional image alternative identifies its destination.</td></tr>
             <tr><td>Missing name and empty recommendation feed</td><td>Neutral greeting and approved omitted module appear; no raw tokens, broken image or unrelated customer data.</td></tr>

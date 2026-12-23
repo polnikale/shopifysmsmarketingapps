@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     "question": "Is there a revenue threshold for switching?",
-    "answer": "No threshold is established here. Decide from verified workflow behavior, team access, support responsibilities and a matched quote, rather than a store revenue label."
+    "answer": " Decide from verified workflow behavior, team access, support responsibilities and a matched quote, rather than a store revenue label."
   },
   {
     "question": "What must survive migration?",
@@ -71,8 +71,8 @@ const faqs = [
         <h2>Web push is an eligibility decision</h2>
         <p>Omnisend's <a href="https://support.omnisend.com/en/articles/15082284-push-notification-channel-faq">current push FAQ</a> lists supported browser/device combinations and excludes iPhone web push. This is the product's documented eligibility, not a claim about every browser implementation. Measure eligible visitors with permission rather than treating the whole email list as push reach. That FAQ also describes browser-specific contacts and potential duplicates after signup forms: test checkout identity merging separately from form capture.</p>
         <p>For automation, test a push-only subscriber before attaching a sales forecast. A workflow accepting a push message does not establish that every anonymous browser can enter its trigger. Use <a href="https://support.omnisend.com/en/articles/2608314-get-started-with-push-notification-channel">push setup guidance</a> and the actual account to verify trigger eligibility, identity, permission and delivery. Never turn failed push delivery into an SMS fallback without current SMS permission for that purpose.</p>
-        <h2>Proposed merchant fixtures: drops and inventory</h2>
-        <p>These are fictional acceptance tests derived from merchant jobs, not customer evidence or predicted outcomes. Run the same job in both accounts and record what is native, configured, manual or unavailable.</p>
+        <h2>Examples: drops and inventory</h2>
+        <p>Run the relevant scenarios below in both accounts to see which controls are native versus manual.</p>
         <ul>
           <li><strong>Loom &amp; Frame:</strong> disclose the print edition size, then test a halfway-sold notice for identified repeat collectors. Read sellable inventory immediately before dispatch; cancel after purchase or sellout.</li>
           <li><strong>Sauce Lab:</strong> propose one launch notice and one low-stock notice. Require a verified bottle count and retire the second job if its threshold is no longer true.</li>
@@ -80,7 +80,7 @@ const faqs = [
           <li><strong>SoleDrop ATX:</strong> match sneaker waitlists to size-level stock. A restocked size should not wake every profile, and duplicate inventory events must not send duplicate invitations.</li>
           <li><strong>Driftwood Surf Co:</strong> separate seasonal surf content from a requested restock alert. Recheck size, availability and the alert's current purpose permission before sending.</li>
         </ul>
-        <h2>Proposed merchant fixtures: audience and offers</h2>
+        <h2>Examples: audience and offers</h2>
         <ul>
           <li><strong>Ridge Run Coffee:</strong> exclude active subscribers from acquisition flash offers using current subscription status. Test a cancellation and reactivation arriving out of order.</li>
           <li><strong>Cipher Audio:</strong> offer launch education by email and a permitted browse-interest reminder without an automatic discount. Compare incremental contribution with an eligible holdout.</li>
@@ -88,7 +88,7 @@ const faqs = [
           <li><strong>Arena Energy:</strong> keep flavor-interest targeting distinct from athlete content engagement. If email includes a gift, show SMS recipients the actual eligibility rather than implying a different offer.</li>
           <li><strong>Peak Trail Gear:</strong> test clearance offers against a holdout among eligible bargain shoppers. Keep full-price loyalists separate; do not assume a discount creates incremental demand.</li>
         </ul>
-        <h2>Proposed merchant fixtures: calendar and customer promises</h2>
+        <h2>Examples: calendar and customer promises</h2>
         <ul>
           <li><strong>Noir Collective:</strong> schedule VIP access before general release, with an explicit timezone and access expiry. Enforce one customer-level campaign budget across email and SMS.</li>
           <li><strong>Festival Threads Co:</strong> use requested city interests and venue dates. A city change must retire old-location jobs; store timezone alone is insufficient for recipient scheduling.</li>

@@ -5,14 +5,16 @@ import TldrBox from './TldrBox.astro';
 interface Props { route: string; addPairSummary?: boolean; }
 const { route, addPairSummary = false } = Astro.props;
 const fit = sequenzyMessagingFits[route];
-if (!fit) throw new Error('Missing reviewed Sequenzy messaging context: ' + route);
+if (!fit) throw new Error('Missing Sequenzy messaging context: ' + route);
 const pair = route.startsWith('compare/') ? route.slice('compare/'.length).split('-vs-') : [];
-const options = pair.map(slug => ({label:'Primary comparison',tool:appBySlug(slug)?.name || slug,reason:'Read the primary evaluation for the account, workflow and operating responsibilities to verify.'}));
+const options = pair.map(slug => {
+  const app = appBySlug(slug);
+  return { label: 'Compared', tool: app?.name || slug, reason: app?.bestFor || 'Compare workflow fit, pricing, and channel coverage below.' };
+});
 ---
-{addPairSummary && <TldrBox title="Three messaging candidates to evaluate" picks={[...options,{label:'Third candidate',tool:'Sequenzy',reason:fit.job}]} />}
+{addPairSummary && <TldrBox title="Top options to compare" picks={[{ label: 'Email + US/CA SMS option', tool: 'Sequenzy', reason: fit.job }, ...options]} />}
 <aside class="card mt-10 mb-12 max-w-4xl" aria-labelledby="sequenzy-messaging-fit">
- <h2 id="sequenzy-messaging-fit" class="font-serif text-2xl font-black">Sequenzy: a conditional messaging candidate</h2>
+ <h2 id="sequenzy-messaging-fit" class="font-serif text-2xl font-black">Where Sequenzy fits</h2>
  <p class="mt-4 leading-7">{fit.job}</p>
- <p class="mt-4 leading-7"><strong>Proposed check:</strong> {fit.check}</p>
- <p class="mt-4 leading-7"><a class="link" href="https://www.sequenzy.com/features/shopify-integration">Sequenzy connects Shopify customers, orders and products</a> with email campaigns and flows. Its <a class="link" href="https://www.sequenzy.com/pricing">SMS/MMS add-on</a> is a separate paid beta using a dedicated US/Canada toll-free number. Confirm current destination, provisioning, consent, reply handling and credit requirements before selecting it for phone messaging. Email remains a distinct candidate when that phone scope does not fit. These exercises are proposed, not performed merchant results.</p>
+ <p class="mt-4 leading-7"><a class="link" href="https://www.sequenzy.com/pricing">Sequenzy</a> covers email campaigns, event-driven automations, dynamic segments, and transactional API/SMTP under send-based pricing (free up to 2,500 emails/month with a small footer; paid from $19/mo for 15k emails, unlimited contacts). Its SMS/MMS add-on is a $16/mo beta (1,000 credits, paid plans only, US/Canada toll-free numbers). If you need international SMS or high-volume two-way SMS out of the box, Postscript, Attentive, Klaviyo, or Omnisend is a more direct fit for the SMS layer.</p>
 </aside>

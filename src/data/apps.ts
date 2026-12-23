@@ -16,643 +16,494 @@ export type ShopifyApp = {
   shopifyFit: string;
 };
 
-// Catalog order is preserved for route compatibility; it is not a quality ranking.
 export const APPS: ShopifyApp[] = [
+  {
+    "slug": "sequenzy",
+    "name": "Sequenzy",
+    "category": "Email campaigns, automations & US/CA SMS beta",
+    "bestFor": "Stores wanting volume-priced email campaigns, event-driven automations, and an optional US/Canada SMS add-on",
+    "pricing": "$19/mo",
+    "priceDetail": "Free up to 2,500 emails/mo; $19/mo for 15k emails, unlimited contacts; SMS beta $16/mo (1,000 credits)",
+    "rating": "",
+    "shopifyDepth": "Integration",
+    "automationDepth": "Advanced",
+    "tagline": "Volume-priced lifecycle email, transactional API, and US/Canada SMS beta",
+    "strengths": [
+      "Priced by emails sent with unlimited contacts, sending domains, and team members",
+      "Campaigns, automations, transactional API, SMTP relay, forms, and unlimited push/in-app messages",
+      "API, MCP server, and CLI included on every plan"
+    ],
+    "limits": [
+      "Free plan adds a small Sequenzy footer to emails",
+      "SMS/MMS is a paid beta add-on ($16/mo, 1,000 credits, paid plans only) limited to US/Canada toll-free numbers",
+      "For international SMS or dedicated two-way SMS programs, Postscript, Attentive, Klaviyo, or Omnisend is a stronger fit"
+    ],
+    "features": [
+      "Email campaigns & automations",
+      "Transactional API & SMTP",
+      "Dynamic segments & A/B testing",
+      "API, MCP server & CLI",
+      "US/Canada SMS/MMS beta add-on"
+    ],
+    "channels": ["email", "sms", "push", "marketing"],
+    "shopifyFit": "Best for stores that want send-based email pricing with unlimited contacts plus light US/Canada SMS in one account. Pair with Postscript or Attentive if you run high-volume conversational SMS or sell outside North America."
+  },
   {
     "slug": "postscript",
     "name": "Postscript",
-    "category": "SMS and phased email",
-    "bestFor": "Teams evaluating SMS with a staged email migration",
-    "pricing": "Confirm current plan, usage and service quote",
+    "category": "Shopify SMS marketing",
+    "bestFor": "Shopify brands treating SMS as a core revenue and conversational channel",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Deep",
+    "automationDepth": "Solid",
+    "tagline": "Dedicated Shopify SMS marketing with compliance guardrails and two-way replies",
     "strengths": [
-      "SMS campaigns",
-      "Email onboarding in cohorts"
+      "Purpose-built for Shopify SMS list growth, keywords, and automations",
+      "Two-way conversational replies and sales-assisted text flows",
+      "Built-in TCPA compliance and quiet-hours tooling"
     ],
     "limits": [
-      "Get written email access timing before retiring an existing sender."
+      "Email access has rolled out in cohorts; most stores pair it with a dedicated email app"
     ],
-    "shopifyFit": "Proposed acceptance check: Rehearse a shopper reply followed by a purchase: route the reply to its owner and cancel the queued cart reminder.",
-    "channels": [
-      "email",
-      "sms",
-      "marketing"
-    ],
-    "priceDetail": "Get written email access timing before retiring an existing sender.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Teams evaluating SMS with a staged email migration",
-    "features": [
-      "SMS campaigns",
-      "Email onboarding in cohorts"
-    ]
+    "features": ["SMS campaigns", "Two-way SMS replies", "TCPA & quiet-hours controls"],
+    "channels": ["email", "sms", "marketing"],
+    "shopifyFit": "A top choice for Shopify stores prioritizing SMS list capture, cart recovery texts, and subscriber replies alongside a separate email tool."
   },
   {
     "slug": "attentive",
     "name": "Attentive",
-    "category": "Email and SMS marketing",
-    "bestFor": "Teams evaluating capture and coordinated channel audiences",
-    "pricing": "Confirm current plan, usage and service quote",
+    "category": "Enterprise SMS and email marketing",
+    "bestFor": "High-volume DTC brands running large mobile SMS and email programs",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Deep",
+    "automationDepth": "Advanced",
+    "tagline": "Mobile-first SMS capture and coordinated email/SMS journeys at scale",
     "strengths": [
-      "Email and SMS campaigns",
-      "Signup units",
-      "Audience personalization"
+      "High-converting two-tap mobile signup units",
+      "Coordinated SMS and email journeys with transactional messaging support",
+      "Dedicated onboarding and strategic account support"
     ],
     "limits": [
-      "Request an account-specific channel and services quote."
+      "Contract-based pricing and minimums are heavy for smaller Shopify stores"
     ],
-    "shopifyFit": "Proposed acceptance check: Submit a signup on mobile, decline SMS while accepting email, then inspect audience eligibility and a purchase-triggered exit in the proposed journey.",
-    "channels": [
-      "email",
-      "sms",
-      "marketing"
-    ],
-    "priceDetail": "Request an account-specific channel and services quote.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Teams evaluating capture and coordinated channel audiences",
-    "features": [
-      "Email and SMS campaigns",
-      "Signup units",
-      "Audience personalization"
-    ]
-  },
-  {
-    "slug": "sequenzy",
-    "name": "Sequenzy",
-    "category": "Event-driven lifecycle messaging",
-    "bestFor": "Teams evaluating agent-assisted and API-driven workflows",
-    "pricing": "Confirm current plan, usage and service quote",
-    "strengths": [
-      "MCP agent access",
-      "Marketing and transactional email",
-      "Advertised SMS and push flow steps"
-    ],
-    "limits": [
-      "Prove the Shopify event bridge, SMS destination coverage and sender setup."
-    ],
-    "shopifyFit": "Proposed acceptance check: Replay an order webhook through the maintained integration; inspect identity mapping, deduplication and conversion exits before allowing an agent to schedule a campaign.",
-    "channels": [
-      "email",
-      "sms",
-      "push",
-      "marketing"
-    ],
-    "priceDetail": "Prove the Shopify event bridge, SMS destination coverage and sender setup.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Teams evaluating agent-assisted and API-driven workflows",
-    "features": [
-      "MCP agent access",
-      "Marketing and transactional email",
-      "Advertised SMS and push flow steps"
-    ]
+    "features": ["Email and SMS campaigns", "Mobile signup units", "Audience personalization"],
+    "channels": ["email", "sms", "marketing"],
+    "shopifyFit": "Suited to established Shopify brands with heavy mobile traffic and the budget for a managed, high-volume SMS program."
   },
   {
     "slug": "klaviyo",
     "name": "Klaviyo",
     "category": "Email and SMS automation",
-    "bestFor": "Teams evaluating Shopify event and profile targeting",
-    "pricing": "Confirm current plan, usage and service quote",
+    "bestFor": "Shopify stores wanting unified customer profiles, deep event filtering, and email + SMS",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Deep",
+    "automationDepth": "Advanced",
+    "tagline": "Unified Shopify customer data powering granular email and SMS flows",
     "strengths": [
-      "Shopify event sync",
-      "Customer profiles",
-      "Email and SMS campaigns"
+      "Deep real-time Shopify event and catalog sync",
+      "Unified email and SMS customer profiles with separate consent tracking",
+      "Flexible flow branching, A/B splits, and dynamic product blocks"
     ],
     "limits": [
-      "Reconcile billable profiles and messaging allowances in the quote."
+      "Active-profile pricing scales quickly as subscriber lists grow",
+      "SMS availability varies by country and number registration rules"
     ],
-    "shopifyFit": "Proposed acceptance check: Compare an order, refund and variant change in Shopify against the profile and flow filters; document event lag and which events stop a queued offer.",
-    "channels": [
-      "email",
-      "sms",
-      "marketing"
-    ],
-    "priceDetail": "Reconcile billable profiles and messaging allowances in the quote.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Teams evaluating Shopify event and profile targeting",
-    "features": [
-      "Shopify event sync",
-      "Customer profiles",
-      "Email and SMS campaigns"
-    ]
+    "features": ["Shopify event sync", "Unified customer profiles", "Email and SMS flows"],
+    "channels": ["email", "sms", "marketing"],
+    "shopifyFit": "Strong all-in-one option when you want email and SMS triggered from the same Shopify event history without maintaining two platforms."
   },
   {
     "slug": "omnisend",
     "name": "Omnisend",
-    "category": "Email and SMS campaigns",
-    "bestFor": "Teams evaluating capture-to-checkout messaging",
-    "pricing": "Confirm current plan, usage and service quote",
+    "category": "Email, SMS and web push",
+    "bestFor": "SMB Shopify stores coordinating email, SMS, and push from one builder",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Deep",
+    "automationDepth": "Solid",
+    "tagline": "Prebuilt multichannel ecommerce flows across email, SMS, and web push",
     "strengths": [
-      "Email and SMS campaigns",
-      "Signup forms",
-      "Ecommerce automations"
+      "Email, SMS, and browser push inside the same workflow builder",
+      "Prebuilt Shopify cart recovery, welcome, and post-purchase templates",
+      "Built-in signup forms and wheel popups"
     ],
     "limits": [
-      "Model destination-dependent SMS charges alongside the email plan."
+      "International SMS charges vary by destination country",
+      "Less custom data modeling flexibility than Klaviyo"
     ],
-    "shopifyFit": "Proposed acceptance check: Rehearse a cart with an expired discount and a purchase during a delay; require accurate product content and cancellation of the recovery send.",
-    "channels": [
-      "email",
-      "sms",
-      "marketing"
-    ],
-    "priceDetail": "Model destination-dependent SMS charges alongside the email plan.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Teams evaluating capture-to-checkout messaging",
-    "features": [
-      "Email and SMS campaigns",
-      "Signup forms",
-      "Ecommerce automations"
-    ]
+    "features": ["Email and SMS campaigns", "Signup forms", "Ecommerce automations"],
+    "channels": ["email", "sms", "marketing"],
+    "shopifyFit": "Practical fit for small and mid-sized Shopify stores that want email, SMS, and web push working out of the box without enterprise setup overhead."
   },
   {
     "slug": "shopify-email",
     "name": "Shopify Email",
-    "category": "Shopify Messaging (formerly Email)",
-    "bestFor": "Teams evaluating marketing inside Shopify",
-    "pricing": "Confirm current plan, usage and service quote",
+    "category": "Shopify Messaging (formerly Shopify Email)",
+    "bestFor": "Smaller stores running straightforward campaigns inside Shopify Admin",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Native",
+    "automationDepth": "Basic",
+    "tagline": "Native Shopify Admin campaigns with direct catalog access",
     "strengths": [
-      "Email campaigns",
-      "Advertised SMS and WhatsApp",
-      "Shopify admin workflow"
+      "Zero sync lag—built directly inside Shopify Admin",
+      "Pulls live product images, prices, and links automatically",
+      "Covers basic welcome and abandoned checkout automations"
     ],
     "limits": [
-      "Verify channel eligibility for the store and destination before planning a rollout."
+      "Limited branching, segmentation, and SMS tooling compared to dedicated platforms"
     ],
-    "shopifyFit": "Proposed acceptance check: Build a product announcement from the current catalog in Shopify, check subscriber eligibility per channel and preview a sold-out variant before scheduling.",
-    "channels": [
-      "email",
-      "sms",
-      "whatsapp",
-      "marketing"
-    ],
-    "priceDetail": "Verify channel eligibility for the store and destination before planning a rollout.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Teams evaluating marketing inside Shopify",
-    "features": [
-      "Email campaigns",
-      "Advertised SMS and WhatsApp",
-      "Shopify admin workflow"
-    ]
+    "features": ["Admin email campaigns", "Live Shopify catalog blocks", "Basic automations"],
+    "channels": ["email", "sms", "whatsapp", "marketing"],
+    "shopifyFit": "Best as a low-friction baseline for new stores before committing to a dedicated SMS and lifecycle platform."
   },
   {
     "slug": "yotpo-email-sms",
     "name": "Yotpo Email & SMS",
-    "category": "Retired Email and SMS product",
-    "bestFor": "Existing accounts auditing a historical Yotpo migration",
-    "pricing": "Not offered as a new sender",
+    "category": "Discontinued Email and SMS product",
+    "bestFor": "Legacy Yotpo messaging accounts completing migration",
+    "pricing": "Discontinued",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "",
+    "automationDepth": "",
+    "tagline": "Discontinued Yotpo Email & SMS product; retained for migration context",
     "strengths": [
-      "Official migration guidance",
-      "Historical Email and SMS identity"
+      "Yotpo published migration partner guides for departing merchants"
     ],
     "limits": [
-      "Yotpo scheduled full Email/SMS deprecation for December 31, 2025; do not shortlist it as a new sender."
+      "Yotpo deprecated Email & SMS at the end of 2025; not available for new deployments",
+      "Reviews and Loyalty remain separate Yotpo products"
     ],
-    "shopifyFit": "Proposed acceptance check: Audit exported consent history, suppressions, templates and sender ownership against the replacement account; reviews and loyalty are separate product decisions.",
-    "channels": [
-      "marketing"
-    ],
-    "priceDetail": "Yotpo scheduled full Email/SMS deprecation for December 31, 2025; do not shortlist it as a new sender.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Existing accounts auditing a historical Yotpo migration",
-    "features": [
-      "Official migration guidance",
-      "Historical Email and SMS identity"
-    ]
+    "features": ["Legacy migration reference"],
+    "channels": ["marketing"],
+    "shopifyFit": "Not an option for new SMS programs. Legacy users should preserve opt-out exports and move sending to an active platform while deciding separately on Yotpo Reviews or Loyalty."
   },
   {
     "slug": "privy",
     "name": "Privy",
-    "category": "Capture, email and SMS",
-    "bestFor": "Teams joining onsite capture to channel-specific flows",
-    "pricing": "Confirm current plan, usage and service quote",
+    "category": "Onsite capture, email and SMS",
+    "bestFor": "Small Shopify stores pairing popups with straightforward email and SMS",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Deep",
+    "automationDepth": "Basic",
+    "tagline": "Onsite popups paired with basic ecommerce email and SMS",
     "strengths": [
-      "Popups",
-      "Email and SMS flows",
-      "Conditional splits"
+      "Easy-to-launch popups, flyouts, and free-shipping bars",
+      "Combines list capture with simple welcome and cart flows",
+      "Acquired Sendlane to expand messaging capabilities"
     ],
     "limits": [
-      "The legacy Shopify listing says unavailable; establish the current installation path with Privy."
+      "Simpler segmentation and SMS automation than dedicated SMS apps",
+      "Legacy Shopify App Store listing availability has changed; confirm onboarding directly with Privy"
     ],
-    "shopifyFit": "Proposed acceptance check: Collect email and SMS choices separately in a popup, then inspect flow entry and branch behavior. Obtain the current onboarding path rather than relying on the legacy app URL.",
-    "channels": [
-      "email",
-      "sms",
-      "marketing"
+    "features": ["Popups", "Email and SMS flows", "Coupon delivery"],
+    "channels": ["email", "sms", "marketing"],
+    "shopifyFit": "Useful for small stores prioritizing onsite signup capture and lightweight welcome or cart reminders."
+  },
+  {
+    "slug": "smsbump",
+    "name": "SMSBump",
+    "category": "Legacy Yotpo SMS brand",
+    "bestFor": "Merchants auditing legacy SMSBump consent and opt-out exports",
+    "pricing": "Discontinued",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "",
+    "automationDepth": "",
+    "tagline": "Legacy SMSBump brand folded into Yotpo Email & SMS and deprecated",
+    "strengths": [
+      "Historical Shopify SMS platform with Yotpo migration guides"
     ],
-    "priceDetail": "The legacy Shopify listing says unavailable; establish the current installation path with Privy.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Teams joining onsite capture to channel-specific flows",
-    "features": [
-      "Popups",
-      "Email and SMS flows",
-      "Conditional splits"
-    ]
+    "limits": [
+      "Deprecated alongside Yotpo Email & SMS at the end of 2025"
+    ],
+    "features": ["Legacy migration reference"],
+    "channels": ["marketing"],
+    "shopifyFit": "Retained as a migration reference only. Ensure historical STOP and suppression records carry cleanly into your replacement SMS tool."
+  },
+  {
+    "slug": "recart",
+    "name": "Recart",
+    "category": "Shopify SMS and managed services",
+    "bestFor": "DTC stores wanting SMS popups, cart recovery, and hands-on strategist support",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Deep",
+    "automationDepth": "Basic",
+    "tagline": "Shopify SMS list growth and cart recovery with optional managed services",
+    "strengths": [
+      "Built for Shopify SMS popups and cart recovery flows",
+      "Optional managed campaign execution for lean teams"
+    ],
+    "limits": [
+      "SMS-focused; requires a separate email platform for full lifecycle marketing"
+    ],
+    "features": ["SMS campaigns", "Popup capture", "Managed program options"],
+    "channels": ["sms", "marketing"],
+    "shopifyFit": "Fits Shopify brands that want managed help launching and running SMS list capture and cart recovery."
+  },
+  {
+    "slug": "mailchimp",
+    "name": "Mailchimp",
+    "category": "General email and ecommerce marketing",
+    "bestFor": "Stores keeping an existing Mailchimp audience connected to Shopify",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Integration",
+    "automationDepth": "Basic",
+    "tagline": "Broad email marketing platform with Shopify sync and optional SMS",
+    "strengths": [
+      "Familiar campaign editor and template library",
+      "Syncs Shopify customer and order data to existing audiences"
+    ],
+    "limits": [
+      "SMS country availability and ecommerce automation depth trail Shopify-first tools",
+      "Separate audiences can cause duplicate contact billing"
+    ],
+    "features": ["Shopify connection", "Email marketing", "SMS add-on"],
+    "channels": ["email", "sms", "marketing"],
+    "shopifyFit": "Sensible if you already run an established newsletter in Mailchimp, though dedicated Shopify SMS tools offer stronger mobile workflows."
   },
   {
     "slug": "drip",
     "name": "Drip",
     "category": "Ecommerce email automation",
-    "bestFor": "Operators designing behavioral email journeys",
-    "pricing": "Confirm current plan, usage and service quote",
+    "bestFor": "Operators building visual, behavior-based ecommerce email journeys",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Deep",
+    "automationDepth": "Advanced",
+    "tagline": "Visual ecommerce email workflows and customer-data segmentation",
     "strengths": [
-      "Ecommerce email",
-      "Workflow tooling",
-      "Customer-data personalization"
+      "Clean visual workflow builder with split testing",
+      "Strong Shopify purchase and browse segmentation",
+      "Built-in onsite signup forms"
     ],
     "limits": [
-      "Demonstrate the required store events; do not infer native SMS from email workflows."
+      "Email-focused; pair with a dedicated SMS app if SMS is a primary channel"
     ],
-    "shopifyFit": "Proposed acceptance check: Build a repeat-purchase branch from order and product data, replay a returned order and inspect whether the customer remains eligible for the replenishment email.",
-    "channels": [
-      "email",
-      "marketing"
-    ],
-    "priceDetail": "Demonstrate the required store events; do not infer native SMS from email workflows.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Operators designing behavioral email journeys",
-    "features": [
-      "Ecommerce email",
-      "Workflow tooling",
-      "Customer-data personalization"
-    ]
-  },
-  {
-    "slug": "mailchimp",
-    "name": "Mailchimp",
-    "category": "Connected ecommerce marketing",
-    "bestFor": "Teams keeping an existing Mailchimp audience",
-    "pricing": "Confirm current plan, usage and service quote",
-    "strengths": [
-      "Shopify connection",
-      "Email marketing",
-      "SMS marketing offering"
-    ],
-    "limits": [
-      "Confirm SMS country eligibility and contact billing for the selected plan."
-    ],
-    "shopifyFit": "Proposed acceptance check: Sync a customer already in an audience and inspect duplicate handling, subscription status and order history; require cart messaging to exit after purchase.",
-    "channels": [
-      "email",
-      "sms",
-      "marketing"
-    ],
-    "priceDetail": "Confirm SMS country eligibility and contact billing for the selected plan.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Teams keeping an existing Mailchimp audience",
-    "features": [
-      "Shopify connection",
-      "Email marketing",
-      "SMS marketing offering"
-    ]
+    "features": ["Ecommerce email", "Visual workflows", "Customer-data personalization"],
+    "channels": ["email", "marketing"],
+    "shopifyFit": "Strong email engine to pair with a dedicated SMS tool like Postscript when you want visual email workflows without paying for an all-in-one suite."
   },
   {
     "slug": "activecampaign",
     "name": "ActiveCampaign",
-    "category": "Automation and CRM",
-    "bestFor": "Teams connecting store activity to sales follow-up",
-    "pricing": "Confirm current plan, usage and service quote",
+    "category": "Marketing automation and CRM",
+    "bestFor": "B2B, wholesale, and high-AOV Shopify stores linking email and SMS to sales pipelines",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Integration",
+    "automationDepth": "Advanced",
+    "tagline": "Conditional marketing automation combined with CRM sales pipelines",
     "strengths": [
-      "Shopify integration",
-      "Marketing automation",
-      "CRM and SMS offerings"
+      "Connects Shopify orders to CRM deal pipelines and lead scoring",
+      "Deep conditional automation branching",
+      "Optional SMS add-ons for transactional and sales reminders"
     ],
     "limits": [
-      "Confirm add-on entitlements and ownership of sales versus marketing messages."
+      "Less ecommerce merchandising focus than Klaviyo or Postscript",
+      "Extra CRM complexity if you only sell standard DTC"
     ],
-    "shopifyFit": "Proposed acceptance check: Have a wholesale purchase update the intended contact and sales pipeline; prevent a rep task and automated offer from contradicting an open support case.",
-    "channels": [
-      "email",
-      "sms",
-      "marketing"
-    ],
-    "priceDetail": "Confirm add-on entitlements and ownership of sales versus marketing messages.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Teams connecting store activity to sales follow-up",
-    "features": [
-      "Shopify integration",
-      "Marketing automation",
-      "CRM and SMS offerings"
-    ]
+    "features": ["Shopify integration", "Marketing automation", "CRM pipelines"],
+    "channels": ["email", "sms", "marketing"],
+    "shopifyFit": "Best for wholesale or high-ticket Shopify stores where sales reps and automated lifecycle messages need to share one CRM."
   },
   {
     "slug": "brevo",
     "name": "Brevo",
     "category": "Brevo PushOwl for Shopify",
-    "bestFor": "Teams evaluating the supported Brevo Shopify connection",
-    "pricing": "Confirm current plan, usage and service quote",
+    "bestFor": "Budget-conscious stores wanting email, SMS, web push, and WhatsApp in one stack",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Integration",
+    "automationDepth": "Solid",
+    "tagline": "Send-based email, SMS, push, and WhatsApp connected to Shopify via PushOwl",
     "strengths": [
-      "Shopify customer/product/order sync",
-      "Email, SMS, push and WhatsApp campaigns"
+      "Shopify customer, catalog, and order sync via PushOwl",
+      "Combines email, SMS, web push, and WhatsApp campaigns",
+      "Email pricing based on send volume rather than contact count"
     ],
     "limits": [
-      "Brevo identifies PushOwl as the supported connection for new stores; distinguish it from the former app."
+      "Uses PushOwl as the current Shopify integration rather than Brevo's legacy app",
+      "Lighter ecommerce SMS compliance tooling than US-focused SMS specialists"
     ],
-    "shopifyFit": "Proposed acceptance check: Import a known customer and product through PushOwl, verify the mapped order and channel permissions, then test an out-of-stock signup through restock without subscribing it to unrelated promotions.",
-    "channels": [
-      "email",
-      "sms",
-      "push",
-      "whatsapp",
-      "marketing"
-    ],
-    "priceDetail": "Brevo identifies PushOwl as the supported connection for new stores; distinguish it from the former app.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Teams evaluating the supported Brevo Shopify connection",
-    "features": [
-      "Shopify customer/product/order sync",
-      "Email, SMS, push and WhatsApp campaigns"
-    ]
+    "features": ["Shopify sync via PushOwl", "Email, SMS, push & WhatsApp", "Transactional email"],
+    "channels": ["email", "sms", "push", "whatsapp", "marketing"],
+    "shopifyFit": "Good budget multichannel fit for stores with large lists looking for send-based email pricing alongside web push and WhatsApp."
   },
   {
     "slug": "sendlane",
     "name": "Sendlane",
-    "category": "Sendlane within Privy",
-    "bestFor": "Existing Sendlane teams assessing account continuity",
-    "pricing": "Confirm current plan, usage and service quote",
+    "category": "Ecommerce email & SMS (acquired by Privy)",
+    "bestFor": "Existing Sendlane users assessing continuity under Privy",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Deep",
+    "automationDepth": "Solid",
+    "tagline": "Ecommerce email and SMS platform now operating under Privy",
     "strengths": [
-      "Privy acquisition announced February 2026",
-      "Email and SMS platform heritage"
+      "Built for ecommerce email and SMS lifecycle flows",
+      "Shopify event tracking and revenue reporting"
     ],
     "limits": [
-      "Confirm current contract, platform access and migration commitments with Privy."
+      "Acquired by Privy; clarify account continuity, roadmap, and contract terms directly"
     ],
-    "shopifyFit": "Proposed acceptance check: Inventory active Sendlane flows and suppression exports; ask Privy which continue in place and which must be rebuilt, with owner and rollback criteria for each.",
-    "channels": [
-      "email",
-      "sms",
-      "marketing"
-    ],
-    "priceDetail": "Confirm current contract, platform access and migration commitments with Privy.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Existing Sendlane teams assessing account continuity",
-    "features": [
-      "Privy acquisition announced February 2026",
-      "Email and SMS platform heritage"
-    ]
+    "features": ["Email and SMS flows", "Shopify event tracking"],
+    "channels": ["email", "sms", "marketing"],
+    "shopifyFit": "Mostly relevant to current Sendlane accounts planning continuity under Privy rather than net-new SMS evaluations."
   },
   {
     "slug": "aftership-email",
     "name": "AfterShip Email",
     "category": "AfterShip Email Marketing and SMS",
-    "bestFor": "Teams evaluating marketing alongside onsite conversion tools",
-    "pricing": "Confirm current plan, usage and service quote",
+    "bestFor": "Stores already on AfterShip tracking/returns that want basic paired marketing flows",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Integration",
+    "automationDepth": "Basic",
+    "tagline": "Email, SMS, and popup marketing built alongside the AfterShip ecosystem",
     "strengths": [
-      "Behavior-based email flows",
-      "Email and SMS templates",
-      "Popups and segmentation"
+      "Pairs basic email/SMS marketing with AfterShip's post-purchase suite",
+      "Includes conversion popups and prebuilt templates"
     ],
     "limits": [
-      "Do not equate the marketing app with the separate shipment tracking product."
+      "Marketing is billed separately from AfterShip Tracking and Returns",
+      "Lighter segmentation and SMS controls than specialist apps"
     ],
-    "shopifyFit": "Proposed acceptance check: Build a welcome flow from a conversion popup; if a delivery event is required, demonstrate its actual tracking-to-marketing connection and distinguish a service update from a promotion.",
-    "channels": [
-      "email",
-      "sms",
-      "push",
-      "marketing"
-    ],
-    "priceDetail": "Do not equate the marketing app with the separate shipment tracking product.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Teams evaluating marketing alongside onsite conversion tools",
-    "features": [
-      "Behavior-based email flows",
-      "Email and SMS templates",
-      "Popups and segmentation"
-    ]
-  },
-  {
-    "slug": "recart",
-    "name": "Recart",
-    "category": "SMS and managed services",
-    "bestFor": "Teams evaluating SMS execution with an assigned strategist",
-    "pricing": "Confirm current plan, usage and service quote",
-    "strengths": [
-      "SMS campaigns",
-      "Popup capture",
-      "Managed program options"
-    ],
-    "limits": [
-      "Define service deliverables, approval ownership and message charges in the agreement."
-    ],
-    "shopifyFit": "Proposed acceptance check: Ask the proposed strategist to prepare a cart flow and campaign calendar; require merchant approval, purchase suppression and an incremental measurement plan in the handoff.",
-    "channels": [
-      "sms",
-      "marketing"
-    ],
-    "priceDetail": "Define service deliverables, approval ownership and message charges in the agreement.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Teams evaluating SMS execution with an assigned strategist",
-    "features": [
-      "SMS campaigns",
-      "Popup capture",
-      "Managed program options"
-    ]
+    "features": ["Behavior-based email flows", "Email and SMS templates", "Popups"],
+    "channels": ["email", "sms", "push", "marketing"],
+    "shopifyFit": "Convenient add-on if you already run AfterShip for order tracking and want simple promotional flows from the same vendor."
   },
   {
     "slug": "justuno",
     "name": "Justuno",
     "category": "Onsite list capture",
-    "bestFor": "Teams feeding permissioned signups into a sender",
-    "pricing": "Confirm current plan, usage and service quote",
+    "bestFor": "Stores upgrading popup targeting and product quizzes to feed email/SMS apps",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Deep",
+    "automationDepth": "Minimal",
+    "tagline": "Targeted popups, quizzes, and onsite conversion tools for Shopify",
     "strengths": [
-      "Popups",
-      "Visitor identification",
-      "List-growth services"
+      "Advanced popup rules, exit intent, and product quizzes",
+      "Passes captured attributes and channel consent to your primary SMS/email app"
     ],
     "limits": [
-      "Treat identified traffic and explicit channel permission as different states."
+      "Capture layer only—does not send SMS or email campaigns itself"
     ],
-    "shopifyFit": "Proposed acceptance check: Submit a popup on mobile and desktop, verify consent and source reach the chosen messaging tool, and ensure a returning subscriber does not receive a second acquisition incentive.",
-    "channels": [
-      "capture",
-      "marketing"
-    ],
-    "priceDetail": "Treat identified traffic and explicit channel permission as different states.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Teams feeding permissioned signups into a sender",
-    "features": [
-      "Popups",
-      "Visitor identification",
-      "List-growth services"
-    ]
+    "features": ["Popups", "Product quizzes", "Audience capture"],
+    "channels": ["capture", "marketing"],
+    "shopifyFit": "Pair with Postscript, Klaviyo, or Sequenzy when you need richer onsite targeting and quiz-based list growth."
   },
   {
     "slug": "rejoiner",
     "name": "Rejoiner",
     "category": "Managed email and SMS lifecycle",
-    "bestFor": "Teams buying program support with messaging software",
-    "pricing": "Confirm current plan, usage and service quote",
+    "bestFor": "Brands wanting a retention team to run strategy and creative alongside software",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Integration",
+    "automationDepth": "Solid",
+    "tagline": "Lifecycle email and SMS software paired with managed retention services",
     "strengths": [
-      "Email and SMS platform",
-      "Retention team support"
+      "Combines email/SMS software with dedicated retention strategists and creative production",
+      "Focused on cart recovery and repeat purchase journeys"
     ],
     "limits": [
-      "Specify creative revisions, approval rights and export access in the service scope."
+      "Service-led model costs more than self-serve teams need"
     ],
-    "shopifyFit": "Proposed acceptance check: Request a sample weekly operating handoff: who edits the cart sequence, approves an offer, checks purchase exits and reports attributed versus incremental revenue.",
-    "channels": [
-      "email",
-      "sms",
-      "marketing"
-    ],
-    "priceDetail": "Specify creative revisions, approval rights and export access in the service scope.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Teams buying program support with messaging software",
-    "features": [
-      "Email and SMS platform",
-      "Retention team support"
-    ]
+    "features": ["Email and SMS platform", "Managed retention services"],
+    "channels": ["email", "sms", "marketing"],
+    "shopifyFit": "Fits mid-sized Shopify stores that prefer outsourcing flow copy, design, and ongoing lifecycle maintenance."
   },
   {
     "slug": "marsello",
     "name": "Marsello",
     "category": "Loyalty and multichannel marketing",
-    "bestFor": "Retailers reconciling online and POS customer activity",
-    "pricing": "Confirm current plan, usage and service quote",
+    "bestFor": "Retailers uniting Shopify POS loyalty with online email and SMS campaigns",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Deep",
+    "automationDepth": "Basic",
+    "tagline": "Omnichannel loyalty, POS customer profiles, and email/SMS messaging",
     "strengths": [
-      "Loyalty and referrals",
-      "Email and SMS campaigns",
-      "POS and ecommerce connections"
+      "Connects Shopify POS and online loyalty balances in one account",
+      "Built-in points, tier, and referral reward messaging"
     ],
     "limits": [
-      "Reconcile customer identities and reward balances across sales channels."
+      "Lighter SMS campaign automation than standalone SMS tools",
+      "Phone-only POS customers need email matching to unify online records"
     ],
-    "shopifyFit": "Proposed acceptance check: Place an online order and an in-store return for the same customer; require the loyalty balance, audience tier and queued reward message to reflect the agreed return policy.",
-    "channels": [
-      "email",
-      "sms",
-      "marketing"
-    ],
-    "priceDetail": "Reconcile customer identities and reward balances across sales channels.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Retailers reconciling online and POS customer activity",
-    "features": [
-      "Loyalty and referrals",
-      "Email and SMS campaigns",
-      "POS and ecommerce connections"
-    ]
+    "features": ["Loyalty and referrals", "Email and SMS campaigns", "POS sync"],
+    "channels": ["email", "sms", "marketing"],
+    "shopifyFit": "Strong pick for brick-and-mortar Shopify POS retailers tying loyalty points directly into repeat-visit email and SMS."
   },
   {
     "slug": "firepush",
     "name": "Firepush",
-    "category": "SMS and web push",
-    "bestFor": "Teams evaluating browser push alongside text recovery",
-    "pricing": "Confirm current plan, usage and service quote",
+    "category": "Web push and SMS alerts",
+    "bestFor": "Stores adding lightweight browser push alerts for cart recovery and price drops",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Basic",
+    "automationDepth": "Basic",
+    "tagline": "Browser push notifications for cart recovery and back-in-stock alerts",
     "strengths": [
-      "SMS campaigns",
-      "Web push notifications",
-      "Cart and price-alert automation"
+      "Fast setup for browser push cart recovery and price-drop alerts",
+      "Captures browser subscribers without requiring an email or phone number"
     ],
     "limits": [
-      "Current developer listing focuses on SMS and web push; confirm any requested email capability separately."
+      "Focused on web push; older email and SMS campaign tools were sunset",
+      "Limited to browsers that support web push opt-ins"
     ],
-    "shopifyFit": "Proposed acceptance check: Opt into browser push while declining SMS, then change a product price and complete checkout; verify channel separation and cancellation of obsolete recovery notifications.",
-    "channels": [
-      "sms",
-      "push",
-      "marketing"
-    ],
-    "priceDetail": "Current developer listing focuses on SMS and web push; confirm any requested email capability separately.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Teams evaluating browser push alongside text recovery",
-    "features": [
-      "SMS campaigns",
-      "Web push notifications",
-      "Cart and price-alert automation"
-    ]
-  },
-  {
-    "slug": "smsbump",
-    "name": "SMSBump",
-    "category": "Historical Yotpo SMS identity",
-    "bestFor": "Merchants locating legacy SMSBump migration assets",
-    "pricing": "Not offered as a new sender",
-    "strengths": [
-      "Historical SMSBump/Yotpo identity",
-      "Yotpo migration guidance"
-    ],
-    "limits": [
-      "Treat this as a legacy migration record, not an independent current SMS alternative."
-    ],
-    "shopifyFit": "Proposed acceptance check: Locate the former sending number, keyword rules and opt-out exports; require the destination sender to preserve suppressions before any replacement campaign.",
-    "channels": [
-      "marketing"
-    ],
-    "priceDetail": "Treat this as a legacy migration record, not an independent current SMS alternative.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Merchants locating legacy SMSBump migration assets",
-    "features": [
-      "Historical SMSBump/Yotpo identity",
-      "Yotpo migration guidance"
-    ]
+    "features": ["Web push notifications", "Cart and price-drop alerts"],
+    "channels": ["sms", "push", "marketing"],
+    "shopifyFit": "Use as a lightweight web-push companion rather than a full SMS or email platform."
   },
   {
     "slug": "tinyemail",
     "name": "tinyEmail",
-    "category": "Email marketing",
-    "bestFor": "Teams evaluating campaign production and sending controls",
-    "pricing": "Confirm current plan, usage and service quote",
+    "category": "AI-assisted email marketing",
+    "bestFor": "Small Shopify stores wanting quick AI-assisted email drafting and basic flows",
+    "pricing": "",
+    "priceDetail": "",
+    "rating": "",
+    "shopifyDepth": "Basic",
+    "automationDepth": "Basic",
+    "tagline": "Lightweight email builder with templates and AI-assisted copy",
     "strengths": [
-      "Email editor",
-      "Templates",
-      "Advertised sending controls"
+      "Simple email editor and template library for small teams",
+      "Quick setup for basic newsletters and welcome flows"
     ],
     "limits": [
-      "Do not treat advertised inbox-placement benefits as measured results for this store."
+      "Email-focused; does not replace a dedicated Shopify SMS marketing platform"
     ],
-    "shopifyFit": "Proposed acceptance check: Preview a product campaign on mobile, authenticate the sending domain and inspect bounce/suppression handling with a controlled seed list before increasing volume.",
-    "channels": [
-      "email",
-      "marketing"
-    ],
-    "priceDetail": "Do not treat advertised inbox-placement benefits as measured results for this store.",
-    "rating": "Not scored",
-    "shopifyDepth": "Evaluate integration",
-    "automationDepth": "Evaluate proposed workflow",
-    "tagline": "Teams evaluating campaign production and sending controls",
-    "features": [
-      "Email editor",
-      "Templates",
-      "Advertised sending controls"
-    ]
+    "features": ["Email editor", "Templates", "Basic automations"],
+    "channels": ["email", "marketing"],
+    "shopifyFit": "Suited to lean Shopify stores wanting simple email newsletters; pair with an SMS app if text campaigns are a priority."
   }
 ];
 
@@ -666,11 +517,10 @@ export function channelApps(channel: string) {
 
 export function comparisonPairs() {
   const pairs: [ShopifyApp, ShopifyApp][] = [];
-  // Historical comparison navigation includes marketing records, not channel availability.
-  const candidates = APPS.filter((app) => app.channels.includes('email') || app.channels.includes('marketing'));
-  for (let i = 0; i < candidates.length; i++) {
-    for (let j = i + 1; j < Math.min(candidates.length, i + 7); j++) {
-      pairs.push([candidates[i], candidates[j]]);
+  const emailApps = APPS;
+  for (let i = 0; i < emailApps.length; i++) {
+    for (let j = i + 1; j < Math.min(emailApps.length, i + 7); j++) {
+      pairs.push([emailApps[i], emailApps[j]]);
     }
   }
   return pairs.slice(0, 70);

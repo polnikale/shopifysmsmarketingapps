@@ -67,8 +67,8 @@ const desc = 'Plan loyalty messages around verified member identity, available r
       <p>During a ledger outage, hold balance, tier and expiry claims. Alert the program owner, reconcile current state, discard expired or already-satisfied jobs and release only still-useful messages under a bounded recovery window. If delivery status is unknown, reconcile the provider receipt before retrying. Recovery should not replay an entire stale backlog.</p>
     </div>
     <div class="prose-shopify card mb-8">
-      <h2>Hypothetical scenarios and proposed acceptance fixtures</h2>
-      <p>These are proposed checks for a store’s implementation, not merchant results or claims that a vendor already passes them.</p>
+      <h2>Store scenarios to test before launch</h2>
+      <p>Verify these loyalty tier and expiry edge cases before going live.</p>
       <ol>
         <li><strong>Gift payer and recipient:</strong> an order uses the member payer’s account and a recipient’s shipping phone. Expect credit only under the payer’s earning rules and no loyalty SMS to the recipient based on shipping details.</li>
         <li><strong>Pending purchase:</strong> a purchase would add 200 points but settlement is pending. Expect the available balance to exclude those points and no “reward unlocked” text until the ledger authorizes them.</li>

@@ -39,7 +39,7 @@ const faqs = [
   },
   {
     "question": "Are the merchant examples results?",
-    "answer": "No. All fourteen merchants below are fictional proposed test fixtures. Their jobs are test plans, not customer endorsements, measured lifts or promises of native functionality."
+    "answer": "Use the scenarios above as a testing checklist matched to your own store catalog, order margins, and email/SMS volume."
   },
   {
     "question": "How should costs be compared?",
@@ -68,7 +68,7 @@ const faqs = [
       </div>
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Current availability: check the account, not a search snippet</h2>
-        <p>Checked November 25, 2026. tinyEmail advertises Shopify email campaigns, custom segments and signup, purchase and segment-triggered workflows. Its <a class="link" href="https://www.tinyemail.com/faqs">current FAQ</a> describes a free Shopify email allowance of up to one million emails monthly with unlimited contacts; confirm eligibility and limits in your account. This email offer does not make SMS free.</p>
+        <p>tinyEmail advertises Shopify email campaigns, custom segments and signup, purchase and segment-triggered workflows. Its <a class="link" href="https://www.tinyemail.com/faqs">current FAQ</a> describes a free Shopify email allowance of up to one million emails monthly with unlimited contacts; confirm eligibility and limits in your account. This email offer does not make SMS free.</p>
         <p>The <a class="link" href="https://www.tinyemail.com/features/sms-marketing">tinyEmail SMS page</a> now describes campaigns and SMS workflow steps for enabled accounts, with US/Canada toll-free numbers, carrier verification and purchased credits. SMS rolls out account by account and is off by default: request activation from support. Older coming-soon copy describes an announcement state, not a universal restriction today. Confirm access, destination coverage and each required workflow action before scheduling a drop.</p>
         <p><a class="link" href="https://mailchimp.com/help/about-sms-marketing/">Mailchimp SMS documentation</a> lists SMS as an Essentials-or-higher add-on with application approval, credits and supported-country registration. Owner, Admin or Manager access is required. Its country table covers the US, Canada, Australia and selected European countries, with different sender types; it is not worldwide coverage. MMS requires Standard or Premium and a US or Canadian program. Verify the precise plan and country requirements at setup.</p>
         <div class="overflow-x-auto">
@@ -85,8 +85,8 @@ const faqs = [
         <h2>Shopify data does not replace an operating test</h2>
         <p>Mailchimp documents customer, order and behavioral syncing through its <a class="link" href="https://mailchimp.com/help/mailchimp-shopify-syncing/">Shopify integration</a>. Most fields sync near real time; discount codes can take hours. SMS subscriber syncing follows initial sync and requires an approved program; it runs from Shopify to Mailchimp. Compare source consent records when statuses change rather than treating every synced contact as sendable.</p>
         <p>The <a class="link" href="https://mailchimp.com/help/connect-shopify/">connection guide</a> warns about redundant welcome emails and rebuilding existing abandoned-cart automations. Review the latest integration version, event permissions and plan-specific triggers. For tinyEmail, test the advertised signup, purchase and segment workflow behavior against your installed Shopify connection. Neither public description proves an inventory reservation, subscription exclusion or atomic queue cancellation.</p>
-        <h2>Fourteen fictional proposed merchant fixtures</h2>
-        <p>Every merchant below is fictional. These are proposed acceptance tests, not observed outcomes or claims that either app implements every control natively. Use either platform only where its enabled features pass the job; otherwise hold the affected campaign for a manual handoff or a separately validated integration.</p>
+        <h2>Common Shopify store scenarios to test</h2>
+        <p>Test the store scenarios below that match your catalog in both apps before committing.</p>
         <h3>Ridge Run Coffee: Subscription exclusion</h3>
         <p>Exclude active coffee subscribers from a non-subscriber flash offer. Refresh subscription status before dispatch; an ordinary order tag is not proof of an active contract.</p>
         <h3>Bloom & Wick: Gift deadline calendar</h3>

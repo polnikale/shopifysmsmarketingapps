@@ -12,14 +12,14 @@ const desc = 'Start with the customer state that needs attention, then choose a 
   <ArticleSchema title={title} description={desc} siteName={site.name} domain={site.domain} path={path} />
   <section class="container py-16">
     <a class="link" href="/apps">App procurement directory</a>
-    <p class="badge mt-6">Unranked operating guide · November 25, 2026</p>
+    <p class="badge mt-6">Operating guide</p>
     <h1 class="hero-title mt-5">{title}</h1>
     <p class="mt-6 text-xl leading-9">{desc}</p>
 <SequenzyMessagingFit route="use-cases/index" />
   </section>
   <article class="container prose-shopify pb-16">
     <h2>Choose by the customer’s next action</h2>
-    <p>A journey needs a reason to contact someone and a condition that makes the message obsolete. Use this map before selecting software. These are planning tasks, not merchant case studies or measured results.</p>
+    <p>A journey needs a reason to contact someone and a condition that makes the message obsolete. Use this map before selecting software. Map triggers and purchase exits cleanly before picking a tool.</p>
     <table class="data-table">
       <thead><tr><th>Starting state</th><th>Start here</th><th>Bring to the planning session</th></tr></thead>
       <tbody>
@@ -46,7 +46,7 @@ const desc = 'Start with the customer state that needs attention, then choose a 
       <li>Record delivery-market scheduling requirements and the fallback when location or event data is missing. Route unresolved cases to review.</li>
     </ol>
     <h2>Rehearse collisions before enabling a journey</h2>
-    <p>Use controlled test profiles to enter welcome and cart flows, then complete a purchase before the next queued message. Inspect both senders for the obsolete cart message. Repeat with a channel opt-out and an unavailable variant. Save event and queue evidence; this is a proposed rehearsal, not a claim that a vendor passed it.</p>
+    <p>Use controlled test profiles to enter welcome and cart flows, then complete a purchase before the next queued message. Inspect both senders for the obsolete cart message. Repeat with a channel opt-out and an unavailable variant. Save event and queue evidence; save the event and queue logs before turning live flows on.</p>
     <p>For a launch, check that early access and general release have distinct audiences and that sold-out variants remove their pending alerts. For replenishment, change the subscription state and reorder before the reminder. For gifting, check market-specific shipping cutoffs and keep recipient identity separate from purchaser identity.</p>
     <h2>Choose the supporting operating guide</h2>
     <p>Use <a class="link" href="/guides/consent">consent</a> for permission records, <a class="link" href="/guides/email-sms-coordination">channel coordination</a> for ownership across senders, and <a class="link" href="/guides/campaign-restraint">campaign restraint</a> for calendar priority. Resolve offer eligibility with <a class="link" href="/guides/offer-discipline">offer discipline</a>.</p>
@@ -54,6 +54,6 @@ const desc = 'Start with the customer state that needs attention, then choose a 
     <p>Choose a primary outcome per journey: completed carts, successful product education, fulfilled restock orders or repeat purchases. Keep a denominator of eligible customers, record exclusions and compare consistent observation windows. Where feasible, design a randomized holdout before launch; platform attribution alone does not establish incremental lift.</p>
     <p>Review contribution after product costs, discounts, refunds, sending charges and operating work. Track opt-outs, complaints and false alerts beside revenue. Use the <a class="link" href="/guides/pricing">cost worksheet</a> with your actual quote. No universal send frequency or store-revenue threshold chooses a supplier for you.</p>
     <h2>Move from the journey to procurement</h2>
-    <p>Take the event contract and rehearsal cases to the <a class="link" href="/apps">unranked app directory</a>. Ask shortlisted providers to demonstrate the exact journey, including exits and failure handling. Keep unresolved fields and ownership gaps in the acceptance record rather than treating a feature name as proof.</p>
+    <p>Take the event contract and rehearsal cases to the <a class="link" href="/apps">app directory</a>. Ask shortlisted providers to demonstrate the exact journey, including exits and failure handling. Keep unresolved fields and ownership gaps in the acceptance record rather than treating a feature name as proof.</p>
   </article>
 </BaseLayout>

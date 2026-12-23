@@ -56,15 +56,15 @@ const faqs = [
       </div>
       <article class="prose-shopify mt-14 max-w-4xl">
         <h2>Current access before architecture</h2>
-        <p>Checked November 25, 2026: <a class="link" href="https://www.drip.com/sms">Drip SMS access</a> is staged for existing US paid customers with Support All People enabled; phone profiles require an email. Its <a class="link" href="https://help.drip.com/hc/en-us/articles/48924286539661-Quick-Glance-SMS-with-Drip">current SMS guide</a> documents broadcasts, workflow texts and MMS. Confirm activation and supported sending scope in your account.</p>
+        <p><a class="link" href="https://www.drip.com/sms">Drip SMS access</a> is staged for existing US paid customers with Support All People enabled; phone profiles require an email. Its <a class="link" href="https://help.drip.com/hc/en-us/articles/48924286539661-Quick-Glance-SMS-with-Drip">current SMS guide</a> documents broadcasts, workflow texts and MMS. Confirm activation and supported sending scope in your account.</p>
         <p><a class="link" href="https://postscript.io/email">Postscript Email</a> advertises email and SMS in a flow, while its access FAQ describes a waitlist and cohort onboarding. This is an available product offering, not proof that every SMS account has email enabled. Verify your onboarding date, market, purchased channels and migration requirements. Neither product is automatically the winner for every store.</p>
         <h2>Shopify identity and permission handoffs</h2>
         <p>Map Shopify customer ID, order ID, product variant, event ID and event time to the destination profile. Test guest checkout, changed emails, shared phones and profile merges. Drip's email-linked phone constraint needs explicit handling; any identity matching must preserve the permission evidence belonging to each address and number. Do not infer permission from an identity merge.</p>
         <p>Keep promotional SMS, email and transactional purposes distinct. Record capture source, timestamp, disclosure version and destination. Apply revocations to their documented channel and purpose scope, including any broader request, without silently resubscribing during imports. Assign an owner to resolve ambiguous permission. Review <a class="link" href="/guides/consent">consent capture</a> and <a class="link" href="/guides/tcpa">sending requirements</a> with qualified advice for your markets; test recipient timezone, daylight-saving changes and unknown-location handling rather than assuming one universal quiet-hours window.</p>
         <h2>Purchase exits, replay and reconciliation</h2>
         <p>The lifecycle operator owns the send calendar; the integration owner owns event delivery and reconciliation; support owns ambiguous opt-outs and escalations. Before a queued reminder leaves either platform, recheck current permission, purchase state, stock and frequency eligibility. Cancel stale cart reminders after purchase and define which messages remain appropriate for fulfillment.</p>
-        <p>Proposed acceptance tests: place an order while a reminder waits; revoke permission during a delay; replay the same event; deliver an older cart event after the order; disconnect and restore Shopify synchronization. Deduplicate by stable event or order identifiers, reject stale actions and reconcile source orders, consent updates, exits and sends after recovery. A replay must not restart an expired launch or undo suppression. These are requirements to demonstrate, not claims that either tool passes without configuration.</p>
-        <h2>VIP access and inventory truth: proposed merchant tests</h2>
+        <p>Before launch, test these edge cases: place an order while a reminder waits; revoke permission during a delay; replay the same event; deliver an older cart event after the order; disconnect and restore Shopify synchronization. Deduplicate by stable event or order identifiers, reject stale actions and reconcile source orders, consent updates, exits and sends after recovery. A replay must not restart an expired launch or undo suppression. These are requirements to demonstrate, not claims that either tool passes without configuration.</p>
+        <h2>VIP access and inventory accuracy</h2>
         <p>The following named scenarios preserve campaign ideas, not verified customer case studies or measured results. Set eligibility and stop conditions before each experiment.</p>
         <ul>
           <li><strong>SoleDrop ATX:</strong> sneaker size waitlists and VIP early links; delay general email until a verified inventory condition, then suppress sold-out sizes and recent buyers.</li>
@@ -74,7 +74,7 @@ const faqs = [
           <li><strong>Sauce Lab:</strong> use batch inventory for a scarcity alert, with a per-drop cap that prevents repeat alerts as stock updates arrive.</li>
           <li><strong>Driftwood Surf Co:</strong> connect swell-season content to a boardshort restock waitlist; compare targeted restock communication with an eligible broader audience.</li>
         </ul>
-        <h2>Campaign calendar and offer discipline: proposed tests</h2>
+        <h2>Campaign calendar and offer discipline checks</h2>
         <ul>
           <li><strong>Arena Energy:</strong> flavor and athlete collaboration; test a gym-interest text for timing while email explains a shaker offer, preventing contradictory incentives.</li>
           <li><strong>Noir Collective:</strong> reserve a VIP window before a scheduled streetwear release; test lower broadcast frequency with customer-level exposure caps.</li>

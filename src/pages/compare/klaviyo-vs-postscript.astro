@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     "question": "How should email and SMS divide flash work?",
-    "answer": "Assign each campaign step by its purpose and the subscriber permission, then name one dispatch owner. Email can carry the product story and SMS can carry an opted-in access notice, but this is a proposed design rather than a required division. Keep the offer, access window and purchase exits consistent across channels."
+    "answer": "Assign each campaign step by its purpose and the subscriber permission, then name one dispatch owner. Keep the offer, access window and purchase exits consistent across channels."
   },
   {
     "question": "What does the full flash stack cost?",
@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     "question": "Which platform wins on margin after message and app costs?",
-    "answer": "Compare net contribution over the same eligible audience and observation period, including software, delivery and operating costs. Separate platform-attributed orders from causal lift. Where a suitable holdout is feasible, define allocation and exclusions before sending; otherwise report an observational comparison with its limitations."
+    "answer": "Compare net contribution over the same eligible audience and observation period, including software, delivery and operating costs. Separate platform-attributed orders from true incremental lift. Where a suitable holdout is feasible, define allocation and exclusions before sending; otherwise report an observational comparison with its limitations."
   }
 ];
 ---
@@ -68,7 +68,7 @@ const faqs = [
       <h2>Build one launch record before scheduling</h2>
       <p>Name the campaign, product variants, inventory source, access window, channel permissions, offer and dispatch owner. Keep the teaser, VIP notice, general launch and restock as separate steps with explicit eligibility. An email story followed by an opted-in SMS access notice is one possible design; a second channel is useful only when it adds a distinct job.</p>
       <p>Before each dispatch, recheck permission, purchase status, stock and whether another channel has already completed the same job. Record a stable campaign-step identifier so a delayed webhook or a retry cannot create another send. If two platforms remain, demonstrate the transfer and acknowledgement of exclusions rather than assuming that a common Shopify connection makes every queue consistent.</p>
-      <h2>Proposed merchant exercises, not reported case studies</h2>
+      <h2>Example store situations</h2>
       <p>The following names are hypothetical planning fixtures retained from this comparison. They are not verified customers, completed tests or evidence of supplier performance. Use the same inputs in each candidate account and record the expected result, actual result, exception and responsible operator.</p>
       <h3>Sauce Lab: batch scarcity</h3>
       <p>Use the original planning input of 200 bottles remaining to test an inventory alert. Confirm the count is current at dispatch, excludes unavailable stock and cancels when the batch sells out. A threshold is a merchant choice, not evidence that scarcity texts improve sales.</p>
@@ -95,15 +95,15 @@ const faqs = [
       <h3>Vinyl Vault: collectors and pressing quantities</h3>
       <p>Disclose the actual pressing quantity and distinguish a waitlist from paid priority. Decide whether an announced collector program uses purchase history, declared membership or another documented rule. A click or high lifetime value does not by itself confer access rights.</p>
       <h3>Bloom & Wick: gift buyer versus recipient</h3>
-      <p>Keep the purchaser and gift recipient distinct. Test scent education, order notices and a proposed gift offer against the intended person and channel permission. Do not enroll a recipient in marketing merely because a buyer supplied a delivery address.</p>
+      <p>Keep the purchaser and gift recipient distinct. Test scent education, order notices and a gift offer against the intended person and channel permission. Do not enroll a recipient in marketing merely because a buyer supplied a delivery address.</p>
       <h3>Peak Trail Gear: clearance and full-price buyers</h3>
-      <p>Define the proposed clearance audience without treating a segment label as proof of price sensitivity. Compare incentives with a suitable control where feasible, allocate each order once and include returns and discount cost. No claim that a particular discount destroyed margin is supported by this fixture.</p>
+      <p>Define your clearance audience without treating a segment label as proof of price sensitivity. Compare incentives with a suitable control where feasible, allocate each order once and include returns and discount cost. Track net contribution after returns to judge whether the offer paid off.</p>
       <h2>Exercise the failure path as well as the happy path</h2>
       <ol>
         <li>Capture a subscriber with channel, purpose, source, timestamp and the presented disclosure. Test a changed preference and an unresolved identity match. Hold an ambiguous record rather than treating the presence of a number as permission.</li>
         <li>Queue a launch, then inject a purchase, an opt-out and a stock change as separate cases. Check the processing delay and cancellation acknowledgement. Document the point after which the delivery provider has accepted a message and recall is no longer available.</li>
         <li>Replay the same event and interrupt the acknowledgement. The same campaign step should reconcile to one disposition; a retry must not reopen a completed or withdrawn episode.</li>
-        <li>Test the applicable sending schedule with a known timezone, an unknown timezone and a clock change. Verify the required destination and sender controls for the intended audience; this comparison does not prescribe a universal legal sending window.</li>
+        <li>Test the applicable sending schedule with a known timezone, an unknown timezone and a clock change.</li>
         <li>Have another operator reconstruct eligibility, exclusions, replies and the final outcome from the records. A workflow that depends on its original builder remembering an exception has not completed the handoff.</li>
       </ol>
       <p>Keep channel and purpose scope explicit when applying withdrawals. Do not silently convert a channel-specific preference into another permission, or lose an existing broader suppression during migration. The <a href="/guides/consent">consent guide</a> and <a href="/guides/tcpa">TCPA guide</a> provide further context; confirm the requirements applicable to the actual deployment.</p>

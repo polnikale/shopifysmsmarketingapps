@@ -16,9 +16,9 @@ const desc = "Evaluate a combined email and SMS workflow through Shopify events,
 <SequenzyMessagingFit route="apps/omnisend" />
     <div class="prose-shopify mt-10">
       <h2>Why consider a combined platform?</h2>
-      <p>Omnisend is a candidate when one team wants email and SMS campaigns alongside signup forms and ecommerce automations. Its <a href="https://apps.shopify.com/omnisend">developer listing on Shopify</a>, checked November 25, 2026, describes welcome, abandoned-cart and post-purchase workflows. That is evidence of the advertised scope, not a measured result from our store.</p>
+      <p>Omnisend is a candidate when one team wants email and SMS campaigns alongside signup forms and ecommerce automations. Its <a href="https://apps.shopify.com/omnisend">developer listing on Shopify</a>, describes welcome, abandoned-cart and post-purchase workflows.</p>
       <p>The practical benefit is fewer handoffs between capture, audience selection and sending. Consolidation is useful only if the events and permission states you need survive that handoff. A familiar editor cannot compensate for a cart reminder still queued after purchase.</p>
-      <h2>A proposed cart recovery rehearsal</h2>
+      <h2>Cart recovery walkthrough</h2>
       <p>Use test profiles and a controlled checkout before enabling a real audience. Record checkout identity, event arrival time, channel permissions and the workflow branch taken. Compare an email-only subscriber with a subscriber permitted on both channels. A phone number on an order is not evidence of SMS permission.</p>
       <ol>
         <li>Start a checkout, leave it incomplete and confirm which event actually starts the workflow.</li>
@@ -26,7 +26,7 @@ const desc = "Evaluate a combined email and SMS workflow through Shopify events,
         <li>Repeat with a discount, unavailable item and changed cart contents. Confirm the link and offer still match checkout.</li>
         <li>Exercise an opt-out before the delayed step. Keep the resulting suppression record for the migration checklist.</li>
       </ol>
-      <p>These are proposed checks. This review reports no delivery, conversion or revenue result from them. An event that arrives late calls for a different delay or exit design; it does not establish that another vendor performs better.</p>
+      <p>Test event timing and purchase exits on internal profiles before going live. An event that arrives late calls for a different delay or exit design; it does not establish that another vendor performs better.</p>
       <h2>Capture and targeting decisions</h2>
       <p>The listing advertises forms and popups as well as email and SMS. Design the capture promise before selecting a template: a product waitlist needs a product identifier and a clear alert scope; a general newsletter form needs its own expectation. Keep separate channel permission states when a form collects both an email address and a phone number.</p>
       <p>For a limited release, build the audience from relevant product interest and available stock. Prior order value can help prioritize service, but it should not automatically exclude a first-time shopper who explicitly requested that item. Confirm how missing product properties and duplicate profiles affect audience membership.</p>

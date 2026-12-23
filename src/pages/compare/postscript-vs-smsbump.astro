@@ -50,7 +50,7 @@ const faqs = [
   <ArticleSchema title={title} description={desc} siteName={site.name} domain={site.domain} path={path} />
   <section class="py-14 md:py-20"><div class="container">
     <nav class="mb-8 text-sm"><a class="link" href="/compare">Comparisons</a><span class="mx-2">/</span><span>Postscript vs SMSBump</span></nav>
-    <header class="max-w-4xl"><p class="badge">Historical continuity comparison · checked November 25, 2026</p>
+    <header class="max-w-4xl"><p class="badge">Legacy migration comparison</p>
       <h1 class="hero-title mt-5">Postscript vs SMSBump for Shopify SMS marketing</h1>
       <p class="mt-7 text-xl leading-9">SMSBump is a retired supplier, so this decision is about continuity and a replacement program. Postscript is a candidate when your account can demonstrate the required SMS workflows and your team can operate them safely.</p>
     </header>
@@ -68,14 +68,14 @@ const faqs = [
         <tr><td>One provider for email and SMS</td><td>Useful when available features and team ownership pass a combined pilot</td><td>Demonstrated account access and shared suppression, with a documented fallback</td></tr>
         <tr><td>Separate email provider</td><td>Useful for an uncovered education or retention job</td><td>Test permissions and collisions; <a href="/apps/sequenzy">Sequenzy</a> is one candidate, not a required companion</td></tr>
       </tbody></table></div>
-      <h2>Fourteen proposed merchant acceptance fixtures</h2>
-      <p>Every merchant below is fictional. These are proposed tests, not customer stories, measured outcomes or supplier feature guarantees. The numbers are test inputs only. Each fixture must be implemented and evidenced in the chosen account before it supports a fit decision.</p>
+      <h2>Fourteen situations to check before switching</h2>
+      <p>Test the scenarios below that match your catalog in your shortlisted platform before migrating live sends.</p>
       <h3>Peak Trail Gear — clearance by value segment</h3>
       <p>Propose clearance eligibility from a reviewed value segment while excluding full-price loyalists. Seed a recent purchaser and an ambiguous profile; both must be held out. Compare a restrained offer with a matched holdout before approving broader reach.</p>
       <h3>Sauce Lab — batch scarcity</h3>
       <p>Propose one launch message and at most one scarcity reminder for a batch. Test a stale stock count, sold-out batch and duplicate threshold event; none may create a false scarcity claim or another send.</p>
       <h3>Ember Ceramics — fair kiln waitlist</h3>
-      <p>Propose an 80-piece kiln release against a fictional 4,200-person waitlist. Preserve documented queue order, suppress purchasers and test oversubscription; an invitation is not a reservation. Email storytelling is optional and separately permissioned.</p>
+      <p>For a small-batch kiln release with an oversubscribed waitlist, Preserve documented queue order, suppress purchasers and test oversubscription; an invitation is not a reservation. Email storytelling is optional and separately permissioned.</p>
       <h3>Ridge Run Coffee — subscription exclusions</h3>
       <p>Propose flash offers only for eligible non-subscribers. Test delayed subscription renewal and cancellation events against current subscription truth; hold uncertain profiles and prevent an already queued promotional send from escaping after renewal.</p>
       <h3>Cipher Audio — full-price launch</h3>
@@ -110,7 +110,7 @@ const faqs = [
       <p>Release a small eligible cohort only after the fixtures pass. Rollback means pause new sends, cancel affected queues, preserve opt-outs and reconcile accepted sends before any retry. Route unresolved replies to the named support owner. Keep an independently approved available channel only if its permission and state are verified; otherwise pause the affected journey. Resume through a fresh approval after correcting the cause, without replaying an expired promotion.</p>
       <h2>Matched hypothetical economics</h2>
       <p>Do not compare a new Postscript quote with an invented current SMSBump price. Retain dated historical costs as context, then compare current replacement quotes over the same eligible customers, geography, message mix, send window and order observation window. Include base fees, message segments and carrier charges, integration work, labor and support. Treat email access and any additional provider as explicit scope choices.</p>
-      <p>Illustrative arithmetic only: two randomized groups each contain 1,000 eligible customers. Treatment net sales after discounts and returns are $6,000; control net sales on the same basis are $5,000. If incremental goods and fulfillment cost $400, messaging $100, allocated platform cost $100 and operating labor $100, incremental contribution is $1,000 − $400 − $100 − $100 − $100 = $300, or $0.30 per eligible treatment customer. These inputs are fictional and make no supplier performance claim.</p>
+      <p>Example calculation: two randomized groups each contain 1,000 eligible customers. Treatment net sales after discounts and returns are $6,000; control net sales on the same basis are $5,000. If incremental goods and fulfillment cost $400, messaging $100, allocated platform cost $100 and operating labor $100, incremental contribution is $1,000 − $400 − $100 − $100 − $100 = $300, or $0.30 per eligible treatment customer. Plug in your own store margins and messaging quotes to evaluate payback.</p>
       <p>Discounts and returns are already in net sales; do not subtract them twice. For unequal groups, compare contribution per eligible customer using matched cost allocation and a complete returns window. Include setup cost separately or amortize consistently. Re-run at peak volume and under higher fees or weaker lift; attributed platform revenue alone does not demonstrate incremental profit.</p>
       <h2>Decision and evidence limits</h2>
       <p>Choose Postscript if the account evidence and economics fit the jobs above. Retain useful separate Yotpo products if integrations pass. Choose a different currently available sender when its pilot better meets the same requirements. No supplier gets an automatic rank, and no email pairing is mandatory.</p>

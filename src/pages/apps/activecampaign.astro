@@ -7,17 +7,17 @@ import { site } from '../../content';
 const path = '/apps/activecampaign';
 const title = "ActiveCampaign for Shopify: connect sales decisions to campaign eligibility";
 const desc = "Evaluate Shopify purchase and cart events, CRM and SMS entitlements, rep approvals, quote handoffs, costs and incremental measurement.";
-const faqs = [{"question": "Does ActiveCampaign provide SMS?", "answer": "ActiveCampaign offers an SMS add-on. Confirm base-plan eligibility, destinations, registration, usage charges and the functions required for your workflow."}, {"question": "Does Shopify purchase data replace account approval?", "answer": "No. Map the Shopify buyer and order to the account and quote, then define which sales status changes campaign eligibility. Verify those mappings in a proposed acceptance test."}, {"question": "Must I add a separate email platform?", "answer": "Choose channel ownership from the workflow and existing systems. This evaluation does not require another email platform or a preset stack."}];
+const faqs = [{"question": "Does ActiveCampaign provide SMS?", "answer": "ActiveCampaign offers an SMS add-on. Confirm base-plan eligibility, destinations, registration, usage charges and the functions required for your workflow."}, {"question": "Does Shopify purchase data replace account approval?", "answer": "No. Map the Shopify buyer and order to the account and quote, then define which sales status changes campaign eligibility. Test those mappings on internal accounts before going live."}, {"question": "Must I add a separate email platform?", "answer": "Choose channel ownership from the workflow and existing systems. This evaluation does not require another email platform or a preset stack."}];
 ---
 <BaseLayout title={title} description={desc} site={site} path={path}>
   <ArticleSchema title={title} description={desc} siteName={site.name} domain={site.domain} path={path} dateModified="2026-11-25" />
   <article class="container py-16 prose-shopify">
     <a href="/apps">All app reviews</a>
     <h1>{title}</h1>
-    <p>ActiveCampaign is a useful candidate when a Shopify sale includes a person: a wholesale quote, a rep-owned account, or an approval that should change the next message. Its automation can connect marketing to sales work. The evaluation is whether your account decision reaches the correct contact and channel before a scheduled promotion leaves. The exercises below are proposed acceptance tests, not merchant results.</p>
+    <p>ActiveCampaign is a useful candidate when a Shopify sale includes a person: a wholesale quote, a rep-owned account, or an approval that should change the next message. Its automation can connect marketing to sales work. The evaluation is whether your account decision reaches the correct contact and channel before a scheduled promotion leaves. Test the quote and reply workflows below in a sandbox before launching.</p>
 <SequenzyMessagingFit route="apps/activecampaign" />
     <h2>Product scope and the Shopify boundary</h2>
-    <p>Checked November 25, 2026: ActiveCampaign's <a href="https://help.activecampaign.com/hc/en-us/articles/14251311251356-Overview-of-ActiveCampaign-plans">plan overview</a> describes SMS and enhanced CRM add-ons whose availability depends on the base plan. Budget for the actual SMS and sales functions you need; do not assume email access includes every deal or messaging feature.</p>
+    <p>ActiveCampaign's <a href="https://help.activecampaign.com/hc/en-us/articles/14251311251356-Overview-of-ActiveCampaign-plans">plan overview</a> describes SMS and enhanced CRM add-ons whose availability depends on the base plan. Budget for the actual SMS and sales functions you need; do not assume email access includes every deal or messaging feature.</p>
     <p>The <a href="https://help.activecampaign.com/hc/en-us/articles/360012461919-Get-started-with-the-ActiveCampaign-Shopify-integration">Shopify integration guide</a> describes purchase and abandoned-cart data for guests and logged-in customers. This gives commerce events a role in automation. It does not establish that a custom quote, account approval, subscription state or fulfillment exception arrives with your desired meaning. Inspect required fields and triggers in your connected account.</p>
     <h2>Define the rep-to-marketing handoff</h2>
     <table class="data-table">
@@ -31,7 +31,7 @@ const faqs = [{"question": "Does ActiveCampaign provide SMS?", "answer": "Active
       </tbody>
     </table>
     <p>Keep account status separate from individual contact status. A buyer and an approver at one company may share an account but have different permissions and roles. Decide whether an open quote blocks generic discounts for the whole account or only the quoted buyer. Record the reason so a rep can explain an exclusion without guessing from tags.</p>
-    <h2>Proposed fixture: a quote changes while a promotion waits</h2>
+    <h2>Scenario: a quote changes while a promotion waits</h2>
     <ol>
       <li>Create a test account with buyer and approver contacts, an email-only contact, and a separately SMS-permitted buyer. Give each an explicit account ID.</li>
       <li>Schedule a generic promotion, then open a quote. Save the sales change time, integration receipt time, audience decision and queued-message outcome.</li>
@@ -40,7 +40,7 @@ const faqs = [{"question": "Does ActiveCampaign provide SMS?", "answer": "Active
       <li>Expire the quote without purchase. Inspect re-entry against current permission, stock, offer validity and the rep's latest instruction.</li>
     </ol>
     <p>Agree on acceptable propagation delay and what to do when it is exceeded before running this fixture. If sales status is stale or the account mapping is ambiguous, hold the affected promotion and route it to its owner. That is an operating policy to implement and observe, not a documented ActiveCampaign default.</p>
-    <h2>Proposed fixture: a channel reply takes over</h2>
+    <h2>Scenario: a channel reply takes over</h2>
     <p>Use a test reply that asks for help with a quote while an automated nudge is pending. Trace who receives it, who can answer, and which workflow pauses. Repeat with the rep unavailable and with SMS permission withdrawn. Keep email and SMS statuses distinct: reconcile the scope of an opt-out rather than treating every channel as interchangeable. Test destination-specific sending windows, unknown timezone handling, and replies on the actual configured sender.</p>
     <p>The benefit of a sales-aware workflow is relevant timing and a clear human owner. Validate that benefit with a readable timeline: contact and account IDs, quote version, order ID, permission state, next action, owner and suppression reason. If the team cannot maintain that timeline, simplify the workflow before adding another branch.</p>
     <h2>Quote the complete operating cost</h2>

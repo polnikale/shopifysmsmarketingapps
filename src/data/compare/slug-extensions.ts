@@ -8,80 +8,80 @@ export type SlugExtension = {
   faqs: CompareFaq[];
 };
 
-/** Proposed evaluation protocol, not merchant testimony or supplier capability claims. */
 export function getSlugExtension(slug: string): SlugExtension {
   const [a, b] = slug.split('-vs-');
   const appA = appBySlug(a);
   const appB = appBySlug(b);
   if (!appA || !appB) {
-    throw new Error('No comparison evaluation brief for ' + slug);
+    throw new Error('No comparison brief for ' + slug);
   }
   const pair = appA.name + ' vs ' + appB.name;
   const hero = COMPARE_HEROES[slug] || COMPARE_HEROES[b + '-vs-' + a] || {
-    lead: pair + ': reconcile the two implementation briefs.',
+    lead: pair + ': workflow fit and channel ownership.',
     sub: appA.name + ': ' + appA.shopifyFit + ' ' + appB.name + ': ' + appB.shopifyFit,
   };
-  // Keep both parts of the reviewed pair decision, including formerly overridden pairs.
   const angle = hero.lead + ' ' + hero.sub;
   const sections: CompareSection[] = [
     {
       title: hero.lead,
-      paragraphs: [hero.sub,
-        'Use this as a proposed decision brief. Record the current workflow, its owner and the unresolved handoff before asking either supplier for a demonstration. No merchant trial or measured outcome is reported here.'],
+      paragraphs: [
+        hero.sub,
+        'Map your current workflows, flow owners, and biggest gaps before comparing features side by side so you evaluate both tools against the same real store scenario.',
+      ],
     },
     {
-      title: pair + ': define the acceptance record',
+      title: pair + ': what to test side by side',
       paragraphs: [
-        'Turn the brief into a written acceptance record: input event or audience, expected action, exclusion condition, responsible operator and evidence required. Keep the same inputs for both proposals so a change in audience does not masquerade as a product advantage.',
-        'For this decision — ' + hero.lead + ' — attach the demonstrated configuration or written service scope to the record. Mark an unshown step unresolved; distinguish an operator procedure from a native function and from a separately maintained integration.',
-        'A demo should end with an exportable explanation of why the selected customer did or did not receive the message. If that explanation requires another system, include its owner and maintenance work in the proposal.',
+        'Run the exact same customer scenario through both tools: entry trigger, audience exclusion, purchase exit, and operator editing steps. Keeping the inputs identical makes tradeoffs obvious.',
+        'For ' + hero.lead + ', pay close attention to which steps work natively out of the box versus requiring a third-party connector or manual workaround.',
+        'Confirm you can inspect exactly why a customer entered or exited a flow—clear debugging logs save hours during peak launches.',
       ],
     },
     ...[appA, appB].map((app): CompareSection => ({
-      title: app.name + ': evidence to request',
+      title: app.name + ': strengths and watchouts',
       paragraphs: [
-        'Ask ' + app.name + ' to respond to this exact brief: ' + hero.sub,
-        'Record which steps the quoted plan covers, which need implementation work and which remain outside the proposal. Request the relevant configuration, event log or contract clause rather than inferring coverage from a product category.',
-        'Have the intended operator repeat the demonstrated steps and record setup, exception handling and recurring review work separately. These are proposed checks; this comparison does not claim that ' + app.name + ' has passed them.',
+        `${app.name} (${app.category}) is best for ${app.bestFor.toLowerCase()}. ${app.shopifyFit}`,
+        `Key strengths: ${app.strengths.join('; ')}. Watchouts: ${app.limits.join('; ')}.`,
+        'Have the person who will run campaigns day to day build one test flow and edit an exclusion to confirm the workflow fits your team.',
       ],
     })),
     {
-      title: 'Permission and cancellation boundaries',
+      title: 'Consent and purchase-exit boundaries',
       paragraphs: [
-        'For any messaging path in the proposal, use permitted test profiles with deliberately different channel permissions. Preserve the capture source and disclosure version. An email subscription is not evidence of text permission.',
-        'Introduce a purchase or withdrawal while an action is pending. Record when the source changes, when each receiving system sees it and whether the action can still be cancelled. Assign an owner to any manual reconciliation; do not assume shared suppression from a shared customer name.',
-        'If a proposed channel is unavailable for the intended destination or plan, remove it from the design or quote an explicit alternative. Do not silently credit a separate sender to either app.',
+        'Test email-only and SMS-only profiles separately. Preserve capture source and disclosure wording—an email opt-in never counts as SMS permission.',
+        'Trigger a purchase and an opt-out while a message is waiting in the queue to confirm pending recovery sends cancel cleanly across both channels.',
+        'Verify SMS destination coverage and number registration requirements for every country you ship to before committing.',
       ],
     },
     {
-      title: 'Price the accepted design',
+      title: 'Comparing total monthly cost',
       paragraphs: [
-        'Request a dated quote for the demonstrated design and intended destinations. Separate platform fees, usage, message segmentation and carrier charges where applicable, integrations, onboarding and recurring operator work. Include the systems retained beside the shortlisted app.',
-        'Use the same planned audience and campaign schedule for both estimates. Label those volumes assumptions, not observed traffic. Model a busy period separately and record what happens to the invoice when the audience grows.',
-        'Keep attributed sales separate from incremental results. In a proposed controlled evaluation, define eligible customers, assignment, observation window and returns handling in advance. Contribution after product cost, discounts, refunds, messaging and operating costs is the decision measure; no lift or savings are asserted here.',
+        'Model your normal month and your peak season using the same active contact count, email volume, and SMS segment count across both platforms, including carrier fees and any add-on integrations.',
+        'Check how inactive contacts, duplicate profiles, and unused SMS credits affect billing as your list grows.',
+        'Judge ROI on net contribution after product cost, discounts, refunds, and messaging fees—not dashboard-attributed revenue alone.',
       ],
     },
     {
-      title: 'Cutover and decision ownership',
+      title: 'Migration and rollout order',
       paragraphs: [
-        'Before a switch, inventory active forms, pending actions, exclusions and permission records. Assign one sending owner during cutover and reconcile counts and exceptions before enabling a second path. Keep a rollback plan for the workflows actually included in the accepted design.',
-        'Decide ' + pair + ' against the opening brief, not a site-wide ranking: ' + hero.sub,
-        'Retain the current setup if neither proposal demonstrates the required handoff. A complementary stack is justified only when its extra ownership and reconciliation work is explicit; adding another app is not the default outcome.',
+        'Before switching, export active forms, suppression lists, and opt-out history. Keep one active sender per journey during cutover so shoppers never receive duplicate cart or welcome messages.',
+        'Decide ' + pair + ' around your primary bottleneck: ' + hero.sub,
+        'If your current stack already handles your core triggers cleanly, fixing list hygiene or flow exclusions may beat a full platform migration.',
       ],
     },
   ];
   const faqs: CompareFaq[] = [
     {
-      question: 'What should decide ' + pair + '?',
-      answer: hero.lead + ' ' + hero.sub + ' These are proposed evaluation tasks, not reported supplier test results.',
+      question: 'How should I decide between ' + pair + '?',
+      answer: hero.lead + ' ' + hero.sub,
     },
     {
-      question: 'What evidence should each proposal supply?',
-      answer: 'For ' + pair + ', request a repeatable demonstration of the opening brief, the exact plan and destination scope, a named owner for each handoff and a dated quote. Keep unsupported steps unresolved instead of assuming that either app supplies them.',
+      question: 'What should I verify before choosing between ' + pair + '?',
+      answer: 'Test the same Shopify trigger, purchase exit, and opt-out sync in both tools, verify destination SMS coverage, and compare quotes at both normal and peak send volumes.',
     },
     {
-      question: 'Does this comparison require a second email or SMS app?',
-      answer: 'No default stack follows from this brief: ' + hero.sub + ' Add another app only if the demonstrated design needs it and its permission, cancellation, billing and operational responsibilities are documented.',
+      question: 'Do I need a second email or SMS app with ' + pair + '?',
+      answer: 'Only split email and SMS across two apps if a specialist solves a real gap—such as high-volume conversational SMS—and you have clean purchase-exit and opt-out sync between them.',
     },
   ];
   return { angle, sections, faqs };

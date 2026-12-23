@@ -11,7 +11,7 @@ const desc = 'Evaluate Firepush web push through browser permissions, purchase e
   <ArticleSchema title={title} description={desc} siteName={site.name} domain={site.domain} path={path} />
   <section class="container py-16">
     <a class="link" href="/apps">← App procurement directory</a>
-    <p class="badge mt-6">Operating review · checked November 25, 2026</p>
+    <p class="badge mt-6">Operating review</p>
     <h1 class="hero-title mt-5">{title}</h1>
     <p class="mt-6 text-xl leading-9">{desc}</p>
   </section>
@@ -20,7 +20,7 @@ const desc = 'Evaluate Firepush web push through browser permissions, purchase e
     <h2>Current web push scope and separate sender ownership</h2>
     <p>The <a class="link" href="https://getfirepush.com/">current Firepush product page</a> presents web push automations for welcome, cart recovery, price changes, stock and order updates. Its <a class="link" href="https://getfirepush.com/web-push-apps-compared/">current channel comparison</a> explicitly states that Firepush sends web push only. Older SMS or email listings and help material do not establish current sending entitlement.</p>
     <p>The operating question is whether Firepush and a separate email or SMS sender can coordinate without confusing permission or doubling reminders. Browser permission applies to a browser context. An SMS subscription belongs to a phone-number permission record. A shopper may qualify for one, both or neither. Do not convert a browser opt-in into permission to text.</p>
-    <h2>A proposed cross-sender permission matrix</h2>
+    <h2>Permissions across two senders</h2>
     <p>The SMS cases below belong to your separately selected texting service, not a current Firepush SMS feature. Validate the handoff and suppression contract between systems; a shared shopper does not prove a supported integration.</p>
     <table class="data-table">
       <thead><tr><th>Test state</th><th>Expected routing rule to configure</th><th>Inspect</th></tr></thead>
@@ -37,7 +37,7 @@ const desc = 'Evaluate Firepush web push through browser permissions, purchase e
     <p>Create a test cart and queue a reminder. Complete the order before the scheduled delivery and inspect whether the reminder is cancelled. Repeat after changing the cart contents, and inspect the destination link so the customer does not land on a stale checkout. If another email or SMS platform also owns cart recovery, pause one path during this rehearsal.</p>
     <p>Choose a primary reminder path for shoppers who permit both channels. If you want a fallback, define what event permits it and when it expires. “Push was not clicked” is not the same as “push was never delivered”; inspect which signals the app exposes before basing escalation on them.</p>
     <h2>Price and stock alerts need an expiry rule</h2>
-    <p>For a proposed price-alert test, change a variant price, queue the alert, then restore the old price before delivery. Record whether the payload and destination still match the live offer. If the app cannot recheck at delivery, choose an operating process that cancels stale campaigns rather than promising a price you can no longer honor.</p>
+    <p>For a price-alert test, change a variant price, queue the alert, then restore the old price before delivery. Record whether the payload and destination still match the live offer. If the app cannot recheck at delivery, choose an operating process that cancels stale campaigns rather than promising a price you can no longer honor.</p>
     <p>Repeat with an unavailable variant and with a customer who purchased after subscribing. Decide whether the alert is still useful for that customer. Avoid invented scarcity: stock or deadline claims should come from a current catalog condition that an operator can verify.</p>
     <h2>Separate service updates from promotions</h2>
     <p>A delivery notification and a sale announcement have different purposes. Map each template to its trigger, permission basis and owner. Confirm which delivery events your installation actually receives before replacing a working order-update process. Have support review the reply path so shoppers with a delivery problem reach a person or a monitored queue.</p>
@@ -50,7 +50,7 @@ const desc = 'Evaluate Firepush web push through browser permissions, purchase e
 
     <h2>Catalog acceptance brief</h2>
     <p>Ask for evidence that the current push installation can handle your permission, purchase-exit and expiry fixtures. For legacy SMS or email records, confirm account access and recovery options with support before disabling an existing sender; do not assume those records or browser subscriptions transfer automatically.</p>
-    <p>This is a proposed evaluation, not an observed merchant test or a claim that the platform passed it. Save the evidence, unresolved exceptions and responsible owner before approving a change.</p>
+    <p>Save the evidence, unresolved exceptions and responsible owner before approving a change.</p>
     <h2>Continue the decision</h2>
     <p>Return to the <a class="link" href="/apps">procurement directory</a> to compare operating requirements. Use the <a class="link" href="/guides/pricing">pricing worksheet</a> for your actual quote and the <a class="link" href="/guides/email-sms-coordination">channel coordination guide</a> when more than one sender remains active.</p>
   </article>

@@ -69,8 +69,8 @@ const desc = 'Plan Black Friday SMS around permission, offer validity, inventory
       <p>Use <a class="link" href="/use-cases/analytics">campaign measurement</a> and <a class="link" href="/guides/pricing">pricing economics</a> to plan the worksheet before choosing volume.</p>
     </div>
     <div class="prose-shopify card mb-8">
-      <h2>Hypothetical scenarios and proposed acceptance fixtures</h2>
-      <p>These are proposed behaviors to test in your own stack, not merchant results or promises that an app implements them.</p>
+      <h2>Store scenarios to test before launch</h2>
+      <p>Test these peak-season edge cases before scheduling Black Friday sends.</p>
       <ol>
         <li><strong>VIP with email permission only:</strong> an eligible VIP has no promotional SMS evidence. Expected: exclude from SMS; evaluate email separately against its permission and exposure rules.</li>
         <li><strong>Offer expires during a sending-window hold:</strong> a queued message becomes eligible to send after its offer expires. Expected: cancel it, with no automatic replacement or deadline extension.</li>

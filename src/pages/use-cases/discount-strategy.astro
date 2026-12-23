@@ -67,8 +67,8 @@ const desc = 'Define eligible offers, protect contribution margin, coordinate ch
       <p>Use an idempotency key for each intended exposure and retain provider acceptance state. A timeout may mean the provider accepted a send; reconcile before retrying rather than sending again on uncertainty. After an outage, re-evaluate the original offer version, expiry, stock, permission, and purchase state. Discard stale queued messages instead of dumping the backlog into a new campaign.</p>
     </div>
     <div class="prose-shopify card">
-      <h2>Proposed acceptance fixtures</h2>
-      <p>These are hypothetical scenarios for a store's implementation review, not merchant results or promises about any app.</p>
+      <h2>Workflow checks before launch</h2>
+      <p>Test these discount-stacking and eligibility cases before launching live promotions.</p>
       <ol>
         <li><strong>Offer version changes:</strong> a queued message references version A; an operator publishes B with a higher threshold. Proposed pass: A is either honored under its documented rules or its send is cancelled, with a recorded decision and no silent substitution.</li>
         <li><strong>Stacking collision:</strong> a qualifying basket already has a loyalty benefit. Proposed pass: checkout applies the configured allowed combination or explains the conflict; the SMS does not promise savings the tested basket cannot receive.</li>

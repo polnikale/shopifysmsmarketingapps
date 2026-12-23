@@ -31,7 +31,7 @@ const desc = 'Evaluate supplement-store messaging with variant, subscription, pa
     </div>
     <div class="prose-shopify card mt-8">
       <h2>Conditional supplier shortlist</h2>
-      <p><a class="link" href="https://postscript.io/">Postscript’s official site</a> lists SMS, email and RCS. Consider its SMS offering if your demonstrated integration can carry variant identity and suppress a pending promotion after an order or complaint. This is a proposed selection test, not a claim that every subscription connector supplies those events.</p>
+      <p><a class="link" href="https://postscript.io/">Postscript’s official site</a> lists SMS, email and RCS. Consider its SMS offering if your demonstrated integration can carry variant identity and suppress a pending promotion after an order or complaint.</p>
       <p><a class="link" href="https://www.omnisend.com/">Omnisend’s official site</a> lists email and SMS. Consider it when the team wants those channels in its evaluation, provided a sandbox proves channel-specific permissions and the required subscription changes reach the sender. Neither listing establishes support for your exact selling plans, destinations or catalog.</p>
 <SequenzyMessagingFit route="for/supplements" />
       <p>Ask each supplier to confirm supplement-category eligibility, destination coverage, sender setup, plan limits, export access and current charges for your use case. Bring the fixtures below to the demo. Compare the observed results and operator workload rather than assuming a rank, revenue threshold or extra platform will solve missing data. See the <a class="link" href="/apps">app directory</a> for further candidates.</p>
@@ -43,8 +43,8 @@ const desc = 'Evaluate supplement-store messaging with variant, subscription, pa
       <p>Order creation, payment, fulfillment and delivery are different facts. Do not claim an item shipped on payment success. Partial fulfillment, a refund, a canceled order or an open delivery issue should block conflicting sales prompts until reconciled. Keep necessary service communication under its own approved policy and channel permissions.</p>
     </div>
     <div class="prose-shopify card mt-8">
-      <h2>Fictional proposed acceptance fixtures</h2>
-      <p>The following stores and events are fictional test inputs, not customer results. Run them in a sandbox with send logs and explicit expected outcomes before enabling the related workflow.</p>
+      <h2>Workflow checks before rollout</h2>
+      <p>Run them in a sandbox with send logs and explicit expected outcomes before enabling the related workflow.</p>
       <ul>
         <li><strong>Arena Pantry, flavor restock:</strong> a customer requests vanilla in a particular pack size; only chocolate returns to stock. Expect no vanilla alert. When the requested variant becomes sellable, recheck stock, destination and permission at dispatch. Replayed inventory events must not duplicate the alert.</li>
         <li><strong>Harbor Nutrition, subscription change:</strong> a customer moves a renewal, then skips that cycle while an old reminder waits. Expect the old reminder canceled and no replacement sales prompt based on the superseded date. A different active contract on the profile must remain distinct.</li>

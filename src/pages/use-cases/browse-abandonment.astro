@@ -54,8 +54,8 @@ const desc = 'Evaluate browse-abandonment messaging through permission, identity
       <p>After an outage, replay events into a non-sending reconciliation path first. Apply purchases, withdrawals, identity corrections and support exits before considering still-valid jobs. Inspect event age and stale mappings, bound the recovery cohort, and enable a stop switch for abnormal queue age or suppression failures. Recovery should restore present eligibility, not empty a backlog into subscribers' phones.</p>
     </div>
     <div class="prose-shopify card mt-8">
-      <h2>Proposed acceptance fixtures</h2>
-      <p>These scenarios are explicitly hypothetical proposed acceptance fixtures, not merchant results or claims that any app already implements the controls.</p>
+      <h2>Workflow checks before launch</h2>
+      <p>Test these browse-abandonment edge cases before turning live reminders on.</p>
       <ol>
         <li><strong>Anonymous research:</strong> a visitor views a product several times with tracking allowed but no verified messaging destination. Expected: no SMS job; later identification requires a fresh eligibility decision.</li>
         <li><strong>Shared tablet:</strong> a permitted subscriber's device switches accounts. Expected: conflicting identity suspends personalization; no transfer of the first account's permission to the second.</li>

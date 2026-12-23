@@ -17,7 +17,7 @@ const faqs = [{"question": "Is AfterShip Email only a shipment notification tool
     <p>AfterShip Email is worth evaluating for behavior-based marketing when your team also needs to coordinate with the order journey. A shipment update, a return and a promotional follow-up can concern the same buyer while serving different purposes. The useful decision is who owns each event and which message should wait. This page proposes fixtures and a cost model; it reports no performed merchant trial or conversion result.</p>
 <SequenzyMessagingFit route="apps/aftership-email" />
     <h2>Marketing capabilities and product entitlements</h2>
-    <p>Checked November 25, 2026: <a href="https://www.aftership.com/pricing/email">AfterShip Email's plan page</a> lists a marketing email flow builder and product recommendations. <a href="https://www.aftership.com/pricing/sms">AfterShip SMS</a> has its own pricing page and describes SMS automation. These support evaluating both marketing channels; an Email subscription is not evidence of every SMS entitlement.</p>
+    <p><a href="https://www.aftership.com/pricing/email">AfterShip Email's plan page</a> lists a marketing email flow builder and product recommendations. <a href="https://www.aftership.com/pricing/sms">AfterShip SMS</a> has its own pricing page and describes SMS automation. These support evaluating both marketing channels; an Email subscription is not evidence of every SMS entitlement.</p>
     <p>The <a href="https://www.aftership.com/pricing">AfterShip product pricing overview</a> presents product-specific plans, including Tracking and Returns. Tracking's shipment notifications and Returns' service workflow should be scoped separately from marketing flows. Ask which products, integrations, usage allowances and seats your quote includes. Sharing the AfterShip brand does not establish a shared trigger, synchronized suppression or bundled contract.</p>
     <h2>Give each message a purpose and an owner</h2>
     <table class="data-table">
@@ -31,7 +31,7 @@ const faqs = [{"question": "Is AfterShip Email only a shipment notification tool
       </tbody>
     </table>
     <p>Use order and shipment identities rather than a single customer-level delivered flag. One order can split into parcels; one customer can have an unresolved order and a completed one. Write down whether your marketing rule is tied to an order line, an entire order or the customer. Keep unknown status distinct from delivered.</p>
-    <h2>Proposed fixture: split shipment and a queued cross-sell</h2>
+    <h2>Scenario: split shipment and a queued cross-sell</h2>
     <ol>
       <li>Create a test order with two shipments. Schedule a marketing follow-up using the trigger actually available in your account; record its source and payload.</li>
       <li>Mark one parcel delivered and leave the other in transit. Inspect whether the intended order-line rule permits entry. Do not infer whole-order completion from one parcel.</li>
@@ -40,7 +40,7 @@ const faqs = [{"question": "Is AfterShip Email only a shipment notification tool
       <li>Resolve the exception and inspect deliberate re-entry. Save the event version, eligibility reason and resulting message count.</li>
     </ol>
     <p>If the required shipment event is unavailable in the marketing account, identify the connector and owner that would supply it, or choose a simpler trigger with an honest message. Do not label a purchase-triggered flow as delivery-triggered. Agree on tolerated delay and a fallback when service state cannot be read.</p>
-    <h2>Proposed fixture: return, refund and permission changes</h2>
+    <h2>Scenario: return, refund and permission changes</h2>
     <p>Start with a delivered test order and a pending recommendation. Request a return for one line, then exercise exchange, partial refund and closed-without-refund outcomes. Inspect whether the chosen rule suppresses the affected product, the whole order or all marketing, and whether it preserves essential service communication. These are merchant policy choices to test, not asserted default behaviors.</p>
     <p>Repeat with email-only, SMS-only, both-channel and opted-out test profiles. Withdraw SMS permission after scheduling and inspect the final dispatch decision. A service update and a promotional text need separate purpose and permission checks. Test configured sending windows and unknown recipient timezone handling; a carrier status does not establish when marketing may send.</p>
     <h2>Coordinate flows without multiplying messages</h2>

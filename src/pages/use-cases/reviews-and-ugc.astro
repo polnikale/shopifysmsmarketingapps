@@ -67,8 +67,8 @@ const desc = 'Plan neutral review requests around delivered items, customer iden
       <p>Keep failed event joins, missing recipient identities, unresolved delivery contents, and sender failures in separate queues. Assign an owner, expiry, reason, and reconciliation log. Recover in bounded batches after checking current state and campaign capacity. Expired requests should close rather than send weeks later. A new purchase can create a new episode without reviving a closed request for the previous item.</p>
     </div>
     <div class="prose-shopify card mt-8">
-      <h2>Hypothetical scenarios and proposed acceptance fixtures</h2>
-      <p>These are proposed acceptance fixtures for a store's implementation, not merchant results or claims about any vendor.</p>
+      <h2>Store scenarios to test before launch</h2>
+      <p>Test these review-request and UGC permission edge cases before launching.</p>
       <ol>
         <li><strong>Split order:</strong> a mug is delivered while a blanket remains unshipped. Expect only the mug episode to become eligible after its use interval; no blanket review link.</li>
         <li><strong>Gift purchase:</strong> the payer has SMS permission but the shipping recipient does not. Expect no recipient text and no claim that the payer used the product.</li>

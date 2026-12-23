@@ -6,7 +6,7 @@ import { site } from '../../content';
 
 const path = '/for/pet-products';
 const title = 'Shopify SMS apps for pet stores: replenishment and launch checks';
-const desc = 'Evaluate SMS software for pet-product replenishment, subscription exclusions, variant waitlists, and support routing with proposed acceptance tests.';
+const desc = 'Evaluate SMS software for pet-product replenishment, subscription exclusions, variant waitlists, and support routing with pre-launch workflow checks.';
 ---
 
 <BaseLayout title={title} description={desc} site={site} path={path}>
@@ -30,15 +30,15 @@ const desc = 'Evaluate SMS software for pet-product replenishment, subscription 
 <SequenzyMessagingFit route="for/pet-products" />
       <p>These are conditional evaluation paths, not ranked winners or pet-store results. Official supplier pages confirm broad channel scope. Ask each candidate to demonstrate your integration, destination support, plan access, and quoted cost before choosing.</p>
       <ul>
-        <li><a class="link" href="/apps/postscript">Postscript</a> is a candidate for a focused SMS reorder or restock program. Its <a class="link" href="https://postscript.io/">official site</a> lists SMS and email among its channels. Test exact product matching and stale-event handling; do not assume the proposed workflow is included or that a separate email tool is required.</li>
+        <li><a class="link" href="/apps/postscript">Postscript</a> is a candidate for a focused SMS reorder or restock program. Its <a class="link" href="https://postscript.io/">official site</a> lists SMS and email among its channels. Test exact product matching and stale-event handling; confirm exact workflow support in your plan or that a separate email tool is required.</li>
         <li><a class="link" href="/apps/klaviyo">Klaviyo</a> is worth evaluating when the same team wants to coordinate product-education email and SMS reminders. Its <a class="link" href="https://www.klaviyo.com/products/sms-marketing">official product site</a> lists email and SMS. Require a demonstration using your subscription status changes and purchase exits.</li>
         <li><a class="link" href="/apps/omnisend">Omnisend</a> is another candidate for a shared email and SMS operating calendar. Its <a class="link" href="https://www.omnisend.com/">official site</a> lists both channels. Evaluate whether your operator can maintain product exclusions, customer preferences, and reply routing in the proposed setup.</li>
       </ul>
       <p>Keep an existing email system if it already serves your needs and the proposed SMS connection passes the same checks. Compare integration effort and ongoing maintenance alongside fees; monthly store revenue alone does not determine a suitable stack.</p>
     </div>
     <div class="prose-shopify card mt-8">
-      <h2>Fictional acceptance fixtures for a pet catalog</h2>
-      <p>These are proposed tests with test profiles and nonproduction messages, not merchant case studies, completed pilots, or claims that an app supports every step.</p>
+      <h2>Workflow checks for a pet catalog</h2>
+      <p>Run these checks with internal profiles before enabling live reminders.</p>
       <ul>
         <li><strong>A bag-size reorder:</strong> create separate purchases of two bag sizes and a customer-selected reminder preference. Pass only if the proposed reminder uses the correct SKU and preference, skips a later purchase, and offers a way to pause. Do not calculate a feeding schedule or assert the pet is about to run out from order history alone.</li>
         <li><strong>An active subscription:</strong> queue a one-time reorder prompt, then activate, skip, pause, and cancel a test subscription in separate runs. Pass only if each state follows the documented eligibility policy and the active renewal does not collide with a duplicate reorder promotion. Keep service notifications and promotional permission rules distinct.</li>

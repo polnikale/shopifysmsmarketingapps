@@ -70,8 +70,8 @@ const desc = 'Plan post-purchase SMS around payment, delivery, recipient permiss
       <p>Cross-sells need a separate decision: compatible retained item, available stock, no pending exchange that changes compatibility, and an audience whose permission covers the offer. Suppress products already bought or supplied by an active subscription. A subsequent purchase exits that offer queue. Do not attach a discount by default; compare the incremental contribution with a no-offer alternative. See <a class="link" href="/use-cases/reviews-and-ugc">review planning</a> and <a class="link" href="/use-cases/replenishment">replenishment</a>.</p>
     </div>
     <div class="prose-shopify card mt-8">
-      <h2>Hypothetical proposed acceptance fixtures</h2>
-      <p>These scenarios describe proposed operating checks, not merchant case studies or observed outcomes. Agree on the expected behavior with fulfillment, support, and channel owners before turning on a journey.</p>
+      <h2>Store scenarios to test before launch</h2>
+      <p>Confirm these post-purchase edge cases with fulfillment and support before launching. Agree on the expected behavior with fulfillment, support, and channel owners before turning on a journey.</p>
       <ol>
         <li><strong>Pending payment:</strong> an order-created event arrives with an uncaptured authorization. Expect no “payment received” text and no paid-customer promotion until the relevant current state qualifies.</li>
         <li><strong>Two parcels:</strong> one of two line groups arrives. Expect education only for those delivered items; no whole-order review request while the second parcel is unresolved.</li>

@@ -65,7 +65,7 @@ const faqs = [
 ]} /></div>
     <article class="prose-shopify mt-12 max-w-4xl">
       <h2>What the current evidence supports</h2>
-      <p>Checked November 25, 2026: the <a class="link" href="https://email-and-sms.yotpo.com/">Yotpo lifecycle notice</a> says the SMS application is decommissioned and its dashboard and background services are inactive. The <a class="link" href="https://www.yotpo.com/blog/email-sms-migration-partners/">2025 migration announcement</a> scheduled Email and SMS deprecation for December 31, 2025. Historical migration recommendations do not establish current access, export availability or sender portability.</p>
+      <p>the <a class="link" href="https://email-and-sms.yotpo.com/">Yotpo lifecycle notice</a> says the SMS application is decommissioned and its dashboard and background services are inactive. The <a class="link" href="https://www.yotpo.com/blog/email-sms-migration-partners/">2025 migration announcement</a> scheduled Email and SMS deprecation for December 31, 2025. Historical migration recommendations do not establish current access, export availability or sender portability.</p>
       <p><a class="link" href="https://www.marsello.com/shopify">Marsello’s Shopify page</a> describes loyalty and marketing across eCommerce and connected POS sites. Its <a class="link" href="https://help.marsello.com/how-do-i-connect-my-shopify-site-to-marsello-marsello-help-center">connection documentation</a> describes syncing customers and purchases from enabled sites. Confirm your POS version, sites, market, plan and sender requirements directly. Integration scope is not proof that your historical records will reconcile.</p>
       <div class="overflow-x-auto"><table class="data-table">
         <thead><tr><th>Decision</th><th>Marsello evaluation</th><th>Former Yotpo Email &amp; SMS estate</th></tr></thead>
@@ -82,8 +82,8 @@ const faqs = [
       <p>Marsello’s <a class="link" href="https://help.marsello.com/how-do-customers-join-my-marsello-database-marsello-help-center">customer joining documentation</a> distinguishes loyalty membership from marketing preferences and notes POS customers need to opt in. Carry source, timestamp, disclosure version, channel and subsequent opt-out evidence into the decision record. Missing evidence means no promotional eligibility until resolved. Preserve email and SMS exclusions with their proper scope; membership and purchase history cannot replace permission.</p>
       <p>Use Shopify order IDs, source site, payment and refund state as order truth. Test out-of-order delivery, a delayed POS sync and purchase during a cart delay. Recheck eligibility just before dispatch and cancel relevant purchase reminders across senders. Key deduplication by source event, customer and message purpose; acknowledge a retry without sending twice.</p>
       <p>Inventory former campaign schedules, flow delays, webhook subscriptions, middleware retries and exported audience jobs. Mark each retired, replaced or quarantined with an owner. The inactive Yotpo service does not prove that external middleware has no queued work. Do not replay a stale cart queue into the new sender. Record a cutover boundary and verify the new sender is the sole owner of each active journey.</p>
-      <h2>Proposed merchant fixtures</h2>
-      <p>These fictional scenarios preserve distinct campaign jobs for acceptance testing. They are proposed fixtures, not customer results, benchmarks or platform capability claims.</p>
+      <h2>Example store situations</h2>
+      <p>Use these store scenarios to test how each platform handles loyalty, inventory, and suppression rules.</p>
 <h3>Ridge Run Coffee</h3>
 <p>Suppress active subscribers from a flash offer; a subscription renewal and an ordinary order must produce the correct separate exclusions.</p>
 <h3>Arena Energy</h3>

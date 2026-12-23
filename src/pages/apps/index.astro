@@ -5,7 +5,7 @@ import ArticleSchema from '../../components/ArticleSchema.astro';
 import { APPS } from '../../data/apps';
 import { site } from '../../content';
 const title = 'Shopify messaging apps: procurement directory';
-const desc = 'Compare channel scope, operating requirements and proposed acceptance checks across current suppliers and historical migration records.';
+const desc = 'Compare Shopify SMS and email apps by channel coverage, workflow fit, and pricing.';
 const path = '/apps';
 const apps = [...APPS].sort((a, b) => a.name.localeCompare(b.name));
 const legacy = new Set(['yotpo-email-sms', 'smsbump']);
@@ -16,7 +16,7 @@ const legacy = new Set(['yotpo-email-sms', 'smsbump']);
     <p class="badge">Supplier selection · no numerical ranking</p>
     <h1 class="hero-title mt-5">{title}</h1>
     <p class="mt-6 max-w-3xl text-xl leading-9">{desc}</p>
-    <p class="mt-5 max-w-3xl leading-8">Start with the job and channel you need, then ask suppliers to demonstrate the relevant workflow. Alphabetical order below is navigation, not an assessment of quality. Catalog exercises are proposed acceptance checks; this directory does not report merchant trials, measured lift or independent product scores.</p>
+    <p class="mt-5 max-w-3xl leading-8">Start with the job and channel you need, then ask suppliers to demonstrate the relevant workflow. Start with the workflow you want to improve, then open each app profile to compare strengths, limits, and Shopify fit.</p>
   </section>
   <section class="container pb-12 prose-shopify">
     <h2>Choose a procurement path</h2>
@@ -57,7 +57,7 @@ const legacy = new Set(['yotpo-email-sms', 'smsbump']);
   </section>
   <section class="container pb-12" id="acceptance-briefs">
     <h2 class="font-serif text-3xl font-black">Take a concrete exercise to each supplier</h2>
-    <p class="mt-4 leading-8">These briefs expose the catalog's actual proposed evaluation jobs. They are not quality scores or evidence of a completed test. For legacy messaging records, use the exercise with the destination provider or recovered account data.</p>
+    <p class="mt-4 leading-8">Use these profiles to compare channel scope and Shopify fit across active apps and legacy migration records. For legacy messaging records, use the exercise with the destination provider or recovered account data.</p>
     <div class="grid gap-6 mt-8 md:grid-cols-2">
       {apps.map((app) => (
         <article class="card" id={`brief-${app.slug}`}>

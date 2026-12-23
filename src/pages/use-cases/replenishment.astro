@@ -70,8 +70,8 @@ const desc = 'Plan replenishment reminders around order-line quantities, uncerta
       <p>Use the <a class="link" href="/guides/consent">consent guide</a>, <a class="link" href="/guides/quiet-hours">recipient timing guide</a> and <a class="link" href="/guides/campaign-restraint">campaign restraint guide</a> to design controls. Review applicable requirements for your destinations; a workflow checklist does not establish legal compliance.</p>
     </div>
     <div class="prose-shopify card">
-      <h2>Hypothetical scenarios and proposed acceptance fixtures</h2>
-      <p>These are proposed operating tests, not merchant results or supplier guarantees.</p>
+      <h2>Store scenarios to test before launch</h2>
+      <p>Test these replenishment edge cases before launching automated reorder alerts.</p>
       <ul>
         <li><strong>Quantity change:</strong> a coffee buyer receives two equal bags rather than one. Under a hypothetical one-bag-per-20-days assumption, estimated coverage is 40 days. Keep a range around that assumption; a household change invalidates it. The old one-bag job must not survive.</li>
         <li><strong>Partial refund:</strong> three refill units were ordered, one was refunded before fulfillment and two arrived. Seed two units, not three; a later replacement triggers reconciliation rather than a duplicate episode.</li>
@@ -93,7 +93,7 @@ const desc = 'Plan replenishment reminders around order-line quantities, uncerta
     <div class="prose-shopify card">
       <h2>Evaluate the implementation before choosing a sender</h2>
       <p>A unified email/SMS setup can fit when one owner can enforce shared episode state and cross-channel exits. Separate senders can fit when a central service owns estimates, suppression and send claims. Either design needs demonstrated variant mapping, version checks, subscription reconciliation and recovery behavior. A replenishment template alone does not prove these controls exist.</p>
-      <p>Use <a class="link" href="/apps/postscript">Postscript</a>, <a class="link" href="/apps/attentive">Attentive</a>, <a class="link" href="/apps/klaviyo">Klaviyo</a>, <a class="link" href="/apps/omnisend">Omnisend</a> and <a class="link" href="/apps/sequenzy">Sequenzy</a> reviews as evaluation starting points. Require the proposed fixtures to work with your integration and current plan; these links are not a capability ranking. Price the actual recipient mix and integration effort with the <a class="link" href="/guides/pricing">cost worksheet</a>.</p>
+      <p>Use <a class="link" href="/apps/postscript">Postscript</a>, <a class="link" href="/apps/attentive">Attentive</a>, <a class="link" href="/apps/klaviyo">Klaviyo</a>, <a class="link" href="/apps/omnisend">Omnisend</a> and <a class="link" href="/apps/sequenzy">Sequenzy</a> reviews as evaluation starting points. Test your core replenishment and subscription exits in your shortlisted platform before migrating. Price the actual recipient mix and integration effort with the <a class="link" href="/guides/pricing">cost worksheet</a>.</p>
       <p>Keep <a class="link" href="/use-cases/back-in-stock">back-in-stock</a> demand separate from consumption estimates, and coordinate with <a class="link" href="/use-cases/post-purchase">post-purchase service</a> and <a class="link" href="/use-cases/winback">winback</a>. A buyer who has not reordered may still have plenty left.</p>
     </div>
   </section>

@@ -38,7 +38,7 @@ const desc = 'Design a welcome series around signup purpose, channel permission,
       <h2>Give each message a reason to exist</h2>
       <p>Start with the capture promise: deliver the requested resource or explain an eligible offer and its actual terms. Product education can follow when it answers a plausible first-purchase question, such as sizing, compatibility, ingredients or returns. Let the subscriber choose interests where useful instead of inferring a personal need from a gift order.</p>
       <p>Use email when the permitted message needs space for comparison or instructions. Consider an SMS step only when its own permission and a concise, timely purpose justify the interruption. Do not reproduce every email as a text. Choose delays and a journey expiry from the buying decision and the signup promise; there is no universal number of steps or waiting period.</p>
-      <p>A store selling equipment may test a compatibility explanation before an offer reminder. A gift-led store may ask whether the shopper wants gifting ideas or products for themselves. These are possible content choices, not observed performance results. If a step adds no new decision help, remove it.</p>
+      <p>A store selling equipment may test a compatibility explanation before an offer reminder. A gift-led store may ask whether the shopper wants gifting ideas or products for themselves. If a step adds no new decision help, remove it.</p>
       <h3>Make the offer enforceable</h3>
       <p>Store an offer version with eligibility, product exclusions, minimum spend, combination rules, redemption limit, currency and an unambiguous expiry with timezone. Check that the checkout can enforce those terms. Do not describe a code as personal or single-use unless its implementation supports that promise.</p>
       <p>Separate permission to receive marketing from eligibility for a discount. An existing buyer can request useful updates while being ineligible for a first-order offer. Explain that distinction at capture. If the advertised benefit cannot be honored, pause the affected entry path and resolve the promise; quietly replacing it with a weaker offer creates a different expectation.</p>
@@ -58,8 +58,8 @@ const desc = 'Design a welcome series around signup purpose, channel permission,
       <p>After an outage, reconcile purchase and withdrawal events before releasing any backlog. Re-evaluate each unsent step against current state; skip expired messages and avoid a burst of accumulated steps. If the sender times out after accepting a request, check its delivery record or supported deduplication mechanism before retrying. An uncertain delivery is not proof that nothing was sent. If suppression state cannot be trusted, hold marketing until reconciliation finishes.</p>
     </div>
     <div class="prose-shopify card mb-8">
-      <h2>Proposed acceptance fixtures</h2>
-      <p>Every scenario below is hypothetical: a proposed acceptance fixture for a welcome design, not a merchant case study or a reported result.</p>
+      <h2>Workflow checks before launch</h2>
+      <p>Test these welcome-series edge cases before activating live sends.</p>
       <ol>
         <li><strong>Newsletter email only:</strong> a person requests email updates and supplies no SMS permission. Expected: eligible email enrollment only; no text is scheduled.</li>
         <li><strong>Confirmation pending:</strong> a signup awaits the required confirmation. Expected: the confirmation request can proceed under the approved process; promotional steps remain blocked until the required state is reached.</li>
@@ -81,7 +81,7 @@ const desc = 'Design a welcome series around signup purpose, channel permission,
     <div class="prose-shopify card">
       <h2>Choose software against the welcome contract</h2>
       <p>A shared email and SMS workspace can fit if it preserves separate channel permission and resolves collisions. Separate senders can fit if the team can synchronize exits and inspect queued jobs across them. A simple email welcome can fit when the request and content are email-led. Select a setup whose actual behavior matches your entry, offer and recovery rules.</p>
-      <p>Ask shortlisted providers to demonstrate pending confirmation, existing-buyer exclusion, offer-version retirement, purchase and withdrawal races, and ambiguous retry handling using your proposed fixtures. Verify current capabilities, limits and costs with the provider before committing. Use the <a class="link" href="/apps">app directory</a>, <a class="link" href="/guides/pricing">cost worksheet</a> and <a class="link" href="/guides/email-sms-coordination">channel coordination guide</a> to frame that evaluation.</p>
+      <p>Ask shortlisted providers to demonstrate pending confirmation, existing-buyer exclusion, offer-version retirement, purchase and withdrawal races, and ambiguous retry handling on internal test profiles. Verify current capabilities, limits and costs with the provider before committing. Use the <a class="link" href="/apps">app directory</a>, <a class="link" href="/guides/pricing">cost worksheet</a> and <a class="link" href="/guides/email-sms-coordination">channel coordination guide</a> to frame that evaluation.</p>
     </div>
   </section>
 </BaseLayout>

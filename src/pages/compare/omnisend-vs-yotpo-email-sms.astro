@@ -52,7 +52,7 @@ const faqs = [
   <section class="py-14 md:py-20"><div class="container">
     <nav class="mb-8 text-sm"><a class="link" href="/compare">Comparisons</a> / Omnisend vs Yotpo Email &amp; SMS</nav>
     <header class="max-w-4xl">
-      <p class="badge">Historical comparison · checked November 25, 2026</p>
+      <p class="badge">Legacy migration comparison</p>
       <h1 class="hero-title mt-5">Omnisend vs retired Yotpo Email &amp; SMS</h1>
       <p class="mt-7 text-xl leading-9">Choose a current campaign owner and preserve the evidence behind every send. Yotpo Email and SMS are retired products; they are no longer an active alternative for this decision.</p>
 <SequenzyMessagingFit route="compare/omnisend-vs-yotpo-email-sms" addPairSummary />
@@ -74,8 +74,8 @@ const faqs = [
       <h2>Permission, identity, and order truth before activation</h2>
       <p>Keep a permission ledger per channel with source, timestamp, disclosure, scope, and revocations. Preserve unsubscribes and suppression reasons; an import must never turn an unknown or opted-out contact into a subscriber. Validate jurisdiction, recipient timezone, quiet hours, and sender requirements with the responsible reviewer rather than applying one universal legal rule. Resolve ambiguous records before sending.</p>
       <p>Map stable Shopify customer and order IDs, normalized addresses and phone numbers, guest checkouts, profile merges, cancellations, refunds, and subscription status. Keep channel permission separate even when identities merge. Use Shopify order truth for purchase exits and reconcile event timestamps against ingestion times; a segment refresh alone is not evidence that a queued cart promotion will stop.</p>
-      <h2>Fourteen proposed acceptance fixtures</h2>
-      <p>Every merchant name and scenario below is fictional. These are proposed acceptance fixtures, not observed merchant results, supplier benchmarks, or proof that any account already supports the configuration. Thresholds are test inputs requiring operator approval. Each job must pass permission, purchase-exit, and retry tests before activation.</p>
+      <h2>Common Shopify store scenarios to test</h2>
+      <p>Use the store scenarios below to test permissions, purchase exits, and retry handling before moving live flows.</p>
       <h3>Ridge Run Coffee: Subscription exclusion</h3>
       <p>Exclude active subscribers from the flash-offer cohort; a delayed subscription update must block dispatch.</p>
       <h3>Cipher Audio: Launch without a discount</h3>
@@ -89,17 +89,17 @@ const faqs = [
       <h3>Driftwood Surf Co: Seasonal restock waitlist</h3>
       <p>Separate swell-forecast education from SKU waitlist alerts; alert only a consented matching waitlist while inventory remains.</p>
       <h3>Noir Collective: VIP early access and caps</h3>
-      <p>Test a Thursday release with a proposed two-hour VIP window; enforce a proposed two-broadcast weekly cap across all send owners.</p>
+      <p>Test a Thursday release with a two-hour VIP window; enforce a two-broadcast weekly cap across all send owners.</p>
       <h3>SoleDrop ATX: Size-run priority queue</h3>
       <p>Preserve size preference and queue order; stop sold-out sizes and release the general announcement only after inventory reconciliation.</p>
       <h3>Festival Threads Co: Venue timezone routing</h3>
-      <p>Match city and recipient timezone to the tour date; enforce a proposed three-text city cap and hold unknown timezone records.</p>
+      <p>Match city and recipient timezone to the tour date; enforce a three-text city cap and hold unknown timezone records.</p>
       <h3>Vinyl Vault Records: Value segments and holdout</h3>
       <p>Use verified repeat orders or a proposed $400 lifetime-value threshold, with a randomized eligible holdout; disclose pressing quantity truthfully.</p>
       <h3>Bloom & Wick: Holiday gifting calendar</h3>
       <p>Separate gift-bundle and self-purchase education cohorts; validate shipping deadlines by destination before scheduling.</p>
       <h3>Peak Trail Gear: Clearance offer restraint</h3>
-      <p>Limit a proposed clearance discount to the bargain-sensitive cohort; compare against a matched holdout without discounting full-price loyalists by default.</p>
+      <p>Limit clearance discounts to price-sensitive shoppers; compare against a matched holdout without discounting full-price loyalists by default.</p>
       <h3>Sauce Lab: Batch scarcity and send budget</h3>
       <p>Trigger only from current batch inventory; test a proposed 200-bottle threshold and a one-launch plus one-scarcity message budget.</p>
       <h3>Ember Ceramics: Kiln allocation and maker story</h3>

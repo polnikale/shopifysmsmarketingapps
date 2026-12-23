@@ -54,8 +54,8 @@ const desc = 'Define observed customer contribution, keep predictions separate, 
       <p>Refresh on a documented schedule and on material order, refund, identity, or permission changes. Monitor source lag, join coverage, membership changes, and refund reconciliation. Give each queued job an expiry and recheck membership before sending; cancel a recovery message after a qualifying purchase. On segment replacement, retire old triggers and queued jobs, preserve audit and holdout records, and check for duplicate enrollment before enabling the new version.</p>
     </div>
     <div class="prose-shopify card mt-8">
-      <h2>Proposed acceptance fixtures</h2>
-      <p>These scenarios are hypothetical checks for an implementation, not merchant results or universal thresholds.</p>
+      <h2>Workflow checks before launch</h2>
+      <p>Adapt these checks to your store’s actual order values and repeat-purchase history.</p>
       <ol>
         <li>A fixture uses a 180-day window. An order exactly at its inclusive start counts; one at its exclusive end belongs to the next snapshot. A duplicate import must not increase frequency.</li>
         <li>A customer has 200 currency units in sales after discounts and a 50-unit refund. Retained sales are 150. If recorded attributable costs are 90, observed contribution is 60; do not subtract the discount or refund again.</li>

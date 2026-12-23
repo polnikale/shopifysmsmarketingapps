@@ -36,8 +36,8 @@ const faqs = [{"question": "Does a sent status prove delivery?", "answer": "Use 
     <h2>Expiry and cancellation are separate controls</h2>
     <p>Ask where cancellation stops working: inside the app, inside its provider queue, or after carrier handoff. <a href="https://www.twilio.com/docs/messaging/services">Twilio’s Messaging Services documentation</a> explains that carriers can queue messages beyond a provider validity period. Treat that as a boundary to investigate, not a promise that every app exposes a downstream recall function.</p>
     <p>For stock-limited messages, record both the latest useful dispatch time and the risk of downstream delay. If the supplier cannot stop an accepted attempt, prevent new submissions and make the landing page accurately reflect current availability. Do not replace an unresolved SMS with another promotional channel unless that channel has its own permission and the duplicate-contact policy allows it.</p>
-    <h2>Proposed acceptance fixtures before the next launch</h2>
-    <p>Use controlled recipients and supplier-approved test facilities. The following are proposed checks, not observed app results. Record the expected state before running each, then save the actual trace and an owner for any gap.</p>
+    <h2>Deliverability checks before the next launch</h2>
+    <p>Use controlled recipients and supplier-approved test facilities. Test these deliverability edge cases on internal profiles before launching. Record the expected state before running each, then save the actual trace and an owner for any gap.</p>
     <table class="data-table"><thead><tr><th>Fixture</th><th>Expected control</th><th>Evidence required</th></tr></thead><tbody>
       <tr><td>Email-only subscriber enters the restock audience</td><td>No promotional SMS attempt</td><td>Channel status, exclusion reason and absence of provider submission</td></tr>
       <tr><td>Quiet-hours deferral extends past the restock deadline</td><td>Cancel or expire the obsolete offer under the configured policy</td><td>Scheduled release, expiry and final queue decision</td></tr>

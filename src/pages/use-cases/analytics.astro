@@ -65,8 +65,8 @@ const desc = description(site, 'use-cases/analytics');
       <p>When a webhook or export fails, pause decisions dependent on that feed, retain the last reconciled report and mark newer cohorts provisional. Backfill from the authoritative source, replay with deduplication, recompute affected cohorts and reconcile again. Preserve the old report version and explain revisions. Recovery of reporting must not resend a marketing message. Close a cohort only under a documented maturity policy; reopen it for material late refunds or corrections.</p>
     </div>
     <div class="prose-shopify card">
-      <h2>Hypothetical scenarios: proposed acceptance fixtures</h2>
-      <p>These are proposed checks for a measurement workflow, not merchant results or promises about an app.</p>
+      <h2>Store scenarios to test before launch</h2>
+      <p>Verify these reporting checks before relying on campaign attribution dashboards.</p>
       <ol>
         <li><strong>Duplicate purchase:</strong> the same order arrives through a webhook and a backfill. Expected: one order, with both source records traceable; a second genuine order remains separate.</li>
         <li><strong>Shared credit:</strong> a customer clicks email and SMS before buying. Expected: one store order; attribution follows the saved rule, while vendor claims remain separately labeled.</li>

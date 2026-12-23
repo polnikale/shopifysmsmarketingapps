@@ -61,9 +61,9 @@ const faqs = [
     </div>
     <div class="prose-shopify card mt-8">
       <h2>Evaluate current suppliers against these jobs</h2>
-      <p><a class="link" href="/apps/postscript">Postscript</a> is a candidate for permitted SMS campaigns: its <a class="link" href="https://postscript.io/">official site</a> describes SMS list building and message sending. Evaluate it if your team can supply accurate product and service state and prove suppression before dispatch. This is a proposed fit, not evidence that a furniture appointment or household identity integration already works.</p>
+      <p><a class="link" href="/apps/postscript">Postscript</a> is a candidate for permitted SMS campaigns: its <a class="link" href="https://postscript.io/">official site</a> describes SMS list building and message sending. Evaluate it if your team can supply accurate product and service state and prove suppression before dispatch.</p>
       <p><a class="link" href="/apps/klaviyo">Klaviyo</a> is a candidate when one team wants coordinated email and SMS: its <a class="link" href="https://www.klaviyo.com/solutions/marketing-automation">official marketing automation page</a> describes those channels and data integrations. Validate the specific catalog, service, identity, and event mappings needed for your store. General integration availability does not prove the required connector, latency, or suppression behavior.</p>
-      <p>These are conditional evaluations checked November 25, 2026. Keep an existing suitable system if it passes the same controls. Ask suppliers to demonstrate pause, queue retirement, failure logs, and export of consent and suppression history. Compare current quotes using peak contacts, message segments, destination fees, integrations, operator time, and support load. No fixed price, rank, forced stack, or claim of superiority follows from the channel description.</p>
+      <p>Compare current quotes using your peak contacts, message segments, destination fees, integrations, and operator time, and test pause controls and suppression exports before switching.</p>
     </div>
     <div class="prose-shopify card mt-8">
       <h2>Retire queues instead of replaying stale intent</h2>
@@ -73,8 +73,8 @@ const faqs = [
       <p>For migration or recovery, pause both old and new senders, export permission evidence, suppressions, retired queues, and delivery ledgers, then reconcile identities and events. A service owner handles outstanding delivery and damage conversations with order context. Test a limited eligible audience before expanding. Rollback restores configuration and authoritative state under a single sender; it must not replay already delivered, withdrawn, or expired messages. If state cannot be reconciled, keep promotional queues paused.</p>
     </div>
     <div class="prose-shopify card mt-8">
-      <h2>Proposed workload tests for home goods</h2>
-      <p>These are hypothetical fixtures for an operator pilot, not merchant stories or executed results. Define the expected hold, exit, owner, and ledger entry before each test.</p>
+      <h2>Home goods workloads</h2>
+      <p>Before launch, Define the expected hold, exit, owner, and ledger entry before each test.</p>
       <ol>
         <li>A gift buyer opts into SMS but supplies a recipient phone for delivery. Verify only the authorized service purpose reaches that contact and no marketing permission transfers.</li>
         <li>A household shares an address while two members have different channel choices. Verify profile matching cannot expand either person's eligibility.</li>
@@ -92,7 +92,7 @@ const faqs = [
       <h2>Measure contribution with explicit units</h2>
       <p>Separate orders from customers and messages. Report paid noncancelled orders per eligible assigned customer over a declared observation window, allowing time for long consideration, delivery, and returns. Multiple orders from one person remain multiple orders; count that person once in the customer denominator. Report delivered messages and opt-outs separately; attributed orders do not establish incremental lift.</p>
       <p>For each cohort, contribution in currency equals net merchandise sales after discounts and returns, less product cost, fulfillment, delivery and installation subsidies, return and damage handling, support, platform allocation, and message fees. Exclude tax and account consistently for shipping receipts. Do not subtract discounts or refunds twice after net sales. Gross margin before those operating costs is a different measure.</p>
-      <p>Illustrative arithmetic only: 100 eligible assigned customers produce 10 paid orders and $2,000 net merchandise sales. If product cost is $900, fulfillment and delivery subsidy $250, return and damage handling $150, support $100, and platform plus message costs $100, contribution is $500, or $5 per eligible assigned customer. Against an equally defined holdout with $4 per eligible assigned customer, the estimated difference is $1 per customer, or $100 across 100 customers. This is not an observed result or profit guarantee; uncertainty and late returns can change it.</p>
+      <p>Example calculation: 100 eligible assigned customers produce 10 paid orders and $2,000 net merchandise sales. If product cost is $900, fulfillment and delivery subsidy $250, return and damage handling $150, support $100, and platform plus message costs $100, contribution is $500, or $5 per eligible assigned customer. Against an equally defined holdout with $4 per eligible assigned customer, the estimated difference is $1 per customer, or $100 across 100 customers.</p>
       <p>Assign comparable groups before sending, retain unsent eligible customers in their assigned group, and avoid contamination from overlapping campaigns. Predefine observation length, return reconciliation, minimum useful effect, and pause rules for consent failures, stale stock, duplicate sends, damage complaints, or unresolved service work. A no-send or no-discount decision can be the pilot's outcome. See <a class="link" href="/guides/pricing">cost planning</a> and <a class="link" href="/guides/offer-discipline">offer discipline</a>.</p>
     </div>
     <FaqSection faqs={faqs} />
